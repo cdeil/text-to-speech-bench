@@ -301,29 +301,10 @@ async function start(i) {
     finish(i, id, err.message || "Playback failed.");
   }
 }
-function drawSignal(data) {
-  const c = $("signal"),
-    ctx = c.getContext("2d");
-  if (!ctx) return;
-  const w = c.clientWidth,
-    h = c.clientHeight,
-    scale = window.devicePixelRatio || 1;
-  c.width = Math.round(w * scale);
-  c.height = Math.round(h * scale);
-  ctx.scale(scale, scale);
-  ctx.fillStyle = "#ddeea3";
-  const step = w / data.peaks.length;
-  data.peaks.forEach((amp, i) => {
-    const ht = Math.max(1, h * 0.92 * Math.pow(amp, 0.8));
-    ctx.fillRect(i * step, (h - ht) / 2, Math.max(1, step * 0.64), ht);
-  });
-  $("signal-duration").textContent = data.seconds.toFixed(1) + " s";
-}
 async function init() {
-  const [texts, clips, signal, audit, resources, native, cuda, mlx] = await Promise.all([
+  const [texts, clips, audit, resources, native, cuda, mlx] = await Promise.all([
     json("./data/corpus.json"),
     json("./data/recordings.json"),
-    json("./data/signal.json"),
     json("./data/asr.json"),
     json("./data/resources.json"),
     json("./trials/native.json"),
@@ -332,11 +313,6 @@ async function init() {
   ]);
   corpus = texts;
   records = clips;
-  $("coverage").textContent =
-    clips.length +
-    " synthetic first takes across " +
-    new Set(clips.map((r) => r.engine)).size +
-    " local engine configurations.";
   transcripts = new Map(audit.records.map((r) => [recordKey(r), r]));
   const query = new URLSearchParams(location.search);
   if (Object.hasOwn(languages, query.get("lang"))) lang = query.get("lang");
@@ -410,8 +386,6 @@ async function init() {
     },
   });
   render();
-  drawSignal(signal);
-  new ResizeObserver(() => drawSignal(signal)).observe($("signal"));
 }
 init().catch((err) => {
   $("notice").textContent = "The bench could not load. " + err.message;
