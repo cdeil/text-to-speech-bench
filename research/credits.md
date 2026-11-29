@@ -11,3 +11,10 @@ The site code, documentation and original multilingual scripts use the [MIT lice
 | Automatic transcripts | Whisper large-v3-turbo, executed locally via MLX Audio. [Checkpoint](https://huggingface.co/mlx-community/whisper-large-v3-turbo-asr-fp16/tree/624c19c9af5603fa73b83bce14d4aeea96156d18) |
 
 Provider catalogue entries link to their respective documentation; a listing in the field guide does not imply that a recording from that provider is present. The system voice option plays through the visitor's selected local voice.
+
+## Additional listening fixtures
+
+- Libra-TTS uses the stock Nina preset, seed 17 and the pinned 0.3B model. The English Phonon 31M baseline uses Gradium's default voice and Q8 checkpoint. Both producers publish Apache-2.0 weights. [Libra checkpoint](https://huggingface.co/Ekam/Libra-TTS/tree/a29b9e64155bffd08966f180502ca412cb358c92) · [Libra source](https://github.com/ekambrar100/Libra-TTS) · [Phonon checkpoint](https://huggingface.co/gradium/phonon-31m-en/tree/8f7a37c94a4c58b04c8287300c53f11d2e208eae)
+- Kitten Mini and Nano, Pocket Marius, Kokoro and all four Piper voice cards have source, preset and dataset attributions in the CPU report. [Voice attribution and runtime notices](edge-trials.md)
+- The workstation report identifies the original synthetic Linden anchors, the PerTh watermark, ZONOS3's unconditioned output, the source of Scylla's Ink and NVIDIA's stock Aria voice. [Workstation voice and component notices](workstation-trials.md)
+- System voices play through the visitor's device. Device trials retain timing and signal measurements. [Device trial protocol](native-trials.md)

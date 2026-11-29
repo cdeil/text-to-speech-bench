@@ -1,4 +1,7 @@
-import { engines, roles, groups, fieldRows } from "./field.js";
+import { recordKey } from "./metrics.js";
+import { engines, roles } from "./field.js";
+
+import { setupComparison } from "./compare.js";
 
 const $ = (id) => document.getElementById(id);
 function node(tag, text, cls) {
@@ -34,12 +37,13 @@ const slots = [
   { engine: "kitten", voice: "" },
 ];
 let lang = "en",
-  caseId = "shadow",
+  caseId = "radius",
   blind = false,
   active = -1,
   serial = 0,
   corpus = [],
   records = [],
+  transcripts = new Map(),
   worker,
   context,
   sound,
@@ -66,6 +70,7 @@ function options(engine) {
   return rows(engine === "neural" ? "kitten" : engine).map((r) => [r.voice, r.voice]);
 }
 function ensureVoice(slot) {
+  if (!["local", "neural"].includes(slot.engine) && !rows(slot.engine).length) slot.engine = "qwen";
   const list = options(slot.engine);
   if (!list.some(([id]) => id === slot.voice)) slot.voice = list[0]?.[0] || "";
 }
@@ -117,7 +122,7 @@ function render() {
   const p = prompt();
   $("script-text").textContent = p.text[lang];
   $("script-text").lang = lang;
-  $("category").textContent = p.kind;
+  $("category").textContent = p.category + " / " + p.kind;
   $("listen-for").textContent = p.listenFor;
   for (const b of $("langs").children) b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
   $("cases").value = caseId;
@@ -184,11 +189,19 @@ function render() {
             ? "First play downloads the language graph. Speech is generated in your browser."
             : slot.engine === "local"
               ? "Local voices exposed by this browser."
-              : roles[slot.voice] || "Synthetic provider preset";
+              : (slot.engine === "magpie" ? "Aria stock voice · RTX 4060 Ti" : roles[slot.voice]) ||
+                "Recorded first take";
       const detail = node("p", hint, "lane-status");
       detail.id = "status-" + i;
       detail.setAttribute("role", "status");
       lane.append(detail);
+      const heard = !blind && item && transcripts.get(recordKey(item));
+      if (heard) {
+        const audit = node("details", undefined, "transcript");
+        audit.append(node("summary", "Whisper transcript"), node("p", heard.transcript || "(silence)"));
+        audit.lastChild.lang = lang;
+        lane.append(audit);
+      }
       return lane;
     }),
   );
@@ -306,44 +319,25 @@ function drawSignal(data) {
   });
   $("signal-duration").textContent = data.seconds.toFixed(1) + " s";
 }
-function drawGuide(filter) {
-  const rows = fieldRows(records).filter((r) => filter === "All" || r[1] === filter);
-  $("guide-rows").replaceChildren(
-    ...rows.map((r) => {
-      const tr = node("tr"),
-        name = node("td"),
-        a = node("a", r[0]);
-      a.href = r[5];
-      name.append(a);
-      if (r[1] === "Cloud API") {
-        const engine = r[0].startsWith("OpenAI") ? "openai" : "gemini";
-        const count = records.filter((clip) => clip.engine === engine).length;
-        name.append(
-          node("small", count ? count + " recorded samples" : "Awaiting matched samples", "availability"),
-        );
-      }
-      tr.append(
-        name,
-        ...[r[2], r[3], r[4]].map((t, i) => {
-          const cell = node("td", t);
-          cell.dataset.label = ["Runs on", "Speed & footprint", "Listen for"][i];
-          return cell;
-        }),
-      );
-      return tr;
-    }),
-  );
-  for (const b of $("guide-filters").children)
-    b.setAttribute("aria-pressed", String(b.textContent === filter));
-}
 async function init() {
-  const [texts, clips, signal] = await Promise.all([
+  const [texts, clips, signal, audit, resources, native, cuda, mlx] = await Promise.all([
     json("./data/corpus.json"),
     json("./data/recordings.json"),
     json("./data/signal.json"),
+    json("./data/asr.json"),
+    json("./data/resources.json"),
+    json("./trials/native.json"),
+    json("./trials/libra-cuda.json"),
+    json("./trials/libra-mlx.json"),
   ]);
   corpus = texts;
   records = clips;
+  $("coverage").textContent =
+    clips.length +
+    " synthetic first takes across " +
+    new Set(clips.map((r) => r.engine)).size +
+    " local engine configurations.";
+  transcripts = new Map(audit.records.map((r) => [recordKey(r), r]));
   const query = new URLSearchParams(location.search);
   if (Object.hasOwn(languages, query.get("lang"))) lang = query.get("lang");
   if (corpus.some((p) => p.id === query.get("case"))) caseId = query.get("case");
@@ -358,7 +352,12 @@ async function init() {
     b.dataset.lang = id;
     $("langs").append(b);
   }
-  for (const p of corpus) $("cases").add(new Option(p.title, p.id));
+  for (const category of new Set(corpus.map((p) => p.category))) {
+    const group = node("optgroup");
+    group.label = category;
+    for (const p of corpus.filter((p) => p.category === category)) group.append(new Option(p.title, p.id));
+    $("cases").append(group);
+  }
   $("cases").onchange = (e) => {
     reset(true);
     caseId = e.target.value;
@@ -385,8 +384,31 @@ async function init() {
   synth?.addEventListener("voiceschanged", () => {
     if (slots.some((s) => s.engine === "local") && active < 0) render();
   });
-  groups.forEach((g) => $("guide-filters").append(button(g, () => drawGuide(g))));
-  drawGuide("All");
+  setupComparison({
+    corpus,
+    records,
+    transcripts,
+    resources,
+    native,
+    hardware: [cuda, mlx],
+    listen(engine, locale, script, voice) {
+      reset(true);
+      blind = false;
+      lang = locale;
+      caseId = script;
+      slots[0] = { engine, voice: voice || "" };
+      if (slots[1].engine === engine)
+        slots[1] = { engine: engine === "qwen" ? "kitten" : "qwen", voice: "" };
+      $("notice").textContent = "";
+      render();
+      if (voice) {
+        const transcript = $("lanes").querySelector("details");
+        if (transcript) transcript.open = true;
+      }
+      location.hash = "listen";
+      $("listen").scrollIntoView({ block: "start" });
+    },
+  });
   render();
   drawSignal(signal);
   new ResizeObserver(() => drawSignal(signal)).observe($("signal"));

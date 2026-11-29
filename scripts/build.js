@@ -14,7 +14,12 @@ export async function recordings() {
   const corpus = await readJSON("corpus");
   const textById = new Map(corpus.map((p) => [p.id, p.text]));
   const files = await readdir(path.join(site, "data"));
-  const engines = ["qwen", "kitten", ...["openai", "gemini"].filter((id) => files.includes(id + ".json"))];
+  const engines = [];
+  for (const file of files.filter((f) => f.endsWith(".json")).sort()) {
+    const id = file.slice(0, -5),
+      data = await readJSON(id);
+    if (Array.isArray(data) && data[0]?.engine && data[0]?.file) engines.push(id);
+  }
   const clips = [],
     seen = new Set(),
     paths = new Set();
@@ -28,7 +33,7 @@ export async function recordings() {
         row.engine !== engine ||
         seen.has(key) ||
         paths.has(row.file) ||
-        !/^audio\/[a-z0-9-]+\.mp3$/.test(row.file) ||
+        !/^audio\/[a-z0-9_-]+\.mp3$/.test(row.file) ||
         !(row.duration > 0 && row.seconds > 0)
       )
         throw new Error("Invalid recording metadata: " + key);
@@ -51,15 +56,27 @@ export async function recordings() {
   const delivered = await readdir(path.join(site, "audio"));
   if (delivered.some((file) => !paths.has("audio/" + file)))
     throw new Error("Unmanifested file in site/audio");
+  const audit = await readJSON("asr");
+  const keys = new Set(
+    audit.records.map((r) => [r.engine, r.lang, r.voice, r.prompt, r.audioSha256].join("/")),
+  );
+  if (
+    keys.size !== clips.length ||
+    audit.records.length !== clips.length ||
+    clips.some((r) => !keys.has([r.engine, r.lang, r.voice, r.prompt, r.sha256].join("/")))
+  )
+    throw new Error("Transcripts must match every delivered recording and its language");
   return clips;
 }
 
 const articles = {
   research: "landscape",
-  prompts: "prompts",
+  edge: "edge-trials",
+  workstation: "workstation-trials",
+  native: "native-trials",
   credits: "credits",
   audit: "listening-audit",
-  cloud: "cloud-generation",
+  prompts: "prompts",
 };
 function publicLinks(html) {
   return html
@@ -93,8 +110,30 @@ async function build() {
   ])
     await cp(path.join(root, "node_modules", pkg, file), path.join(dist, name));
   await cp(path.join(root, "LICENSE"), path.join(dist, "licenses/project.txt"));
-  for (const file of ["transcribe.py", "render_qwen.py", "render_kitten.py", "cloud_voices.py"])
-    await cp(path.join(root, "scripts", file), path.join(dist, "source", file));
+  const scripts = await readdir(path.join(root, "scripts"));
+  for (const file of scripts.filter((s) => s.endsWith(".py") || s === "native"))
+    await cp(path.join(root, "scripts", file), path.join(dist, "source", file), {
+      recursive: true,
+      filter: (src) => path.basename(src) !== "__pycache__" && !src.endsWith(".pyc"),
+    });
+  const trials = path.join(root, "research", "trials");
+  await cp(trials, path.join(dist, "trials"), { recursive: true });
+  const resources = {};
+  for (const file of (await readdir(trials)).filter((f) => f.endsWith(".json"))) {
+    const run = JSON.parse(await readFile(path.join(trials, file), "utf8"));
+    const entries = Array.isArray(run.trials) ? run.trials : [run];
+    for (const r of entries) {
+      if (!r.engine) continue;
+      const rss = r.peakRssBytes ?? r.processPeakRssBytes;
+      if (rss)
+        resources[r.engine] = {
+          rss,
+          host: r.hardware?.includes("NVIDIA") ? "cuda" : "mac",
+          bytes: r.assetBytes ?? r.totalSelectedAssetBytes ?? r.runtimeSnapshotBytes,
+        };
+    }
+  }
+  await writeFile(path.join(dist, "data/resources.json"), JSON.stringify(resources));
   await writeFile(path.join(dist, "data/recordings.json"), JSON.stringify(clips));
   for (const [slug, file] of Object.entries(articles)) {
     const md = await readFile(path.join(root, "research", file + ".md"), "utf8");
@@ -103,10 +142,9 @@ async function build() {
     const html =
       '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
       title +
-      ' · Voice Bench</title><link rel="stylesheet" href="./style.css"><header class="mast"><div class="shell bar"><a class="wordmark" href="./">Voice Bench</a><nav aria-label="Main"><a href="./#listen">Listen</a><a href="./research.html">Research</a><a href="./prompts.html">Prompts</a></nav></div></header><main class="shell article">' +
+      ' · Voice Bench</title><link rel="stylesheet" href="./style.css"><header class="mast"><div class="shell bar"><a class="wordmark" href="./">Voice Bench</a><nav aria-label="Main"><a href="./#listen">Listen</a><a href="./research.html">Research</a><a href="./#compare">Compare</a></nav></div></header><main class="shell article">' +
       body +
       '</main><footer><div class="shell foot"><a href="./">Listening room</a><a href="./audit.html">Listening audit</a><a href="./credits.html">Sources &amp; credits</a></div></footer>' +
-      (slug === "prompts" ? '<script type="module" src="./copy.js"></script>' : "") +
       "</html>";
     await writeFile(path.join(dist, slug + ".html"), html);
   }

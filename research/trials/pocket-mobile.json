@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-29",
+  "host": "Apple M5 Pro, 24 GiB unified memory, macOS 27.2.1",
+  "scope": "Simulator/emulator only. Loopback web transfer or a local native file. Single timing sample per sentence/session. No physical-device timing, listener rating, acoustic or transcript validation.",
+  "model": {
+    "id": "litert-community/pocket-tts",
+    "revision": "00c866f2397788f514ab6bbcb931be22afc3b58f",
+    "file": "pocket_tts_int8.litertlm",
+    "bytes": 760061960,
+    "sha256": "9c5427cf3fe2d6680f8268e1c06537496be52d818ef12233a461bf193f314b3c",
+    "url": "https://huggingface.co/litert-community/pocket-tts/resolve/00c866f2397788f514ab6bbcb931be22afc3b58f/pocket_tts_int8.litertlm"
+  },
+  "runtime": {
+    "sdkVersion": "1.2.3",
+    "webPackage": "https://registry.npmjs.org/@mediapipe/tasks-audio/-/tasks-audio-1.2.3.tgz",
+    "appleManifest": "https://github.com/google-ai-edge/mediapipe/blob/v1.2.3/Package.swift",
+    "androidArtifact": "https://dl.google.com/dl/android/maven2/com/google/mediapipe/tasks-audio/1.2.3/tasks-audio-1.2.3.pom",
+    "wasm": [
+      {
+        "file": "audio_wasm_internal.wasm",
+        "bytes": 21979657,
+        "sha256": "3194915521c8c49004e6b7bd2bf3f5860905e9dd99f55a3ec9869c2478edb7c9"
+      },
+      {
+        "file": "audio_wasm_module_internal.wasm",
+        "bytes": 21979681,
+        "sha256": "49effd461e459f7e4f4a93591ce90eb9daa3132a985cf0d5c411ee2c51bc850a"
+      }
+    ]
+  },
+  "promptOrder": ["en", "de", "fr", "es"],
+  "metrics": {
+    "ready": "Milliseconds since trial start, includes local model init. Web trials also include loopback transfer if uncached and creating the buffer.",
+    "firstMs": "Elapsed milliseconds from starting this sentence to first nonempty PCM chunk.",
+    "totalMs": "Elapsed milliseconds from starting this sentence until the stream completes.",
+    "rate": "PCM sample rate in Hz, mono.",
+    "rms": "Root mean square of the emitted float PCM samples.",
+    "fromStartMs": "Elapsed milliseconds since startup of the worker or native trial.",
+    "WKRuntimes": "For iOS use the simulator runtime version. WebKit applies user agent version freezing."
+  },
+  "observations": [
+    {
+      "id": "ios-native",
+      "platform": "iPhone 17 Simulator, iOS 27.2",
+      "framework": "MediaPipeTasksAudio 1.2.3 Swift, CPU, arm64 iOS Simulator executable",
+      "mode": "native model file, streaming",
+      "status": "completed",
+      "events": [
+        {
+          "fromStartMs": 347,
+          "stage": "ready",
+          "voiceCount": 14
+        },
+        {
+          "firstMs": 54,
+          "lang": "en",
+          "rate": 24000,
+          "rms": 0.041587062865031645,
+          "samples": 55680,
+          "stage": "clip",
+          "text": "Find the brass key beside the blue door.",
+          "totalMs": 301,
+          "voice": "marius"
+        },
+        {
+          "firstMs": 307,
+          "lang": "de",
+          "rate": 24000,
+          "rms": 0.04338982975969066,
+          "samples": 65280,
+          "stage": "clip",
+          "text": "Hinter dem roten Vorhang liegt ein kleiner Würfel.",
+          "totalMs": 621,
+          "voice": "juergen"
+        },
+        {
+          "firstMs": 307,
+          "lang": "fr",
+          "rate": 24000,
+          "rms": 0.07985321572822283,
+          "samples": 48000,
+          "stage": "clip",
+          "text": "La petite boussole indique le nord.",
+          "totalMs": 571,
+          "voice": "estelle"
+        },
+        {
+          "firstMs": 365,
+          "lang": "es",
+          "rate": 24000,
+          "rms": 0.0588959478854119,
+          "samples": 57600,
+          "stage": "clip",
+          "text": "La campana suena cuando sale el sol.",
+          "totalMs": 659,
+          "voice": "lola"
+        }
+      ]
+    },
+    {
+      "id": "ios-webview",
+      "platform": "iPhone 17 Simulator, iOS 27.2",
+      "framework": "Embedded WKWebView in a UIKit app",
+      "mode": "cached",
+      "status": "blocked-before-synthesis",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 10
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 18
+        },
+        {
+          "stage": "stored",
+          "fromStartMs": 2753
+        },
+        {
+          "stage": "buffer",
+          "fromStartMs": 3425,
+          "bytes": 760061960
+        },
+        {
+          "stage": "error",
+          "fromStartMs": 3666,
+          "message": "RuntimeError: Aborted(CompileError: WebAssembly.Module doesn't parse at byte 414: relaxed simd instructions not supported, in function at index 1317). Build with -sASSERTIONS for more info."
+        }
+      ]
+    },
+    {
+      "id": "ios-webview-binaries",
+      "platform": "iPhone 17 Simulator, iOS 27.2",
+      "framework": "Embedded WKWebView in a UIKit app",
+      "mode": "WebAssembly.compile per binary, no model loaded",
+      "status": "both-binaries-rejected",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 68
+        },
+        {
+          "stage": "binary",
+          "fromStartMs": 157,
+          "name": "audio_wasm_internal.wasm",
+          "ok": false,
+          "message": "CompileError: WebAssembly.Module doesn't parse at byte 394: relaxed simd instructions not supported, in function at index 1752"
+        },
+        {
+          "stage": "binary",
+          "fromStartMs": 213,
+          "name": "audio_wasm_module_internal.wasm",
+          "ok": false,
+          "message": "CompileError: WebAssembly.Module doesn't parse at byte 414: relaxed simd instructions not supported, in function at index 1317"
+        },
+        {
+          "stage": "done",
+          "fromStartMs": 213
+        }
+      ]
+    },
+    {
+      "id": "android-native-4g",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 4014920,
+      "framework": "MediaPipe tasks-audio 1.2.3 Kotlin, CPU, arm64 Android Activity",
+      "mode": "native model file, streaming",
+      "status": "completed",
+      "events": [
+        {
+          "stage": "ready",
+          "fromStartMs": 360,
+          "voiceCount": 14
+        },
+        {
+          "stage": "clip",
+          "lang": "en",
+          "voice": "marius",
+          "text": "Find the brass key beside the blue door.",
+          "firstMs": 100,
+          "totalMs": 540,
+          "samples": 55680,
+          "rate": 24000,
+          "rms": 0.04158646587588415
+        },
+        {
+          "stage": "clip",
+          "lang": "de",
+          "voice": "juergen",
+          "text": "Hinter dem roten Vorhang liegt ein kleiner Würfel.",
+          "firstMs": 190,
+          "totalMs": 711,
+          "samples": 65280,
+          "rate": 24000,
+          "rms": 0.043389818703606794
+        },
+        {
+          "stage": "clip",
+          "lang": "fr",
+          "voice": "estelle",
+          "text": "La petite boussole indique le nord.",
+          "firstMs": 246,
+          "totalMs": 665,
+          "samples": 48000,
+          "rate": 24000,
+          "rms": 0.07985323693638313
+        },
+        {
+          "stage": "clip",
+          "lang": "es",
+          "voice": "lola",
+          "text": "La campana suena cuando sale el sol.",
+          "firstMs": 284,
+          "totalMs": 748,
+          "samples": 57600,
+          "rate": 24000,
+          "rms": 0.058895924933098455
+        },
+        {
+          "stage": "done"
+        }
+      ]
+    },
+    {
+      "id": "android-webview-cache-attempt-1",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 2531868,
+      "framework": "Android System WebView 156.0.8078.47",
+      "mode": "cached",
+      "status": "cache-write-failed",
+      "note": "Guest /data had 5.8 GB capacity. Free space fluctuated from 82 MB to 1.4 GB; exact cache quota not sampled.",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 35
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 113
+        },
+        {
+          "stage": "error",
+          "fromStartMs": 817,
+          "message": "NetworkError: Failed to execute 'put' on 'Cache': Cache.put() encountered a network error"
+        }
+      ]
+    },
+    {
+      "id": "android-webview-cache-attempt-2",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 2531868,
+      "framework": "Android System WebView 156.0.8078.47",
+      "mode": "cached",
+      "status": "cache-write-failed",
+      "note": "Guest /data had 5.8 GB capacity. Free space fluctuated from 82 MB to 1.4 GB; exact cache quota not sampled.",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 17
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 35
+        },
+        {
+          "stage": "error",
+          "fromStartMs": 1352,
+          "message": "NetworkError: Failed to execute 'put' on 'Cache': Cache.put() encountered a network error"
+        }
+      ]
+    },
+    {
+      "id": "android-webview-direct-2.5g",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 2531868,
+      "framework": "Android System WebView 156.0.8078.47",
+      "mode": "direct buffer, skip CacheStorage",
+      "status": "partial-renderer-killed",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 19
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 19
+        },
+        {
+          "stage": "buffer",
+          "fromStartMs": 2593,
+          "bytes": 760061960
+        },
+        {
+          "stage": "ready",
+          "fromStartMs": 3271,
+          "voiceCount": 14
+        },
+        {
+          "stage": "clip",
+          "fromStartMs": 5923,
+          "lang": "en",
+          "voice": "marius",
+          "text": "Find the brass key beside the blue door.",
+          "firstMs": 952,
+          "totalMs": 2652,
+          "samples": 55680,
+          "rate": 24000,
+          "rms": 0.04158573199484466
+        }
+      ],
+      "lowMemoryKiller": {
+        "rendererRssKiB": 789032,
+        "rendererSwapKiB": 1156580,
+        "reason": "min watermark is breached and swap is low (128916kB < 189888kB)",
+        "measuredAt": "Android lowmemorykiller log at renderer termination"
+      }
+    },
+    {
+      "id": "android-webview-direct-4g",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 4014920,
+      "framework": "Android System WebView 156.0.8078.47",
+      "mode": "direct buffer, skip CacheStorage",
+      "status": "partial-renderer-killed",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 17
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 17
+        },
+        {
+          "stage": "buffer",
+          "fromStartMs": 4023,
+          "bytes": 760061960
+        },
+        {
+          "stage": "ready",
+          "fromStartMs": 4722,
+          "voiceCount": 14
+        },
+        {
+          "stage": "clip",
+          "fromStartMs": 5771,
+          "lang": "en",
+          "voice": "marius",
+          "text": "Find the brass key beside the blue door.",
+          "firstMs": 183,
+          "totalMs": 1047,
+          "samples": 55680,
+          "rate": 24000,
+          "rms": 0.04158573199484466
+        },
+        {
+          "stage": "clip",
+          "fromStartMs": 7931,
+          "lang": "de",
+          "voice": "juergen",
+          "text": "Hinter dem roten Vorhang liegt ein kleiner Würfel.",
+          "firstMs": 511,
+          "totalMs": 2158,
+          "samples": 65280,
+          "rate": 24000,
+          "rms": 0.04338801580430326
+        },
+        {
+          "stage": "clip",
+          "fromStartMs": 9956,
+          "lang": "fr",
+          "voice": "estelle",
+          "text": "La petite boussole indique le nord.",
+          "firstMs": 927,
+          "totalMs": 2024,
+          "samples": 48000,
+          "rate": 24000,
+          "rms": 0.07985320811296255
+        }
+      ],
+      "lowMemoryKiller": {
+        "rendererRssKiB": 1969840,
+        "rendererSwapKiB": 999912,
+        "reason": "min watermark is breached even after kill",
+        "measuredAt": "Android lowmemorykiller log at renderer termination"
+      }
+    },
+    {
+      "id": "android-webview-spanish-fresh-4g",
+      "platform": "Android 16, Google Play system image revision 7, arm64-v8a",
+      "guestMemTotalKiB": 4014920,
+      "framework": "Android System WebView 156.0.8078.47",
+      "mode": "direct buffer, Spanish only in a fresh renderer",
+      "status": "completed",
+      "events": [
+        {
+          "stage": "page",
+          "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36"
+        },
+        {
+          "stage": "sdk",
+          "fromStartMs": 21
+        },
+        {
+          "stage": "fetch",
+          "fromStartMs": 21
+        },
+        {
+          "stage": "buffer",
+          "fromStartMs": 1230,
+          "bytes": 760061960
+        },
+        {
+          "stage": "ready",
+          "fromStartMs": 1516,
+          "voiceCount": 14
+        },
+        {
+          "stage": "clip",
+          "fromStartMs": 2371,
+          "lang": "es",
+          "voice": "lola",
+          "text": "La campana suena cuando sale el sol.",
+          "firstMs": 254,
+          "totalMs": 855,
+          "samples": 57600,
+          "rate": 24000,
+          "rms": 0.058895938449641486
+        },
+        {
+          "stage": "done",
+          "fromStartMs": 2374
+        }
+      ]
+    }
+  ]
+}

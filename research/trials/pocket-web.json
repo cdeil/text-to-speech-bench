@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-29",
+  "host": "Apple M5 Pro, 24 GiB unified memory, macOS 27.2.1 arm64",
+  "runtime": {
+    "package": "@mediapipe/tasks-audio",
+    "version": "1.2.3",
+    "delegate": "CPU",
+    "execution": "WASM relaxed SIMD in a module worker on localhost; no cross-origin isolation headers",
+    "bundleUrl": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-audio@1.2.3/audio_bundle.mjs",
+    "javascriptAndWasmBytes": 22378889
+  },
+  "model": {
+    "repo": "litert-community/pocket-tts",
+    "revision": "00c866f2397788f514ab6bbcb931be22afc3b58f",
+    "file": "pocket_tts_int8.litertlm",
+    "bytes": 760061960,
+    "sha256": "9c5427cf3fe2d6680f8268e1c06537496be52d818ef12233a461bf193f314b3c",
+    "attribution": "Kyutai Pocket TTS and voice embeddings, CC BY 4.0; Google LiteRT community int8 package."
+  },
+  "measurement": "One first utterance per locale, English first, no per-locale warm-up. Load includes initial transfer and initialization. First PCM and complete time start at the synthesizeStream call in the worker and exclude audio output device latency. RMS measures signal energy; no subjective evaluation or transcription. Different inputs and integration paths are separate runs.",
+  "trials": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.37",
+      "integration": "isolated module worker, production CDN and model URLs, public probe",
+      "loadMs": 14803,
+      "clips": [
+        {
+          "lang": "en",
+          "voice": "marius",
+          "text": "Find the brass key beside the blue door.",
+          "firstPcmMs": 91.9,
+          "completeMs": 552.3,
+          "sampleRate": 24000,
+          "samples": 55680,
+          "rms": 0.041586
+        },
+        {
+          "lang": "de",
+          "voice": "juergen",
+          "text": "Hinter dem roten Vorhang liegt ein kleiner Würfel.",
+          "firstPcmMs": 122.4,
+          "completeMs": 661,
+          "sampleRate": 24000,
+          "samples": 65280,
+          "rms": 0.043388
+        },
+        {
+          "lang": "fr",
+          "voice": "estelle",
+          "text": "La petite boussole indique le nord.",
+          "firstPcmMs": 125.7,
+          "completeMs": 510.5,
+          "sampleRate": 24000,
+          "samples": 48000,
+          "rms": 0.079853
+        },
+        {
+          "lang": "es",
+          "voice": "lola",
+          "text": "La campana suena cuando sale el sol.",
+          "firstPcmMs": 116.7,
+          "completeMs": 583.6,
+          "sampleRate": 24000,
+          "samples": 57600,
+          "rms": 0.058896
+        }
+      ]
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.37",
+      "integration": "shipped page, worker, streaming audio playback and separate four custom inputs",
+      "loadMs": 14693.7,
+      "cacheReloadWithoutModelFetch": true,
+      "savedModelDeleted": true,
+      "clips": [
+        {
+          "lang": "en",
+          "voice": "marius",
+          "text": "Follow the paper boat around the quiet bend.",
+          "firstPcmMs": 114.8,
+          "completeMs": 757.3,
+          "sampleRate": 24000,
+          "samples": 59520,
+          "rms": 0.039535
+        },
+        {
+          "lang": "de",
+          "voice": "juergen",
+          "text": "Wir legen einen bunten Stein neben die Laterne.",
+          "firstPcmMs": 263.1,
+          "completeMs": 1200.9,
+          "sampleRate": 24000,
+          "samples": 76800,
+          "rms": 0.049173
+        },
+        {
+          "lang": "fr",
+          "voice": "estelle",
+          "text": "Le vent soulève la dernière feuille du cahier.",
+          "firstPcmMs": 348.9,
+          "completeMs": 1075.5,
+          "sampleRate": 24000,
+          "samples": 57600,
+          "rms": 0.091021
+        },
+        {
+          "lang": "es",
+          "voice": "lola",
+          "text": "Sobre la mesa hay una taza de color verde.",
+          "firstPcmMs": 317.8,
+          "completeMs": 1192.6,
+          "sampleRate": 24000,
+          "samples": 63360,
+          "rms": 0.064516
+        }
+      ]
+    },
+    {
+      "browser": "Playwright WebKit (macOS)",
+      "version": "27.2",
+      "integration": "shipped page, worker, streaming audio playback and separate four custom inputs",
+      "loadMs": 20784,
+      "cacheReloadWithoutModelFetch": true,
+      "savedModelDeleted": true,
+      "clips": [
+        {
+          "lang": "en",
+          "voice": "marius",
+          "text": "Follow the paper boat around the quiet bend.",
+          "firstPcmMs": 118,
+          "completeMs": 1076,
+          "sampleRate": 24000,
+          "samples": 59520,
+          "rms": 0.039535
+        },
+        {
+          "lang": "de",
+          "voice": "juergen",
+          "text": "Wir legen einen bunten Stein neben die Laterne.",
+          "firstPcmMs": 861,
+          "completeMs": 2117,
+          "sampleRate": 24000,
+          "samples": 76800,
+          "rms": 0.049173
+        },
+        {
+          "lang": "fr",
+          "voice": "estelle",
+          "text": "Le vent soulève la dernière feuille du cahier.",
+          "firstPcmMs": 276,
+          "completeMs": 1000,
+          "sampleRate": 24000,
+          "samples": 57600,
+          "rms": 0.091021
+        },
+        {
+          "lang": "es",
+          "voice": "lola",
+          "text": "Sobre la mesa hay una taza de color verde.",
+          "firstPcmMs": 243,
+          "completeMs": 911,
+          "sampleRate": 24000,
+          "samples": 63360,
+          "rms": 0.064516
+        }
+      ]
+    }
+  ]
+}

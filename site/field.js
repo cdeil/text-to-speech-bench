@@ -1,8 +1,18 @@
 export const engines = {
-  qwen: "Qwen3-TTS",
+  qwen: "Qwen3-TTS 1.7B",
   kitten: "KittenTTS Pico",
-  openai: "OpenAI Realtime",
-  gemini: "Gemini Flash TTS",
+  "kitten-nano": "KittenTTS Nano",
+  "kitten-mini": "KittenTTS Mini",
+  pocket: "Pocket TTS",
+  libra: "Libra-TTS",
+  phonon: "Phonon 31M",
+  kokoro: "Kokoro 82M",
+  piper: "Piper",
+  voxcpm: "VoxCPM2",
+  chatterbox: "Chatterbox Multilingual",
+  zonos: "ZONOS3-Mini",
+  scylla: "Scylla’s Band",
+  magpie: "MagpieTTS v2607",
   local: "System voice · live",
   neural: "Kitten Pico · live",
 };
@@ -19,103 +29,146 @@ export const roles = {
   Theo: "Male preset",
   Sofia: "Female preset",
   Pablo: "Male preset",
+  Linden: "Fictional teacher · synthetic reference",
+  Unconditioned: "Unconditioned generation",
 };
-export const groups = ["All", "Cloud API", "Workstation", "On device"];
-export function fieldRows(records) {
-  const median = (engine) => {
-    const values = records
-      .filter((r) => r.engine === engine)
-      .map((r) => r.seconds / r.duration)
-      .sort((a, b) => a - b);
-    const n = values.length;
-    return n
-      ? ((values[Math.floor((n - 1) / 2)] + values[Math.floor(n / 2)]) / 2).toFixed(3)
-      : "unmeasured";
-  };
-  return [
-    [
-      "Qwen3-TTS",
-      "Workstation",
-      "Apple GPU / CUDA",
-      "M5 Pro, 24 GB unified: " +
-        median("qwen") +
-        " median batch RTF. BF16 1.7B base checkpoint plus a design pass.",
-      "Test whether the same tutor sounds consistent across lessons.",
-      "https://github.com/QwenLM/Qwen3-TTS",
-    ],
-    [
-      "KittenTTS 2 Pico",
-      "On device",
-      "CPU / WASM",
-      "7.95 MB graph per language in this demo, plus runtime. M5 Pro CPU: " +
-        median("kitten") +
-        " median RTF.",
-      "Quick first listen for offline apps. Try the same preset recorded and live.",
-      "https://huggingface.co/KittenML/kitten-tts-2-pico",
-    ],
-    [
-      "Web Speech",
-      "On device",
-      "Web browser",
-      "Uses installed voices exposed by the browser. The local demo times the start event.",
-      "Try on the actual target phone. Voice inventory can differ across browsers.",
-      "https://webaudio.github.io/web-speech-api/#tts-section",
-    ],
-    [
-      "OpenAI Realtime",
-      "Cloud API",
-      "Provider servers",
-      "No client GPU. Realtime 2.1 mini: $20 per million audio output tokens, plus input.",
-      "Ask it to read a question verbatim. Listen for an added answer. Ten preset voices.",
-      "https://developers.openai.com/api/docs/guides/text-to-speech",
-    ],
-    [
-      "Gemini 3.8 Flash TTS",
-      "Cloud API",
-      "Provider servers",
-      "No client GPU. Flash audio output ≈ $0.0135/min plus input through Dec 2026. Lite ≈ $0.009/min.",
-      "Compare an energetic game line and a calm tutor using the same preset.",
-      "https://aistudio.google.com/docs/speech-generation",
-    ],
-    [
-      "VoxCPM2",
-      "Workstation",
-      "NVIDIA GPU",
-      "Publisher: ≈8 GB VRAM; RTX 4090 RTF ≈0.30 stock or ≈0.13 with Nano-vLLM.",
-      "A voice-design alternative for narration. Test age, pace and consistent timbre.",
-      "https://huggingface.co/openbmb/VoxCPM2",
-    ],
-    [
-      "Pocket TTS",
-      "On device",
-      "CPU / WASM ports",
-      "Publisher: ≈200 ms to first chunk and ≈6× real time on an M4 Air CPU in its reference setup.",
-      "Compare sentence onsets and numbers by language and model revision.",
-      "https://huggingface.co/kyutai/pocket-tts",
-    ],
-    [
-      "ZONOS3-Mini",
-      "On device",
-      "WebGPU / MLX / CUDA",
-      "Publisher browser first audio: <570 ms on Pixel 9, <150 ms on M3 Air. Initial download is separate.",
-      "An expressive neural option for compatible GPUs. Test cold start on mobile.",
-      "https://www.zyphra.com/our-work/zonos3-mini",
-    ],
-    [
-      "AVSpeechSynthesizer",
-      "On device",
-      "iOS / iPadOS / macOS",
-      "System-managed voices. Enhanced and Premium voices may require a separate download.",
-      "Compare native tiers and Safari on one device with the same installed voices.",
-      "https://developer.apple.com/documentation/avfaudio/avspeechsynthesizer",
-    ],
-    [
-      "Android TTS / ML Kit",
-      "On device",
-      "Android native",
-      "Classic voices vary by engine. ML Kit GenAI alpha: Google reports ≈100 ms startup on supported devices.",
-      "Query installed language packs. Compare the named voice with the system default.",
-      "https://developers.google.com/ml-kit/genai/text-to-speech/android",
-    ],
-  ];
-}
+const mp = "Published · MediaPipe",
+  un = "Unverified";
+export const platforms = [
+  [
+    "kitten",
+    "permissive",
+    "Tested · WASM",
+    "Tested · WKWebView",
+    "Tested · WebView",
+    "Apache-2.0 model and presets. Pico graph 7.95 MB per language, plus runtime and frontend.",
+    "https://huggingface.co/KittenML/kitten-tts-2-pico",
+  ],
+  [
+    "kitten-nano",
+    "permissive",
+    un,
+    un,
+    un,
+    "Apache-2.0 model and presets. CPU ONNX.",
+    "https://huggingface.co/KittenML/kitten-tts-2-nano",
+  ],
+  [
+    "kitten-mini",
+    "permissive",
+    un,
+    un,
+    un,
+    "Apache-2.0 model and presets. CPU ONNX.",
+    "https://huggingface.co/KittenML/kitten-tts-2-mini",
+  ],
+  [
+    "pocket",
+    "conditions",
+    "Tested · desktop Chrome and WebKit",
+    "Tested · Swift; WKWebView failed",
+    "Tested · Kotlin. WebView needed a restart.",
+    "MIT reference runtime, Apache-2.0 MediaPipe / CC BY 4.0 weights / voice-specific terms. Multilingual MediaPipe bundle ~760 MB. Locale-specific voices.",
+    "https://developers.google.com/edge/mediapipe/solutions/audio/text_to_speech/index",
+  ],
+  [
+    "qwen",
+    "permissive",
+    un,
+    un,
+    un,
+    "Apache-2.0 code and checkpoints. Four original synthetic character voices per language.",
+    "https://github.com/QwenLM/Qwen3-TTS",
+  ],
+  [
+    "libra",
+    "permissive",
+    un,
+    un,
+    un,
+    "Apache-2.0 code and weights. Bundled Nina preset.",
+    "https://huggingface.co/Ekam/Libra-TTS",
+  ],
+  [
+    "phonon",
+    "permissive",
+    mp,
+    mp,
+    mp,
+    "Apache-2.0 English model and stock voice. The multilingual 40M release has noncommercial terms.",
+    "https://huggingface.co/gradium/phonon-31m-en",
+  ],
+  [
+    "kokoro",
+    "permissive",
+    mp,
+    mp,
+    mp,
+    "Apache-2.0 checkpoint and bundled presets. MediaPipe's 295 MB bundle omits German.",
+    "https://huggingface.co/hexgrad/Kokoro-82M",
+  ],
+  [
+    "piper",
+    "conditions",
+    un,
+    un,
+    un,
+    "GPL-3.0 runtime. Each voice has its own model card and source dataset terms.",
+    "https://github.com/OHF-Voice/piper1-gpl",
+  ],
+  [
+    "voxcpm",
+    "permissive",
+    un,
+    un,
+    un,
+    "Apache-2.0 code and weights. Original synthetic Linden reference per language.",
+    "https://huggingface.co/openbmb/VoxCPM2",
+  ],
+  [
+    "chatterbox",
+    "permissive",
+    un,
+    un,
+    un,
+    "MIT code and multilingual model. Original synthetic reference and PerTh watermark.",
+    "https://github.com/resemble-ai/chatterbox",
+  ],
+  [
+    "zonos",
+    "permissive",
+    "Published · WebGPU",
+    un,
+    un,
+    "MIT runtimes / Apache-2.0 weights. Unconditioned voice in this bench.",
+    "https://github.com/Zyphra/ZONOS3-Mini",
+  ],
+  [
+    "scylla",
+    "permissive",
+    un,
+    "Published · Core ML",
+    "Published · LiteRT",
+    "Apache-2.0 model and runtime. Bundled Ink voice and third-party notices.",
+    "https://huggingface.co/spybyscript/scyllasband",
+  ],
+  [
+    "magpie",
+    "conditions",
+    un,
+    un,
+    un,
+    "NVIDIA Open Model License for weights and codec. Aria stock voice. CUDA workstation trial.",
+    "https://huggingface.co/nvidia/magpie_tts_multilingual_357m",
+  ],
+
+  [
+    "local",
+    "system",
+    "Tested · Web Speech",
+    "Tested · AVSpeechSynthesizer",
+    "Tested · English only",
+    "Platform-managed voice assets. Inventory depends on OS, language packs and installed engine.",
+    "https://webaudio.github.io/web-speech-api/#tts-section",
+  ],
+];
