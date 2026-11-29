@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5ef" />
+    <meta
+      name="description"
+      content="Compare synthetic voices on the same tutoring and game scripts across four languages. Audition recordings and run speech synthesis on your device."
+    />
+    <link rel="icon" href="data:," />
+    <title>Voice Bench — A listening lab for text to speech</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#listen">Skip to listening bench</a>
+    <header class="mast">
+      <div class="shell bar">
+        <a class="wordmark" href="./" aria-label="Voice Bench home"
+          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Voice Bench</a
+        >
+        <nav aria-label="Main">
+          <a href="#listen">Listen</a><a href="#guide">Field guide</a><a href="./research.html">Research</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="shell hero">
+        <div>
+          <p class="eyebrow"><span class="dash"></span> Speech synthesis / listening lab</p>
+          <h1>The <em>listening</em> bench.</h1>
+          <p class="intro">
+            How well can a voice teach a lesson, celebrate a move, or say a single word? Hear the same lines
+            side by side.
+          </p>
+        </div>
+        <figure class="scope">
+          <div class="scope-head"><span>REFERENCE SIGNAL</span><span>MONO · 24 kHz</span></div>
+          <canvas id="signal" aria-label="Waveform of Mira reading the English tutoring script"></canvas>
+          <figcaption>
+            <span>Mira <span class="scope-sep">/</span> English tutor</span
+            ><span id="signal-duration"></span>
+          </figcaption>
+        </figure>
+      </div>
+      <section id="listen" class="shell section">
+        <div class="section-title">
+          <h2>Listening room</h2>
+          <button id="blind" class="quiet" type="button">Blind A/B</button>
+        </div>
+        <div class="desk">
+          <div class="filters">
+            <div>
+              <span class="control-label" id="language-label">Language</span>
+              <div id="langs" class="pills" role="group" aria-labelledby="language-label"></div>
+            </div>
+            <label class="case">Test script<select id="cases"></select></label>
+          </div>
+          <div class="script">
+            <div id="category" class="eyebrow"></div>
+            <blockquote id="script-text"></blockquote>
+            <p id="listen-for"></p>
+          </div>
+          <div class="lanes" id="lanes"></div>
+        </div>
+        <p class="footnote" id="bench-note">
+          All recordings are synthetic. <a href="./audit.html">Read the transcript audit</a>.
+        </p>
+        <div id="notice" role="status" aria-live="polite"></div>
+      </section>
+      <section id="guide" class="shell section guide">
+        <div class="section-title">
+          <h2>Engine field guide</h2>
+          <a class="textlink" href="./research.html">Read the research</a>
+        </div>
+        <p class="sub">
+          Where the audio is made determines what your users download, what they wait for, and what works
+          offline.
+        </p>
+        <div
+          class="pills guide-pills"
+          role="group"
+          aria-label="Filter engine field guide"
+          id="guide-filters"
+        ></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Engine</th>
+                <th>Runs on</th>
+                <th>Speed &amp; footprint</th>
+                <th>What to listen for</th>
+              </tr>
+            </thead>
+            <tbody id="guide-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="shell section protocol">
+        <div class="section-title">
+          <h2>How to compare</h2>
+          <a class="textlink" href="./prompts.html">Research prompts</a>
+        </div>
+        <div class="protocol-grid">
+          <article>
+            <h3>Hear the words</h3>
+            <p>
+              Start with one language and one script. Switch between two voices. Listen for missing first
+              syllables, changed numbers, or a tutor who answers its own question.
+            </p>
+          </article>
+          <article>
+            <h3>Listen blind</h3>
+            <p>
+              Select two recordings and start blind A/B. The bench randomises their positions and hides
+              their names. Reveal the pair after you choose which you would use.
+            </p>
+          </article>
+          <article>
+            <h3>Read the clock</h3>
+            <p>
+              RTF divides synthesis time by audio duration. At 0.5× RTF, ten seconds of speech takes five
+              seconds to generate. Download, first sound and file playback are separate measurements.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell foot">
+        <span class="wordmark">Voice Bench</span><span>English &amp; German · French &amp; Spanish</span
+        ><a href="./credits.html">Sources &amp; credits</a>
+      </div>
+    </footer>
+    <noscript
+      >Enable JavaScript to use the listening room. The research and credits are available as static
+      pages.</noscript
+    >
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
