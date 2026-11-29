@@ -2,6 +2,10 @@
 
 Choose a local text-to-speech engine for a lesson, a game or an app. The static listening bench prioritizes **English and German** and includes **French and Spanish**. The gallery contains 476 first takes across 14 local engine configurations. Compare two recorded voices blind, run Kitten Pico on your device, or audition the voices installed on your system.
 
+[Open the text-to-speech bench](https://christophdeil.com/text-to-speech-bench/).
+
+For the other half of a spoken lesson, the **Speech-to-text bench** compares how recognizers transcribe learners’ answers and game commands. [Compare the transcripts](https://christophdeil.com/speech-to-text-bench/) · [Browse the companion repository](https://github.com/cdeil/speech-to-text-bench)
+
 ## Start here
 
 | If your app needs… | Start with… |
