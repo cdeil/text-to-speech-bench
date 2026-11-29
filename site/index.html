@@ -9,100 +9,111 @@
       content="Compare synthetic voices on the same tutoring and game scripts across four languages. Audition recordings and run speech synthesis on your device."
     />
     <link rel="icon" href="data:," />
-    <title>Text-to-speech bench — A listening lab for text to speech</title>
+    <title>Text-to-speech bench</title>
     <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./dashboard.css" />
   </head>
-  <body>
-    <a class="skip" href="#listen">Skip to voice samples</a>
-    <header class="mast">
-      <div class="shell bar">
-        <a class="wordmark" href="./" aria-label="Text-to-speech bench home"
-          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Text-to-speech
-          bench</a
-        >
+  <body class="dashboard">
+    <a class="desk-skip" href="#choose">Skip to results</a>
+    <header class="desk-header">
+      <div class="desk-width">
+        <h1><a href="./">Text-to-speech bench</a></h1>
         <nav aria-label="Main">
-          <a href="#choose">Choose</a><a href="#listen">Listen</a><a href="#compare">Compare</a
-          ><a href="./research.html">Research</a>
+          <a href="#compare">Results</a><a href="#listen">Samples</a><a href="./research.html">Research</a>
         </nav>
+        <div class="companions">
+          <a href="https://christophdeil.com/speech-to-text-bench/">Speech-to-text bench ↗</a
+          ><a
+            href="https://github.com/cdeil/speech-to-text-bench"
+            aria-label="Speech-to-text bench on GitHub"
+            >repo</a
+          >
+        </div>
         <a
           class="source-link"
           href="https://github.com/cdeil/text-to-speech-bench"
           aria-label="Text-to-speech bench on GitHub"
-          >GitHub <span aria-hidden="true">↗</span></a
+          >GitHub ↗</a
         >
       </div>
     </header>
     <main>
-      <div class="shell hero">
-        <div>
-          <p class="eyebrow"><span class="dash"></span> Local text to speech</p>
-          <h1>Text-to-speech <em>bench</em></h1>
-          <p class="intro">
-            Choose an engine for your app. Hear the same lesson or game line in English, German, French and
-            Spanish.
-          </p>
-          <div class="companion-links">
-            <span>Companion</span>
-            <a href="https://christophdeil.com/speech-to-text-bench/">Speech-to-text bench</a>
-            <span aria-hidden="true">·</span>
-            <a
-              href="https://github.com/cdeil/speech-to-text-bench"
-              aria-label="Speech-to-text bench on GitHub"
-              >GitHub repo</a
-            >
+      <p class="facts">476 clips · 14 recorded engines · 7 scripts per language · EN / DE / FR / ES.</p>
+      <section class="decision-map" id="choose" aria-labelledby="question">
+        <h2 id="question">Where will it run?</h2>
+        <div class="route-grid">
+          <article>
+            <h3>Desktop</h3>
+            <small>Pre-generate for any app · <span id="desktop-criterion">Ranked by WER</span></small>
+            <ol id="desktop-picks"></ol>
+          </article>
+          <article>
+            <h3>Browser</h3>
+            <small>Live synthesis · choose by input and size</small>
+            <ul>
+              <li>
+                <a href="#listen" data-listen="neural">KittenTTS Pico</a
+                ><span>8 MB per language · prepared input</span>
+              </li>
+              <li><a href="./pocket-live.html">Pocket TTS</a><span>760 MB · free text on desktop</span></li>
+              <li>
+                <a href="#listen" data-listen="local">Web Speech</a><span>Installed device voices</span>
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>Native mobile</h3>
+            <small>Live synthesis · iOS simulator / Android emulator</small>
+            <ul>
+              <li><a href="./native.html">Pocket TTS</a><span>54–365 ms to first audio</span></li>
+              <li><a href="./native.html">KittenTTS Pico</a><span>iOS + Android WebViews</span></li>
+              <li><a href="./native.html">System TTS</a><span>Platform-specific voices</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="compare" class="section">
+        <div class="desk-row">
+          <h2>Model rankings</h2>
+          <div class="dashboard-controls">
+            <label
+              >Language<select id="scope">
+                <option value="all">All four</option>
+                <option value="core">EN + DE</option>
+                <option value="en">English</option>
+                <option value="de">German</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+              </select></label
+            ><label>Rank by<select id="measure"></select></label><a href="./audit.html">Method ↗</a>
           </div>
         </div>
-        <figure class="scope">
-          <div class="scope-head"><span>REFERENCE SIGNAL</span><span>MONO · 24 kHz</span></div>
-          <canvas id="signal" aria-label="Waveform of Mira reading the English tutoring script"></canvas>
-          <figcaption>
-            <span>Mira <span class="scope-sep">/</span> English tutor</span
-            ><span id="signal-duration"></span>
-          </figcaption>
-        </figure>
-      </div>
-      <section id="choose" class="shell section">
-        <div class="section-title">
-          <h2>The one-minute choice</h2>
-          <a class="textlink" href="./research.html">Ten-minute guide →</a>
-        </div>
-        <div class="decision">
-          <div class="questions">
-            <label
-              >Where does your app run?<select id="target">
-                <option value="web">Web, including mobile browsers</option>
-                <option value="desktop">Desktop web and native mobile apps</option>
-                <option value="app">Native apps only</option>
-              </select></label
-            >
-            <label
-              >When is the text known?<select id="when">
-                <option value="fixed">Before release</option>
-                <option value="live">While the app is running</option>
-              </select></label
-            >
-            <label
-              >Must the voice travel with the app?<select id="identity">
-                <option value="same">Yes, use the same voice everywhere</option>
-                <option value="system">No, installed voices are fine</option>
-              </select></label
-            >
+        <p class="hint">
+          Word error rate (WER) from Whisper transcriptions. Speed and RAM on M5 Pro. Listen for voice
+          quality. <span id="scope-count"></span>
+        </p>
+        <div class="board-grid">
+          <div class="board-table">
+            <table id="leaders" aria-label="Model rankings">
+              <thead></thead>
+              <tbody></tbody>
+            </table>
           </div>
-          <div class="advice" aria-live="polite">
-            <span class="eyebrow" id="route"></span>
-            <h3 id="pick"></h3>
-            <p id="reason"></p>
-            <div>
-              <a id="hear" href="#listen">Try this path ↓</a>
-              <a id="free-text" href="./pocket-live.html" hidden>Try your own text →</a>
-              <a href="#compare">Compare measurements ↓</a>
-            </div>
+          <div class="rank-plot">
+            <label>Highlight<select id="highlight"></select></label>
+            <div id="profile"></div>
+            <p class="hint">Best rank at top. Gaps mean unmeasured. Values show the highlighted model.</p>
           </div>
         </div>
+        <p class="hint" id="excluded"></p>
+        <details class="fold">
+          <summary>Word errors by script</summary>
+          <div class="matrix-scroll"><table id="matrix" class="matrix"></table></div>
+        </details>
       </section>
       <section id="listen" class="shell section">
         <div class="section-title">
-          <h2>Listening room</h2>
+          <h2>Audio samples</h2>
           <button id="blind" class="quiet" type="button">Blind A/B</button>
         </div>
         <div class="desk">
@@ -121,54 +132,13 @@
           <div class="lanes" id="lanes"></div>
         </div>
         <p class="footnote" id="bench-note">
-          <span id="coverage"></span> <a href="./pocket-live.html">Try Pocket TTS with your own text</a> ·
+          <a href="./pocket-live.html">Try Pocket TTS with your own text</a> ·
           <a href="./audit.html">Transcript audit</a>
         </p>
         <div id="notice" role="status" aria-live="polite"></div>
       </section>
-      <section id="compare" class="shell section guide">
-        <div class="section-title">
-          <h2>Benchmark results</h2>
-          <a class="textlink" href="./audit.html">How we score</a>
-        </div>
-        <div class="compare-controls">
-          <label
-            >Languages<select id="scope">
-              <option value="all">EN + DE + FR + ES</option>
-              <option value="core">English + German</option>
-              <option value="en">English</option>
-              <option value="de">German</option>
-              <option value="fr">French</option>
-              <option value="es">Spanish</option>
-            </select></label
-          >
-          <label>Rank by<select id="measure"></select></label>
-          <label>Highlight engine<select id="highlight"></select></label>
-        </div>
-        <p class="chart-note" id="metric-note"></p>
-        <div id="ranking" class="ranking"></div>
-        <p class="chart-note" id="excluded"></p>
-        <details class="profile-box" open>
-          <summary>Engine profile across five measures</summary>
-          <p class="chart-note">
-            Each line is an engine. The highlighted engine is dark green. Top is the best observed rank on
-            each axis. Gaps indicate missing data.
-          </p>
-          <div id="profile"></div>
-        </details>
-        <h3 class="subhead">Where do the words change?</h3>
-        <p class="chart-note">
-          Word error rate by script, from local Whisper transcripts. Select a cell to hear the first take
-          and inspect its transcript. For several languages, the cell opens the language with the highest
-          word error rate.
-        </p>
-        <div class="matrix-scroll"><table id="matrix" class="matrix"></table></div>
-      </section>
-      <section id="hardware" class="shell section guide">
-        <div class="section-title">
-          <h2>Hardware trials</h2>
-          <a class="textlink" href="./native.html">Device log</a>
-        </div>
+      <details id="hardware" class="fold">
+        <summary>Hardware trials</summary>
         <div class="hardware-grid">
           <article>
             <h3>One voice on six mobile runtimes</h3>
@@ -190,12 +160,9 @@
             </p>
           </article>
         </div>
-      </section>
-      <section id="guide" class="shell section guide">
-        <div class="section-title">
-          <h2>Deployment &amp; model rights</h2>
-          <a class="textlink" href="./research.html">Read the research</a>
-        </div>
+      </details>
+      <details id="guide" class="fold">
+        <summary>Deployment and model rights</summary>
         <p class="sub">
           For live synthesis, check each target separately. “Tested” means this bench ran it. “Published”
           means the vendor documents the path.
@@ -228,7 +195,7 @@
           <a href="./edge.html">CPU trials</a> · <a href="./workstation.html">Workstation trials</a> ·
           <a href="./credits.html">Sources and licenses</a>
         </p>
-      </section>
+      </details>
     </main>
     <footer>
       <div class="shell foot">
