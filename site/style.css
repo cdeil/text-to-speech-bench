@@ -1049,3 +1049,58 @@ footer {
 [hidden] {
   display: none !important;
 }
+
+.bar > nav {
+  margin-inline-start: auto;
+  align-items: center;
+}
+.bar .source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 0.85rem;
+  margin-inline-start: 0.5rem;
+  border-radius: 999px;
+  background: var(--green);
+  color: white;
+  font-size: 0.86rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.bar .source-link:hover {
+  color: white;
+  text-decoration: underline;
+}
+.companion-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.88rem;
+}
+.companion-links a {
+  color: var(--green);
+  font-weight: 600;
+}
+@media (max-width: 650px) {
+  .bar:has(> nav) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.4rem 0.65rem;
+    padding-block: 0.6rem;
+  }
+  .bar > nav {
+    grid-column: 1/-1;
+    grid-row: 2;
+    justify-content: flex-start;
+    margin: 0;
+    flex-wrap: wrap;
+  }
+  .bar:has(> nav) .source-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}

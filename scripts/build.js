@@ -142,7 +142,7 @@ async function build() {
     const html =
       '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
       title +
-      ' · Voice Bench</title><link rel="stylesheet" href="./style.css"><header class="mast"><div class="shell bar"><a class="wordmark" href="./">Voice Bench</a><nav aria-label="Main"><a href="./#listen">Listen</a><a href="./research.html">Research</a><a href="./#compare">Compare</a></nav></div></header><main class="shell article">' +
+      ' · Text-to-speech bench</title><link rel="stylesheet" href="./style.css"><header class="mast"><div class="shell bar"><a class="wordmark" href="./">Text-to-speech bench</a><nav aria-label="Main"><a href="./#listen">Listen</a><a href="./research.html">Research</a><a href="./#compare">Compare</a></nav><a class="source-link" href="https://github.com/cdeil/text-to-speech-bench" aria-label="Text-to-speech bench on GitHub">GitHub <span aria-hidden="true">↗</span></a></div></header><main class="shell article">' +
       body +
       '</main><footer><div class="shell foot"><a href="./">Listening room</a><a href="./audit.html">Listening audit</a><a href="./credits.html">Sources &amp; credits</a></div></footer>' +
       "</html>";

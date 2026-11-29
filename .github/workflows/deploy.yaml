@@ -1,4 +1,4 @@
-name: Deploy listening bench
+name: Deploy text-to-speech bench
 on:
   workflow_dispatch:
   push:
