@@ -1,0 +1,14 @@
+# Listening audit
+
+On 29 November 2026, Whisper transcribed all 96 local first takes from the listening bench: 64 Qwen3-TTS recordings and 32 KittenTTS 2 Pico recordings. The most informative clips to audition are the German time and distance prompt (Kitten Anna and Paul) and the isolated German word *Radius* (Qwen Jules and Pip).
+
+| Prompt | English | German | French | Spanish |
+| --- | --- | --- | --- | --- |
+| Explain a shadow | All six matched the words. | All six matched. | All six matched. | Five matched. For Kitten Pablo, Whisper wrote *que* for interrogative *qué*. The written accent alone cannot establish a pronunciation error. |
+| Celebrate a move | All six matched. | Five matched. For Kitten Paul, Whisper collapsed *blaue Mauer* to *Blaumauer*. Listen for the unstressed vowel between the words. | All six matched. | All six matched. |
+| Read time and distance | All six retained 8:15 and 2.5 km. Whisper wrote *kilometers*. | The four Qwen transcripts preserved both quantities. For Kitten Anna, Whisper wrote *Keim* for *km*. For Kitten Paul, it produced *8 Uhr auf 15 Uhr* for *8:15 Uhr*. | All six transcripts retained the time and distance. The recognizer varied its spacing around *h* and sometimes expanded *km*. | All six retained both quantities. The recognizer varied decimal punctuation and sometimes wrote *kilómetros*. |
+| Say one word | All six returned *radius*. | Four returned *Radius*. For Qwen Jules and Pip, Whisper returned *Radios*. Listen to the last syllable in each. | All six returned *rayon*. | All six returned *radio*. |
+
+**How to read these results.** Each cell covers four Qwen character voices and two Kitten presets. Case-folded word tokens matched exactly for 71 of 96 clips. We ignore punctuation and case but preserve accents, token boundaries and written units. This mechanical count penalizes equally meaningful forms such as *km* and *kilometers*. The table interprets those forms. An ASR disagreement identifies a listening question. Only a listener can judge whether the voice actually mispronounced the word, sounded natural, or delivered the intended emotion.
+
+**Reproduce the audit.** Run `uv run --script scripts/transcribe.py` on Apple Silicon with FFmpeg installed. The script verifies each audio file and prompt hash, decodes the delivered MP3 to mono 16 kHz PCM, and runs Whisper locally with the intended language, temperature zero and no reference text or prior utterance. The JSON records the transcript, MP3 hash, edit count and reference token count for every clip. The script also accepts future OpenAI and Gemini sample manifests. [Script](../scripts/transcribe.py) · [Per-clip transcripts](../site/data/asr.json) · [Whisper model revision](https://huggingface.co/mlx-community/whisper-large-v3-turbo-asr-fp16/tree/624c19c9af5603fa73b83bce14d4aeea96156d18)

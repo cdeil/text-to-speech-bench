@@ -1,0 +1,966 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+  "revision": "624c19c9af5603fa73b83bce14d4aeea96156d18",
+  "records": [
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "6bf79ca4cb579f786694dbf7e7067725e3ed82d18e6c9f248eda75d2a2e912e7",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "5d723c8fd9f2402e3b564856b5330cf87c21833d1ccb524884d7f96877f9c3f8",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "824bb344d1b4e2e6233eac5680740616b18d8405b467aebffd3066b37e16ce5c",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "cd5823765ae26fdae59b833ddd5edb03145384239222a3aa892b1a983127d6ab",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "a2744623db5fbdf7722241dbe6750ca8ab0b130bdba3b3b1985c7104c1160f7c",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "812828bc733a235b10b93eff218b353ea35737db1fd06d3740e38b1380ea121c",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "5dbe0c7e193797500ed534364d086f4bd805c786de5046aba5b17f5f25068b8d",
+      "transcript": "radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "e5fb1ebb6bae9de6657ce8a9bc2fcd7a7d1152f2009ac999c66a47ad48b7fd95",
+      "transcript": "radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "36a8395786eb8b0c1f8415deb7fa0b412474b834a19847769723b89d18834532",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "11ef015dd4a7935987bdf62debf1239102248e0337f7d26afe0546c836c2789a",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "44c38a676d5418dcf729b53def17e90ee32ebc4905a385b37c0c752b63fbcabb",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden, such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "31d6bfe33a21987658ce792d3dfa10c7fea43d62246bc15c88d6942828a6e346",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden, such jetzt einen Weg um die Blaumauer herum.",
+      "wordEdits": 2,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "0c4969c4d734e7a68a90c101a63f6a8ef6e0aaea7c6dad7fca086fd9e4926190",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr, die Brücke ist 2,5 Keim entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "2536b20215b415a3cdaaf3a9ebe87451e485141e8cf780ae91434264fcd23443",
+      "transcript": "Die Wanderung beginnt um 8 Uhr auf 15 Uhr, die Brücke ist 2,5 km entfernt.",
+      "wordEdits": 2,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "a669e0787d4f9eb9058155f3cce0803fc3c8779fb398ae6c108804a22d2a2186",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "4b0b69228ad112c9184dabc22a5ffda20c62ca133b6a500462c777b1cac6dba6",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "46b960d4771269f5373d505562fb6036e98f9ced48a052f00ac7b99d891fbfd7",
+      "transcript": "Tiens un crayon entre une lampe et le mur, que devient son ombre quand tu rapproches le crayon de la lampe.",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "e2606e9cbea976d52a25d80b35c057100de82c63dcf404ca79a65b8f013d45a2",
+      "transcript": "Tiens un crayon entre une lampe et le mur, que devient son ombre quand tu rapproches le crayon de la lampe.",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "95ae35e4ed8dcef861f8f2b7100c085f2f42f24a726ee958576624e284255188",
+      "transcript": "Bien joué, tu as trouvé un raccourci, maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "0b58351d685f82e33df1d5d208307a20479e24b440ed97569ec583723cad430d",
+      "transcript": "Bien joué, tu as trouvé un raccourci, maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "07522c9cc025205ba1f66d82cbd23fbf464fc5cabdd0c8017bb48186f6fd5a30",
+      "transcript": "La randonnée commence à 8 h 15, le pont est à 2,5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "242ae834696805a8b57e4dc79b63b67904faab2e03f14fff3775ccaa9c3cf9c2",
+      "transcript": "La randonnée commence à 8 h 15. Le pont est à 2,5 kilomètres.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "ba629d4fb022924e192824d7442dc82639590aa4d3674ef148cb2c4695643230",
+      "transcript": "Rayon.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "cf7f67f717f15c901591229a3667c14f52a6e59ea5098795fbd329ac9f282070",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "4f14bbe16a1c17ce439509e1b07f994d5ed70d928ce9502349657b44fa6042d3",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "f370a5d3728e85e265a132237565c5f303f6f5575ecfdb2b07ce37183a217261",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared, que le pasa a su sombra cuando acercas el lápiz a la lámpara.",
+      "wordEdits": 1,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "c457e69bd75b777d2bd106f94b3476296bab97089a9bdab88e76e88c5560aec2",
+      "transcript": "Buena jugada, has encontrado un atajo, ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "addf3df928b5bf9ae1d23544cb1a7216d603a6446f42be765619d5535b21a3e2",
+      "transcript": "Buena jugada, has encontrado un atajo, ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "90e4b652895c112f1df27ba21f31a1d847207b827c47ac999b187f5d71c44bc3",
+      "transcript": "La caminata empieza a las 8.15, el puente está a 2.5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "306c7bb1d4b3513cedc64bf7d40df1610a59bf3056648e70e33607b84f6c3f8a",
+      "transcript": "La caminata empieza a las 8.15, el puente está a 2.5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "bc72a601d5bf674e875551afd43008e8b3677a2175064222fc6fe8cf6a879d19",
+      "transcript": "Radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "10893d280f0e5d6891d34bae8e54ccb11c49b41a7e4a8cf7fe8509a9ff1e30bc",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "66d78c2ce47860272598d71ee8820f18f812a07ab44973ac0ea6ca4c1b8b1ba2",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "b89d1000d01ddc51b35d0ef6e333c13f722d5fa04ed50c68dd30e4c6191c1184",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "64ba400ddc285ba667e15319e7a7851567f9c691b5c72f89aa577cedc2ed19df",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "b61d695117f053ec171384c0620bebb28091b9406e6a86e8759ba8511e2222f1",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "30ee1c55bb5f1cbc66f4afd850b541fb81d26bb1fd0090a25144c86d9bfd89cb",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "dfb80af3e3b50e08a86f617a89298caa8847842d15e15522a5b7719030a6b3a9",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "a65e76a6999d4e7310927e5e0766c1a8599526c5ec582819b90d33fd98479232",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "ce3574f89de1f4dab7614ef427903c26d62c0bacd8a8414543b961061b04119f",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "5707a6634e5263e2ede75cf49cf3c5410c7ab57e8cb191b2bac432ac3ccb7f17",
+      "transcript": "« Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ? »",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "848e0a98953183dde9015dc32674b863979a0cc700262d1ab6c8fc6ac26fee07",
+      "transcript": "« Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ? »",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "909d5d9e7dcfe2f18924b5b24bf27e2784d3ef276a3f10ddadcbdccb2ad5991b",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "cff0eaad48e47fd87a2a909e55bf38bf4be7b6e929c287740c99f947c5235207",
+      "transcript": "« Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ? »",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "c1c22a0db225c9396e0d676c04f539319935be49eccfc04ff42f345d007ef024",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "65e522d07dc13cc4a28ae540f8a8484c3b48bcb342854e97c4804bc0881ea2d1",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "4b256c7b10f917e9bdd4466f2f2f3ade6df5299696394840694c47f784faebf8",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "14f2cca3de2f5c70d8c46d28d9899b5f4e8f93a771e18e16c1896232859775c0",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "1a878fcf2f4d34c11f9e5d1772049bc98b4c0bed53bcbcb1a25dff3e0fd5f285",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "e82c7d0db9825574c01f2034959cc6c153b3dd834c81e7e12ae897e4c36c941c",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "cac8165e4f7e804e436f193d1469b8fc05c05c0eb02fffc015a05f7d08590fef",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "07de47e5f719101af918b75bc65611a57c7307c7de67a56f4cac0f465136c160",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "6779cc0dd2fbc2d57feb3a05c76ebf3a3eac1135b8c46a81c525f626c8fb398d",
+      "transcript": "Guter Zug. Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "266aad29d23286e55f79f6b3afe068ce1c9f7ea75d27714657a34eb7ef13421b",
+      "transcript": "Guter Zug! Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "1e046f034360f2d9165a5c70bc6f3849d3fb1e43a2086267ac604c9d02a9334c",
+      "transcript": "Guter Zug. Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "6e4bf27f5cbd50f9161eb1b183dc9f1fca428fe039fae79b42f3080924105c02",
+      "transcript": "Guter Zug! Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "858d3e3405d6822013af263f0cbb01c57aa287b7869ab8773293ebde69bf9e5b",
+      "transcript": "Bien joué. Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "56b590d4f119c815c5925d9435fd234a485d04db3578c680d9fcd32feb62fb2c",
+      "transcript": "Bien joué ! Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "acfe0d18f111d4576b58b6639508ec39831c1353811ed5d7624b89dbc3b959f2",
+      "transcript": "Bien joué, tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "c078d8066ff81681c97af7139303da9ad0d73028f7b3875489829224eb456646",
+      "transcript": "Bien joué ! Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "e88699a53fa71a26566516bba09f13a19baed56f70eda431a24c7f7e91da0872",
+      "transcript": "—Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "d8417499c6781dae531d8a88cfbdf61ae05036120337e4c96a85dfdc8d982f7a",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "de13b1771c38fa92dcef4d3b94d816191c1abf42ee21343ea9a17c509202fea2",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "fb662ca1d87c2a4ac3c4e601fdcaeda87fa44de584ef0027ced3555543f8cfc4",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "d1a9f6fcdc2703a1aca7c878f9a5c02a41f8975766bceb181d467d6a1e3ec20c",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "d5e8f958a9f91086d45fe7aac59f9d096927fcae09ad6e1ae0f44cd71dbfae07",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "30ec96d4cc9756b8bb7f870d751f996eb6c3a11096cce9d1d44d52fab0b07983",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "f0d341faf1c38b2c2b3a3a178a6af82cf24900e7dd027bb892242d29d58d745f",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "821e68bcc9985be6ebd0e3836ddfef516fa4df15fb2196ad97dcc8ceac48c99c",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "f3789523f70ce2bb56de2e070de32ba3104dcc3dac618410374986901ae7ca7b",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "ce00eb5863b2545e8369431eff3515f29fb62f44d63bb05d1bf146932966b0c7",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "d6b1172c6379a9abbff1513677fa13ec4974370aa3e596efaec807ade18b49ad",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "d1b2ab8b0ee92f477f10b24868bdcd4ab1c1c81a53e707cdba96e89d86a31c5a",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "bba9d9362071954a1eda97b97a6104ef4f8b9cea5f46b47d89cd098974f2c064",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "3df56a30f39d46e2c8c524e097e71b52c90dcd151c51e2d285baa6da94e7256b",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "a051ec2c9285a6a65fb9ecf50d407a673236434f709777e3e0ef4a0379d75068",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "d0a342d543e63dd72e36591922401ec6304ec124f984a974233f58b4a668f330",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2,5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "582a88892132ef125666688bc1898af7a80d81bc02f58a15488095997cc3cbb7",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "e61412d9b3a494b3c604621fc0b680e065b27fc2a608cda8c9156f5142394315",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "f6387ec1c4e04ba070664276017272883908af8249c25e3ba1dd6120a67687f1",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "6fd122eb324f9a77864c3c2017da677764f937e46154b43185aa6ee431159e4c",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "77f119af601ae3d603d2158d1b354777f58ca3f891b2e9396eb19de85cfcb126",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "d704935c4648d9605bc1509da7313545a0ac9ba50fe123d09dfba58d41375181",
+      "transcript": "RADIUS",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "b98c03f00028e1a1fa9d561561a49ad67d6f848fcfc2acbb0d88cda77a886f52",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "6d524ddffb4b3c5e69878b59b9af38ab328a0a96ea0cda680782060ac2879e95",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "9619492fc2fa8439bd5b4d1672226abe4d90df0a93f60a4c7e5ee69c59e873dd",
+      "transcript": "Radios",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "ee0a4fba8d4ca52dc891ab0c6a78e5793120ef2a213be395392874102150c003",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "f8961ce359c8d7b869c9122d60a5353d7f59345298ae481ed2afed1d91b33d7a",
+      "transcript": "Radios",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "54c8c0417dbc91049f332ad06421c0b1c265e531e166e4e0e0b0dd90510f2224",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "30a8ce7eed5b12e8309f76427d7416b8ce7fb518862b1c186257e3ff4693d169",
+      "transcript": "Rayon.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "33fea7230012b691dcaf2e822442cfd8b67c429ea5c55459202b7e596d19d0b2",
+      "transcript": "Rayon.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "2ec0c3627d90e310732af3a6689880cadd637251f0be47aa882e51c254a4231b",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "be65e63aa71f6a80a976f87ff91b39018a46ab590a62d9d981c92526300a6787",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "f657972f82753a467b1a52339c0902615aab8ca2b80d86b495d356d5e489f66d",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "c9ce9c5b3d2579d595c977975820f89b6a48414c784ef82c124a1c06e86b1849",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "582cf102be6c5037cc4efdf8590696cf38140cf0ea330f95b7f430c7d3d7b218",
+      "transcript": "Radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    }
+  ]
+}

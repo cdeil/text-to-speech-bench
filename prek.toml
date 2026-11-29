@@ -1,0 +1,10 @@
+[[repos]]
+repo = "local"
+
+[[repos.hooks]]
+id = "web-check"
+name = "Web formatting and lint"
+entry = "make check"
+language = "system"
+files = '\.(js|ts|css|html|toml)$'
+pass_filenames = false
