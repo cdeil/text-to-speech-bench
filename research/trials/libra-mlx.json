@@ -1,0 +1,48 @@
+{
+  "revision": "a29b9e64155bffd08966f180502ca412cb358c92",
+  "backend": "mlx",
+  "runtime": "Darwin",
+  "device": "Apple M5 Pro",
+  "peakDeviceAllocatedBytes": 1435360368,
+  "peakProcessRssBytes": 1285767168,
+  "voice": "Nina",
+  "lang": "en",
+  "warmup": "radius",
+  "records": [
+    {
+      "prompt": "radius",
+      "seconds": 0.17263,
+      "duration": 1.12
+    },
+    {
+      "prompt": "shadow",
+      "seconds": 1.10337,
+      "duration": 7.2
+    },
+    {
+      "prompt": "numbers",
+      "seconds": 0.9385,
+      "duration": 5.36
+    },
+    {
+      "prompt": "equation",
+      "seconds": 0.83854,
+      "duration": 6.0
+    },
+    {
+      "prompt": "acceleration",
+      "seconds": 1.12698,
+      "duration": 8.08
+    },
+    {
+      "prompt": "move",
+      "seconds": 0.71333,
+      "duration": 5.2
+    },
+    {
+      "prompt": "lookout",
+      "seconds": 0.79454,
+      "duration": 5.76
+    }
+  ]
+}

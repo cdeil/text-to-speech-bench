@@ -1,0 +1,93 @@
+[
+  {
+    "id": "radius",
+    "title": "Say one word",
+    "kind": "Vocabulary",
+    "listenFor": "Listen closely to the onset and final sound. A single word gives the synthesizer very little context.",
+    "text": {
+      "en": "Radius.",
+      "de": "Radius.",
+      "fr": "Rayon.",
+      "es": "Radio."
+    },
+    "category": "Basics"
+  },
+  {
+    "id": "shadow",
+    "title": "Explain a shadow",
+    "kind": "Tutoring",
+    "listenFor": "Does the pause leave room to think? Listen for a clear change from explanation to question.",
+    "text": {
+      "en": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "de": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "fr": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "es": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?"
+    },
+    "category": "Education"
+  },
+  {
+    "id": "numbers",
+    "title": "Read time and distance",
+    "kind": "Numbers & units",
+    "listenFor": "Check the time, the decimal separator and the unit. Each engine receives the printed figures.",
+    "text": {
+      "en": "The walk starts at 8:15. The bridge is 2.5 km away.",
+      "de": "Die Wanderung beginnt um 8:15 Uhr. Die Brücke ist 2,5 km entfernt.",
+      "fr": "La randonnée commence à 8 h 15. Le pont est à 2,5 km.",
+      "es": "La caminata empieza a las 8:15. El puente está a 2,5 km."
+    },
+    "category": "Education"
+  },
+  {
+    "id": "equation",
+    "title": "Solve a linear equation",
+    "kind": "Algebra",
+    "listenFor": "Listen for the coefficient, plus sign and equality. The tutor should read the question aloud.",
+    "text": {
+      "en": "Solve 3x + 2 = 14. What is the value of x?",
+      "de": "Löse 3x + 2 = 14. Welchen Wert hat x?",
+      "fr": "Résous 3x + 2 = 14. Quelle est la valeur de x ?",
+      "es": "Resuelve 3x + 2 = 14. ¿Cuánto vale x?"
+    },
+    "category": "Education"
+  },
+  {
+    "id": "acceleration",
+    "title": "Read an acceleration",
+    "kind": "Physics",
+    "listenFor": "Check the decimal, the squared second and the duration. Listen for a clear distinction between speed and acceleration.",
+    "text": {
+      "en": "A cart accelerates at 2.5 m/s² for 4 s. By how much does its speed increase?",
+      "de": "Ein Wagen beschleunigt 4 s lang mit 2,5 m/s². Um wie viel nimmt seine Geschwindigkeit zu?",
+      "fr": "Un chariot accélère à 2,5 m/s² pendant 4 s. De combien sa vitesse augmente-t-elle ?",
+      "es": "Un carrito acelera a 2,5 m/s² durante 4 s. ¿Cuánto aumenta su velocidad?"
+    },
+    "category": "Education"
+  },
+  {
+    "id": "move",
+    "title": "Celebrate a move",
+    "kind": "Game feedback",
+    "listenFor": "Can you hear delight in the first phrase and a useful, quieter hint in the second?",
+    "text": {
+      "en": "Nice move! You found a shortcut. Now look for a path around the blue wall.",
+      "de": "Guter Zug! Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "fr": "Bien joué ! Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "es": "¡Buena jugada! Has encontrado un atajo. Ahora busca un camino que rodee el muro azul."
+    },
+    "category": "Game"
+  },
+  {
+    "id": "lookout",
+    "title": "Speak as the lookout",
+    "kind": "Character dialogue",
+    "listenFor": "The lookout whispers a warning, then gives an urgent command. Listen for the change in delivery.",
+    "text": {
+      "en": "Hush, traveller. Those footsteps are getting closer. Quick, pull the bronze lever!",
+      "de": "Psst, Reisender. Diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel!",
+      "fr": "Chut, voyageur. Ces pas se rapprochent. Vite, tire le levier en bronze !",
+      "es": "Silencio, viajero. Esos pasos se acercan. ¡Rápido, tira de la palanca de bronce!"
+    },
+    "category": "Game"
+  }
+]

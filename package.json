@@ -1,0 +1,19 @@
+{
+  "name": "text-to-speech-bench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "vp check",
+    "format": "vp check --fix",
+    "build": "bun scripts/build.js",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "vite-plus": "1.8.0"
+  }
+}

@@ -1,0 +1,1275 @@
+{
+  "date": "2026-11-29",
+  "host": {
+    "chip": "Apple M5 Pro",
+    "ramGiB": 24,
+    "os": "macOS 27.2.1",
+    "note": "Shared host under memory pressure. Emulator results establish runtime compatibility. Single observations have no physical-device performance interpretation."
+  },
+  "runtimes": {
+    "mac": "macOS 27.2.1 arm64",
+    "iphone": "iPhone 17 Simulator, iOS 27.2",
+    "ipad": "iPad (A16) Simulator, iPadOS 27.2",
+    "android": "Android Emulator, Android 16 API 36 (arm64-v8a, Google Play system image revision 7), guest MemTotal 2531868 KiB",
+    "iphone-webview": "In-app WKWebView, iPhone 17 Simulator",
+    "ipad-webview": "In-app WKWebView, iPad (A16) Simulator",
+    "android-webview": "In-app Android System WebView 156.0.8078.47",
+    "android-chrome": "Chrome 133.0.6943.137 in Android Emulator"
+  },
+  "model": {
+    "id": "KittenML/kitten-tts-2-pico",
+    "revision": "a5632deac7d92f6178db814d933eba746a97f2dc",
+    "sha256ByLanguage": {
+      "en": "1968e082b71154a1e0e64ebea01d659b75683729b23869d021e183364dcd338a",
+      "de": "882d9b2bb7605751841398a5cc098973ac3c7b062929c22197ba80dbe1c96c51",
+      "fr": "be95ec17285261d8bebdc2781ba3452539cd1e8aaa9b2122aec00d6b56a9aaf4",
+      "es": "ebb705619f5c3aa8e51b5dc18fe197ad2a4eb016137cb1dad1de81593baa7bee"
+    },
+    "workerSha256": "efa79773879790ea7917e9567d4a92dd3af7c111f8aa4bb377df807a2138f4e9",
+    "transport": "Loopback mirror of exact pinned graph bytes, verified by the production worker. One WASM thread."
+  },
+  "measurements": {
+    "native": "One mono PCM synthesis each for radius and shadow per language. Apple reports the first non-empty callback and loop observation of stream termination. Android uses first onAudioAvailable and onDone. Duration is computed from PCM. Each Apple clip uses a fresh process. Android reuses one engine.",
+    "kitten": "One load and one warm pass per locale in the same worker, using shadow. bufferMs runs from sending to complete PCM. inferenceMs is the worker timer. Browser microphone and speaker are unused.",
+    "web-speech": "Muted live system playback of radius, localService voices only. elapsedMs includes any waiting behind prior languages. Completion events supply no PCM or language/quality verification."
+  },
+  "native": {
+    "mac": [
+      {
+        "duration": 0.9083,
+        "firstBufferSeconds": 3.71053,
+        "frames": 20028,
+        "matchingVoices": 41,
+        "peak": 0.51761,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 3.75129,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "radius",
+        "lang": "en",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.81311,
+        "firstBufferSeconds": 1.79444,
+        "frames": 17929,
+        "matchingVoices": 9,
+        "peak": 0.7355,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.82477,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "radius",
+        "lang": "de",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.64735,
+        "firstBufferSeconds": 0.96892,
+        "frames": 14274,
+        "matchingVoices": 18,
+        "peak": 0.69366,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.00155,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "radius",
+        "lang": "fr",
+        "textHash": "e4ddc9d92bf610a135852ebe6d7911ee00206aa4001704b566aa5db4b248c2ec"
+      },
+      {
+        "duration": 0.6478,
+        "firstBufferSeconds": 1.0643,
+        "frames": 14284,
+        "matchingVoices": 18,
+        "peak": 0.452,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.08478,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "radius",
+        "lang": "es",
+        "textHash": "382f2183fb2d1ad9fd274d9646ef62f5824458c140c9d09090cc3a87408d0ac9"
+      },
+      {
+        "duration": 5.96785,
+        "firstBufferSeconds": 1.2154,
+        "frames": 131591,
+        "matchingVoices": 41,
+        "peak": 0.71768,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.44163,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "shadow",
+        "lang": "en",
+        "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1"
+      },
+      {
+        "duration": 7.20884,
+        "firstBufferSeconds": 5.13252,
+        "frames": 158955,
+        "matchingVoices": 9,
+        "peak": 0.90143,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 5.29802,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "shadow",
+        "lang": "de",
+        "textHash": "29d605f778f9438aae537d1a44205008ddff429296c4cf68834e1cdd2714fbd5"
+      },
+      {
+        "duration": 5.6039,
+        "firstBufferSeconds": 0.85351,
+        "frames": 123566,
+        "matchingVoices": 18,
+        "peak": 0.99997,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 0.95738,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "shadow",
+        "lang": "fr",
+        "textHash": "be689f60d7c73ade53d02c665b3494df09bb72a49f334bf1b896870df9f17fb3"
+      },
+      {
+        "duration": 5.30871,
+        "firstBufferSeconds": 0.89799,
+        "frames": 117057,
+        "matchingVoices": 18,
+        "peak": 0.55249,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.03621,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "shadow",
+        "lang": "es",
+        "textHash": "6424ede52535e8a656ef0a76ff661e476296dccc9df793f7c7568013a2bf917d"
+      }
+    ],
+    "iphone": [
+      {
+        "duration": 0.98971,
+        "firstBufferSeconds": 4.60175,
+        "frames": 21823,
+        "matchingVoices": 25,
+        "peak": 0.50095,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 4.63075,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "radius",
+        "lang": "en",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.81311,
+        "firstBufferSeconds": 0.93209,
+        "frames": 17929,
+        "matchingVoices": 1,
+        "peak": 0.7355,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 0.95315,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "radius",
+        "lang": "de",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.64735,
+        "firstBufferSeconds": 1.7367,
+        "frames": 14274,
+        "matchingVoices": 2,
+        "peak": 0.69366,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.76097,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "radius",
+        "lang": "fr",
+        "textHash": "e4ddc9d92bf610a135852ebe6d7911ee00206aa4001704b566aa5db4b248c2ec"
+      },
+      {
+        "duration": 0.6478,
+        "firstBufferSeconds": 4.44535,
+        "frames": 14284,
+        "matchingVoices": 2,
+        "peak": 0.452,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 4.48737,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "radius",
+        "lang": "es",
+        "textHash": "382f2183fb2d1ad9fd274d9646ef62f5824458c140c9d09090cc3a87408d0ac9"
+      },
+      {
+        "duration": 6.13039,
+        "firstBufferSeconds": 8.45855,
+        "frames": 135175,
+        "matchingVoices": 25,
+        "peak": 0.76163,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 8.60475,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "shadow",
+        "lang": "en",
+        "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1"
+      },
+      {
+        "duration": 7.24367,
+        "firstBufferSeconds": 1.47484,
+        "frames": 159723,
+        "matchingVoices": 1,
+        "peak": 0.90143,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.58748,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "shadow",
+        "lang": "de",
+        "textHash": "29d605f778f9438aae537d1a44205008ddff429296c4cf68834e1cdd2714fbd5"
+      },
+      {
+        "duration": 5.6039,
+        "firstBufferSeconds": 2.67593,
+        "frames": 123566,
+        "matchingVoices": 2,
+        "peak": 0.99997,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 2.76371,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "shadow",
+        "lang": "fr",
+        "textHash": "be689f60d7c73ade53d02c665b3494df09bb72a49f334bf1b896870df9f17fb3"
+      },
+      {
+        "duration": 5.30871,
+        "firstBufferSeconds": 1.19514,
+        "frames": 117057,
+        "matchingVoices": 2,
+        "peak": 0.56833,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.31557,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "shadow",
+        "lang": "es",
+        "textHash": "6424ede52535e8a656ef0a76ff661e476296dccc9df793f7c7568013a2bf917d"
+      }
+    ],
+    "ipad": [
+      {
+        "duration": 0.9083,
+        "firstBufferSeconds": 1.61553,
+        "frames": 20028,
+        "matchingVoices": 25,
+        "peak": 0.51761,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.65154,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "radius",
+        "lang": "en",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.81311,
+        "firstBufferSeconds": 0.86655,
+        "frames": 17929,
+        "matchingVoices": 1,
+        "peak": 0.7355,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 0.90228,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "radius",
+        "lang": "de",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "duration": 0.64735,
+        "firstBufferSeconds": 0.99086,
+        "frames": 14274,
+        "matchingVoices": 2,
+        "peak": 0.69366,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.02194,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "radius",
+        "lang": "fr",
+        "textHash": "e4ddc9d92bf610a135852ebe6d7911ee00206aa4001704b566aa5db4b248c2ec"
+      },
+      {
+        "duration": 0.6478,
+        "firstBufferSeconds": 1.4455,
+        "frames": 14284,
+        "matchingVoices": 2,
+        "peak": 0.452,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.46694,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "radius",
+        "lang": "es",
+        "textHash": "382f2183fb2d1ad9fd274d9646ef62f5824458c140c9d09090cc3a87408d0ac9"
+      },
+      {
+        "duration": 6.142,
+        "firstBufferSeconds": 1.49062,
+        "frames": 135431,
+        "matchingVoices": 25,
+        "peak": 0.76907,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.61042,
+        "voice": "Daniel",
+        "voiceLocale": "en-GB",
+        "prompt": "shadow",
+        "lang": "en",
+        "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1"
+      },
+      {
+        "duration": 7.23206,
+        "firstBufferSeconds": 5.48051,
+        "frames": 159467,
+        "matchingVoices": 1,
+        "peak": 0.90143,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 5.67189,
+        "voice": "Anna",
+        "voiceLocale": "de-DE",
+        "prompt": "shadow",
+        "lang": "de",
+        "textHash": "29d605f778f9438aae537d1a44205008ddff429296c4cf68834e1cdd2714fbd5"
+      },
+      {
+        "duration": 5.6039,
+        "firstBufferSeconds": 4.76306,
+        "frames": 123566,
+        "matchingVoices": 2,
+        "peak": 0.99997,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 4.89909,
+        "voice": "Thomas",
+        "voiceLocale": "fr-FR",
+        "prompt": "shadow",
+        "lang": "fr",
+        "textHash": "be689f60d7c73ade53d02c665b3494df09bb72a49f334bf1b896870df9f17fb3"
+      },
+      {
+        "duration": 5.30871,
+        "firstBufferSeconds": 0.99283,
+        "frames": 117057,
+        "matchingVoices": 2,
+        "peak": 0.56833,
+        "sampleRate": 22050,
+        "status": "ok",
+        "totalSeconds": 1.11737,
+        "voice": "Mónica",
+        "voiceLocale": "es-ES",
+        "prompt": "shadow",
+        "lang": "es",
+        "textHash": "6424ede52535e8a656ef0a76ff661e476296dccc9df793f7c7568013a2bf917d"
+      }
+    ],
+    "android": [
+      {
+        "prompt": "radius",
+        "lang": "en",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 9,
+        "voice": "en-US-language",
+        "voiceLocale": "en-US",
+        "status": "ok",
+        "firstBufferSeconds": 0.302,
+        "totalSeconds": 0.303,
+        "pcmBytes": 40440,
+        "sampleRate": 24000,
+        "duration": 0.8425,
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "prompt": "radius",
+        "lang": "de",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332"
+      },
+      {
+        "prompt": "radius",
+        "lang": "fr",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "e4ddc9d92bf610a135852ebe6d7911ee00206aa4001704b566aa5db4b248c2ec"
+      },
+      {
+        "prompt": "radius",
+        "lang": "es",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "382f2183fb2d1ad9fd274d9646ef62f5824458c140c9d09090cc3a87408d0ac9"
+      },
+      {
+        "prompt": "shadow",
+        "lang": "en",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 9,
+        "voice": "en-US-language",
+        "voiceLocale": "en-US",
+        "status": "ok",
+        "firstBufferSeconds": 0.121,
+        "totalSeconds": 0.364,
+        "pcmBytes": 292976,
+        "sampleRate": 24000,
+        "duration": 6.10367,
+        "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1"
+      },
+      {
+        "prompt": "shadow",
+        "lang": "de",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "29d605f778f9438aae537d1a44205008ddff429296c4cf68834e1cdd2714fbd5"
+      },
+      {
+        "prompt": "shadow",
+        "lang": "fr",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "be689f60d7c73ade53d02c665b3494df09bb72a49f334bf1b896870df9f17fb3"
+      },
+      {
+        "prompt": "shadow",
+        "lang": "es",
+        "engine": "com.google.android.tts",
+        "installedLocalVoices": 0,
+        "status": "no-installed-local-voice",
+        "textHash": "6424ede52535e8a656ef0a76ff661e476296dccc9df793f7c7568013a2bf917d"
+      }
+    ]
+  },
+  "browser": {
+    "android-chrome": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 6949,
+        "inferenceMs": 1993,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7909
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 2332,
+        "inferenceMs": 2300,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7774
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 8030,
+        "inferenceMs": 2822,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 3373,
+        "inferenceMs": 3346,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 6877,
+        "inferenceMs": 2794,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3173
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 1403,
+        "inferenceMs": 1397,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3178
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 5261,
+        "inferenceMs": 2043,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7658
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 1646,
+        "inferenceMs": 1642,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7701
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      },
+      {
+        "kind": "web-inventory-tap",
+        "localCounts": {
+          "en": 5,
+          "de": 1,
+          "fr": 2,
+          "es": 2
+        }
+      },
+      {
+        "kind": "web-speech",
+        "lang": "en",
+        "voice": "English Australia",
+        "started": true,
+        "elapsedMs": 1156
+      },
+      {
+        "kind": "web-speech",
+        "lang": "de",
+        "voice": "German Germany",
+        "started": true,
+        "elapsedMs": 3094
+      },
+      {
+        "kind": "web-speech",
+        "lang": "fr",
+        "voice": "French Canada",
+        "started": true,
+        "elapsedMs": 4103
+      },
+      {
+        "kind": "web-speech",
+        "lang": "es",
+        "voice": "Spanish Spain",
+        "started": true,
+        "elapsedMs": 5340
+      }
+    ],
+    "android-webview": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (Linux; Android 16; sdk_gphone64_arm64 Build/BE2A.250530.026.D1; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 6190,
+        "inferenceMs": 1876,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7881
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 1501,
+        "inferenceMs": 1497,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.793
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 4251,
+        "inferenceMs": 1403,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 1391,
+        "inferenceMs": 1378,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 3511,
+        "inferenceMs": 995,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3198
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 919,
+        "inferenceMs": 907,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3175
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2992,
+        "inferenceMs": 1192,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7751
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 988,
+        "inferenceMs": 983,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7744
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      },
+      {
+        "kind": "web-inventory-tap",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      }
+    ],
+    "ipad-webview": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 3489,
+        "inferenceMs": 909,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7895
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 847,
+        "inferenceMs": 843,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7791
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2452,
+        "inferenceMs": 1025,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 991,
+        "inferenceMs": 986,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2210,
+        "inferenceMs": 866,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3151
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 924,
+        "inferenceMs": 922,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3193
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2904,
+        "inferenceMs": 1568,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7714
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 975,
+        "inferenceMs": 967,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7671
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      },
+      {
+        "kind": "web-inventory-tap",
+        "localCounts": {
+          "en": 25,
+          "de": 1,
+          "fr": 2,
+          "es": 2
+        }
+      },
+      {
+        "kind": "web-speech",
+        "lang": "en",
+        "voice": "Karen",
+        "started": true,
+        "elapsedMs": 2787
+      },
+      {
+        "kind": "web-speech",
+        "lang": "de",
+        "voice": "Anna",
+        "started": true,
+        "elapsedMs": 3604
+      },
+      {
+        "kind": "web-speech",
+        "lang": "fr",
+        "voice": "Amélie",
+        "started": true,
+        "elapsedMs": 4242
+      },
+      {
+        "kind": "web-speech",
+        "lang": "es",
+        "voice": "Mónica",
+        "started": true,
+        "elapsedMs": 4882
+      }
+    ],
+    "ipad": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2929,
+        "inferenceMs": 920,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7983
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 856,
+        "inferenceMs": 852,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7839
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2165,
+        "inferenceMs": 1037,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 932,
+        "inferenceMs": 927,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2084,
+        "inferenceMs": 893,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3156
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 985,
+        "inferenceMs": 982,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3146
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2260,
+        "inferenceMs": 853,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7675
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 867,
+        "inferenceMs": 862,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7672
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      }
+    ],
+    "iphone-webview": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2316,
+        "inferenceMs": 733,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7927
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 738,
+        "inferenceMs": 734,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7945
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2519,
+        "inferenceMs": 1329,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 1153,
+        "inferenceMs": 1146,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 1814,
+        "inferenceMs": 715,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.321
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 742,
+        "inferenceMs": 740,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3174
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2189,
+        "inferenceMs": 1095,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7676
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 802,
+        "inferenceMs": 797,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7666
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      }
+    ],
+    "iphone": [
+      {
+        "kind": "browser",
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+        "secure": true
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 3463,
+        "inferenceMs": 716,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7875
+      },
+      {
+        "kind": "kitten",
+        "lang": "en",
+        "voice": "Edith",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 715,
+        "inferenceMs": 712,
+        "rate": 24000,
+        "frames": 148200,
+        "peak": 0.7841
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 2009,
+        "inferenceMs": 1033,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "de",
+        "voice": "Anna",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 778,
+        "inferenceMs": 773,
+        "rate": 24000,
+        "frames": 176400,
+        "peak": 1
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 1483,
+        "inferenceMs": 695,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3173
+      },
+      {
+        "kind": "kitten",
+        "lang": "fr",
+        "voice": "Amelie",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 836,
+        "inferenceMs": 833,
+        "rate": 24000,
+        "frames": 150000,
+        "peak": 0.3189
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "load",
+        "source": "fetched weights",
+        "bufferMs": 1510,
+        "inferenceMs": 672,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7729
+      },
+      {
+        "kind": "kitten",
+        "lang": "es",
+        "voice": "Sofia",
+        "phase": "warm",
+        "source": "warm session",
+        "bufferMs": 693,
+        "inferenceMs": 691,
+        "rate": 24000,
+        "frames": 147000,
+        "peak": 0.7674
+      },
+      {
+        "kind": "web-inventory",
+        "localCounts": {
+          "en": 0,
+          "de": 0,
+          "fr": 0,
+          "es": 0
+        }
+      },
+      {
+        "kind": "web-inventory-tap",
+        "localCounts": {
+          "en": 25,
+          "de": 1,
+          "fr": 2,
+          "es": 2
+        }
+      },
+      {
+        "kind": "web-speech",
+        "lang": "en",
+        "voice": "Karen",
+        "started": true,
+        "elapsedMs": 3153
+      }
+    ]
+  },
+  "androidMemoryKiB": {
+    "unit": "KiB",
+    "scope": "Point samples after runs. PSS is proportional resident memory, RSS is process resident memory. Timing differs per snapshot. Excludes shared TTS service, kernel and graphics. No high-water mark.",
+    "platformProbeAfterSynthesis": {
+      "pss": 44713,
+      "rss": 66028
+    },
+    "webViewAppAfterSynthesis": {
+      "pss": 62746,
+      "rss": 101244
+    },
+    "webViewRendererAfterSynthesis": {
+      "pss": 75586,
+      "rss": 107192
+    }
+  },
+  "androidTtsPackage": "com.google.android.tts (googletts.google-speech-apk_20261014.00_p0.999754440)",
+  "physicalMobileTested": false
+}

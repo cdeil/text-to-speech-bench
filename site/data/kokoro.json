@@ -1,0 +1,233 @@
+[
+  {
+    "engine": "kokoro",
+    "prompt": "radius",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332",
+    "file": "audio/kokoro-en-af_heart-radius.mp3",
+    "duration": 0.896,
+    "seconds": 0.301746,
+    "sha256": "dd39296237a70968b18a3dc83702fa8feab2141af10da05b863f3f3b97e07950"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "shadow",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1",
+    "file": "audio/kokoro-en-af_heart-shadow.mp3",
+    "duration": 6.1866666666666665,
+    "seconds": 1.309369,
+    "sha256": "827133a2f6fc897b9908890dae7bf5b22f557e26acfa886f4e676cff87f331af"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "numbers",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "794c102b3c1892ff7e1c80cc592fdea7e46105657933f9ceaa0898ac4ac90009",
+    "file": "audio/kokoro-en-af_heart-numbers.mp3",
+    "duration": 4.608,
+    "seconds": 0.976361,
+    "sha256": "f85819a85cc8417e5f1eaba84980dc051a9b8044ab7d2e690ebb0729490168b2"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "equation",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "36385e9728eb775a7c4a6e63cf4d0e7d9145df9f8ccd71c75eafa5bcfd46de18",
+    "file": "audio/kokoro-en-af_heart-equation.mp3",
+    "duration": 4.096,
+    "seconds": 1.028501,
+    "sha256": "2348680ed73768d0e26da010db65b16b8e1a3e99cab303d4da86ae1c4628994e"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "acceleration",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "37faa2c5ecb3761b16c5f895864aa398e63bb85f1ef1d6cdff803dda7829309a",
+    "file": "audio/kokoro-en-af_heart-acceleration.mp3",
+    "duration": 6.293333333333333,
+    "seconds": 1.714026,
+    "sha256": "29fe769d1a79ffeadf32a3dfb42dd578f54dd14be33ede0cf0ef0f7a4778b4e8"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "move",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "60a2e16627429b66b248732c4e3e58f5c02ede9c46f2dcfaff5c2017b71690f1",
+    "file": "audio/kokoro-en-af_heart-move.mp3",
+    "duration": 4.352,
+    "seconds": 1.185815,
+    "sha256": "2b699ad093dfa3c11fdd69fe648a7fd7f3e58af5ce7eec8ab068238b77d21264"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "lookout",
+    "lang": "en",
+    "voice": "af_heart",
+    "textHash": "991f66b4d4b60b6f14fc78757c75e64e2018b49e99ba1d9a1e1706f006397ff4",
+    "file": "audio/kokoro-en-af_heart-lookout.mp3",
+    "duration": 4.501333333333333,
+    "seconds": 1.467102,
+    "sha256": "d19cc135c559476ec744f528bc0d5ca7a560f592f2d0783f00c4e5555ca78455"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "radius",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "e4ddc9d92bf610a135852ebe6d7911ee00206aa4001704b566aa5db4b248c2ec",
+    "file": "audio/kokoro-fr-ff_siwis-radius.mp3",
+    "duration": 0.704,
+    "seconds": 0.283722,
+    "sha256": "e4e208bd722712c5eb6b5472c4c18e725b5a4d9e097e7173a713bc3ab0c575f2"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "shadow",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "be689f60d7c73ade53d02c665b3494df09bb72a49f334bf1b896870df9f17fb3",
+    "file": "audio/kokoro-fr-ff_siwis-shadow.mp3",
+    "duration": 5.568,
+    "seconds": 1.446553,
+    "sha256": "6fc9a8413c92acf8ea94291a719cc799c3ad9592a79fcad8af98f6f34f7acb85"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "numbers",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "08b7cd78136ca5287aa341cdee2b3429c193faf28100575cbbafc6fa9b8df45d",
+    "file": "audio/kokoro-fr-ff_siwis-numbers.mp3",
+    "duration": 4.8,
+    "seconds": 3.067958,
+    "sha256": "d5f48481106de685c75ffae53f5416886c65e64142e4822f1ac519ecd5c02b38"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "equation",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "977237199a4509dbfd1f16162acfa769ea18ef6092fb5baa2379cadf9ded6e68",
+    "file": "audio/kokoro-fr-ff_siwis-equation.mp3",
+    "duration": 3.477333333333333,
+    "seconds": 0.963325,
+    "sha256": "8419e15e19645ced35352ee3dbf86bfe8979f57191af4074288fe4802a087abf"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "acceleration",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "f05a8f3f2eb6155f12e55074c9005af3669a31650f15b35c695e9a575207bafe",
+    "file": "audio/kokoro-fr-ff_siwis-acceleration.mp3",
+    "duration": 6.677333333333333,
+    "seconds": 1.509964,
+    "sha256": "11e8c57accafe3e3bb682a2a7b7c80759f0b309c990e62d961014537f504f404"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "move",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "730859d0fa2b39966ec8ba4328a86ba8f86183fc2ab2b69a06585bd9c8820244",
+    "file": "audio/kokoro-fr-ff_siwis-move.mp3",
+    "duration": 5.12,
+    "seconds": 1.259544,
+    "sha256": "62500d6b815b121b6ed043d9e5646256fb7c8b2befab5874d34800ddaecab482"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "lookout",
+    "lang": "fr",
+    "voice": "ff_siwis",
+    "textHash": "8d2ca8d093ae8878b67a701cc3b5539e7d468953ef8f94b231d05cd6d5d78fde",
+    "file": "audio/kokoro-fr-ff_siwis-lookout.mp3",
+    "duration": 3.904,
+    "seconds": 0.875676,
+    "sha256": "3479538cac2215a3608c85cfb584c954543d11f7ecd4b25bd19f1febdfbf336d"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "radius",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "382f2183fb2d1ad9fd274d9646ef62f5824458c140c9d09090cc3a87408d0ac9",
+    "file": "audio/kokoro-es-ef_dora-radius.mp3",
+    "duration": 0.6826666666666666,
+    "seconds": 0.150777,
+    "sha256": "e511f5df4eabb867dac8bc42f614cc846f600f047957ded553a34926b5159988"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "shadow",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "6424ede52535e8a656ef0a76ff661e476296dccc9df793f7c7568013a2bf917d",
+    "file": "audio/kokoro-es-ef_dora-shadow.mp3",
+    "duration": 5.952,
+    "seconds": 1.138706,
+    "sha256": "30bb1980de45127aa870acd1b5ddb6ef1985f843ed782eb9108bb09a361c16db"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "numbers",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "d535ac1d6026308a49a2ffd2cb3f561be41a52e0008a76cc2b8ad8ebec72df48",
+    "file": "audio/kokoro-es-ef_dora-numbers.mp3",
+    "duration": 4.544,
+    "seconds": 0.92243,
+    "sha256": "b7214baa37fdd5e156c21cd02ec1fa66a6d17688de8816b7884c021d0a2aa80e"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "equation",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "3edd939f53d1395f142afe65d6f5a8e88f15ef76a0480ee7561fbad405a94d31",
+    "file": "audio/kokoro-es-ef_dora-equation.mp3",
+    "duration": 3.584,
+    "seconds": 0.935513,
+    "sha256": "f5adf8a52386b4b4cf106ea5ce161b585cb9995293930b0593c9d3fc534ebc87"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "acceleration",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "75be3005bf27fd4bf27e96286fb7b3f5a9bfae2ff7796a0fd6a9882fb9395964",
+    "file": "audio/kokoro-es-ef_dora-acceleration.mp3",
+    "duration": 5.8453333333333335,
+    "seconds": 1.293615,
+    "sha256": "842d314b653ba085b572d38ee462d290e9595829ff97caf42fd417c57aeb154d"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "move",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "f90557031cf0198be5816900e83d0e7c10d7d7fe7638eff7eebc4c39e93464bf",
+    "file": "audio/kokoro-es-ef_dora-move.mp3",
+    "duration": 4.928,
+    "seconds": 1.202268,
+    "sha256": "746d3dea77fe14f8a3733167e325aceb0077aa66b172f654939b223ae04d5be8"
+  },
+  {
+    "engine": "kokoro",
+    "prompt": "lookout",
+    "lang": "es",
+    "voice": "ef_dora",
+    "textHash": "40f14f2496a1a6c47b17d7487e86cc9587f52b7112157c694577e507c121f032",
+    "file": "audio/kokoro-es-ef_dora-lookout.mp3",
+    "duration": 4.565333333333333,
+    "seconds": 1.233881,
+    "sha256": "b7c44c58e700ef0ccf58ae1f3c3292ae7d9d9168f129a7377f9db60072846f9c"
+  }
+]

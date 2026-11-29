@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f0" />
+    <title>Pocket TTS · Voice Bench</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      .pocket {
+        width: min(720px, calc(100% - 2.5rem));
+        margin: 3rem auto 4rem;
+      }
+      .pocket h1 {
+        font: 400 clamp(3.5rem, 9vw, 5.6rem)/1 var(--serif);
+        letter-spacing: -0.045em;
+        margin: 0 0 0.8rem;
+      }
+      .pocket h2 {
+        font: 400 1.75rem/1.1 var(--serif);
+        margin: 0 0 0.8rem;
+      }
+      .pocket p {
+        margin: 0.65rem 0;
+      }
+      .pocket section {
+        border-top: 1px solid var(--line);
+        padding-top: 1.55rem;
+        margin-top: 1.55rem;
+      }
+      .pocket label {
+        display: block;
+        font-weight: 650;
+      }
+      .pocket .save {
+        margin: 0.85rem 0;
+        font-weight: 450;
+      }
+      .pocket textarea,
+      .pocket select {
+        font: inherit;
+        color: var(--ink);
+        border: 1px solid #8a9990;
+        background: var(--white);
+        border-radius: 0.45rem;
+        padding: 0.55rem;
+        width: 100%;
+      }
+      .pocket textarea {
+        display: block;
+        margin-top: 0.35rem;
+        resize: vertical;
+        min-height: 5rem;
+      }
+      .pocket textarea:focus-visible {
+        outline: 3px solid #247658;
+        outline-offset: 3px;
+      }
+      .pocket .fields {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8rem;
+        margin-bottom: 0.9rem;
+      }
+      .pocket .actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+        margin-top: 0.8rem;
+      }
+      .pocket button {
+        font: 650 0.96rem/1.2 var(--sans);
+        border: 1px solid var(--green);
+        background: var(--green);
+        color: white;
+        border-radius: 0.5rem;
+        padding: 0.65rem 0.85rem;
+      }
+      .pocket button.secondary {
+        background: transparent;
+        color: var(--green);
+      }
+      .pocket .status {
+        color: var(--green);
+        min-height: 1.6em;
+      }
+      .pocket .notes {
+        font-size: 0.93rem;
+        color: var(--muted);
+      }
+      .pocket progress {
+        width: 100%;
+        accent-color: var(--green);
+      }
+      .pocket table {
+        width: 100%;
+        border-collapse: collapse;
+        font-variant-numeric: tabular-nums;
+      }
+      .pocket th,
+      .pocket td {
+        padding: 0.35rem 0.2rem;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+      }
+      @media (max-width: 480px) {
+        .pocket {
+          margin-top: 2rem;
+        }
+        .pocket .fields {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="shell bar">
+        <a class="wordmark" href="./"
+          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Voice Bench</a
+        ><a href="./#listen">Listening bench</a>
+      </div>
+    </header>
+    <main class="pocket">
+      <h1>Pocket TTS</h1>
+      <p>
+        Type your own text and hear it spoken on this device. Four languages share one multilingual CPU
+        model.
+      </p>
+      <section aria-labelledby="install-heading">
+        <h2 id="install-heading">Load the voice model</h2>
+        <p>
+          The first use downloads <strong>760 MB</strong> from Hugging Face plus a MediaPipe runtime (about
+          22 MB uncompressed) from jsDelivr. Text and generated audio stay in this browser.
+        </p>
+        <label class="save"
+          ><input type="checkbox" id="keep" checked /> Save the model on this device for later visits</label
+        >
+        <div class="actions">
+          <button type="button" id="load">Download and load model</button
+          ><button type="button" id="unload" class="secondary" hidden>Unload model</button
+          ><button type="button" id="forget" class="secondary" hidden>Delete saved model</button>
+        </div>
+        <p id="status" class="status" role="status">Model not loaded.</p>
+        <p id="fallback" hidden>
+          <a href="./#listen">Try Kitten Pico on this device in the listening bench</a> (choose the live
+          Kitten engine).
+        </p>
+        <progress id="progress" max="100" aria-label="Model download progress" hidden></progress>
+      </section>
+      <section aria-labelledby="speak-heading">
+        <h2 id="speak-heading">Speak your text</h2>
+        <div class="fields">
+          <label for="language"
+            >Language<select id="language">
+              <option value="en">English</option>
+              <option value="de">Deutsch</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+            </select></label
+          ><label for="voice">Voice<select id="voice"></select></label>
+        </div>
+        <label for="utterance">Text</label><textarea id="utterance" rows="3" spellcheck="true"></textarea>
+        <div class="actions">
+          <button id="speak" type="button" disabled>Speak</button
+          ><button id="stop" class="secondary" type="button" disabled>Stop</button>
+        </div>
+        <p id="timing" class="status" role="status"></p>
+      </section>
+      <section class="notes" aria-labelledby="evidence-heading">
+        <h2 id="evidence-heading">Desktop browser trial</h2>
+        <p>
+          Chrome 158 on an Apple M5 Pro with 24 GiB ran a previously unseen sentence in each language on 29
+          November 2026. The model was loaded before each timed call, including the first English call.
+          First PCM measures model output in the worker. The audio device adds playback latency.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Language / voice</th>
+              <th scope="col">First PCM</th>
+              <th scope="col">Full clip</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>EN · Marius</td>
+              <td>92 ms</td>
+              <td>552 ms</td>
+            </tr>
+            <tr>
+              <td>DE · Juergen</td>
+              <td>122 ms</td>
+              <td>661 ms</td>
+            </tr>
+            <tr>
+              <td>FR · Estelle</td>
+              <td>126 ms</td>
+              <td>511 ms</td>
+            </tr>
+            <tr>
+              <td>ES · Lola</td>
+              <td>117 ms</td>
+              <td>584 ms</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          <a href="./trials/pocket-web.json">Desktop trial measurements and exact input text</a>
+        </p>
+        <p>
+          The four clips lasted 2.00–2.72 seconds and all carried a nonzero 24 kHz mono signal. Initial
+          transfer and setup took 14.8 s on the test connection. Browser storage limits, memory and download
+          speed vary by device.
+        </p>
+        <p>
+          Kyutai created Pocket TTS and its voice embeddings. The LiteRT community quantized and packaged
+          the model. This page loads revision <code>00c866f</code> of the CC BY 4.0 multilingual release and
+          Google’s Apache-2.0 MediaPipe Tasks Audio 1.2.3.
+          <a
+            href="https://huggingface.co/litert-community/pocket-tts/tree/00c866f2397788f514ab6bbcb931be22afc3b58f"
+            >Pinned model</a
+          >
+          · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+          <a href="https://developers.google.com/edge/mediapipe/solutions/audio/text_to_speech/index"
+            >MediaPipe and voice catalogue</a
+          >
+        </p>
+      </section>
+    </main>
+    <script type="module" src="./pocket-live.js"></script>
+  </body>
+</html>
