@@ -5,7 +5,7 @@
 """Transcribe first takes with local Whisper and flag lexical differences.
 
 Run on Apple Silicon with ffmpeg and uv run --script scripts/transcribe.py.
-Optional cloud recordings are included when a manifest exists. Decode the same
+Verified prior transcripts are reused when the model revision and audio match. Decode the same
 delivered MP3s that listeners can play. Never provide the expected text to ASR.
 """
 
@@ -57,16 +57,42 @@ def main():
     prompts = {
         p["id"]: p["text"] for p in json.loads((SITE / "data/corpus.json").read_text())
     }
+    report_path = SITE / "data/asr.json"
+    previous = json.loads(report_path.read_text()) if report_path.exists() else {}
+    current_revision = (
+        previous.get("model") == MODEL and previous.get("revision") == REVISION
+    )
+    fields = ("engine", "lang", "voice", "prompt")
+    known = {
+        (r["audioSha256"], *(r[k] for k in fields)): r
+        for r in previous.get("records", [])
+        if current_revision
+    }
     records = []
-    for engine in ("kitten", "qwen", "openai", "gemini"):
-        manifest = SITE / "data" / f"{engine}.json"
-        if not manifest.exists() and engine in {"openai", "gemini"}:
+    for manifest in sorted((SITE / "data").glob("*.json")):
+        rows = json.loads(manifest.read_text())
+        if (
+            not isinstance(rows, list)
+            or not rows
+            or not all(
+                isinstance(r, dict) and "file" in r and "engine" in r for r in rows
+            )
+        ):
             continue
-        for sample in json.loads(manifest.read_text()):
+        for sample in rows:
+            engine = sample["engine"]
             path = SITE / sample["file"]
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
-            if digest != sample["sha256"]:
-                raise ValueError(f"Audio hash mismatch for {path.name}")
+            expected = prompts[sample["prompt"]][sample["lang"]]
+            if (
+                digest != sample["sha256"]
+                or hashlib.sha256(expected.encode()).hexdigest() != sample["textHash"]
+            ):
+                raise ValueError(f"Stale text or audio for {path.name}")
+            previous_row = known.get((digest, *(sample[k] for k in fields)))
+            if previous_row:
+                records.append(previous_row)
+                continue
             pcm = subprocess.check_output(
                 [
                     "ffmpeg",
@@ -91,12 +117,6 @@ def main():
                 condition_on_previous_text=False,
             )
             heard = result.text.strip()
-            expected = prompts[sample["prompt"]][sample["lang"]]
-            if (
-                hashlib.sha256(expected.encode("utf-8")).hexdigest()
-                != sample["textHash"]
-            ):
-                raise ValueError(f"Stale prompt for {path.name}")
             reference = words(expected)
             records.append(
                 {
@@ -112,9 +132,9 @@ def main():
             )
             print(len(records), path.name, heard, flush=True)
     report = {"model": MODEL, "revision": REVISION, "records": records}
-    (SITE / "data/asr.json").write_text(
-        json.dumps(report, indent=2, ensure_ascii=False) + "\n"
-    )
+    temporary = report_path.with_suffix(".tmp")
+    temporary.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
+    temporary.replace(report_path)
 
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ import gc
 import hashlib
 import json
 import os
+import resource
 import subprocess
 import time
 from pathlib import Path
@@ -73,6 +74,28 @@ def main():
     corpus = json.loads((ROOT / "site/data/corpus.json").read_text())
     out = ROOT / "site/audio"
     out.mkdir(exist_ok=True)
+    path = ROOT / "site/data/qwen.json"
+    records = json.loads(path.read_text()) if path.exists() else []
+    known = {(r["prompt"], r["lang"], r["voice"]): r for r in records}
+    pending = set()
+    for prompt in corpus:
+        for lang, text in prompt["text"].items():
+            for voice in ROLES:
+                key = (prompt["id"], lang, voice)
+                row = known.get(key)
+                if (
+                    row is None
+                    or row["textHash"] != digest(text.encode())
+                    or not (ROOT / "site" / row["file"]).exists()
+                    or row["sha256"]
+                    != digest((ROOT / "site" / row["file"]).read_bytes())
+                ):
+                    pending.add(key)
+    if not pending:
+        return
+    records = [
+        r for r in records if (r["prompt"], r["lang"], r["voice"]) not in pending
+    ]
     refs = {}
     designer = load_model(snapshot(DESIGN))
     for lang, language in LANGS.items():
@@ -89,10 +112,11 @@ def main():
     gc.collect()
     mx.clear_cache()
     model = load_model(snapshot(BASE))
-    records = []
     for prompt in corpus:
         for lang, text in prompt["text"].items():
             for voice in ROLES:
+                if (prompt["id"], lang, voice) not in pending:
+                    continue
                 start = time.perf_counter()
                 samples = synth(
                     model,
@@ -147,6 +171,11 @@ def main():
                 print(dest.name, round(elapsed, 2), flush=True)
     path = ROOT / "site/data/qwen.json"
     path.write_text(json.dumps(records, indent=2) + "\n")
+    print(
+        "Process high-water RSS bytes (macOS)",
+        resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+    )
+    print("MLX peak allocated bytes", mx.get_peak_memory())
 
 
 if __name__ == "__main__":

@@ -1,0 +1,48 @@
+{
+  "revision": "a29b9e64155bffd08966f180502ca412cb358c92",
+  "backend": "cuda",
+  "runtime": "Linux",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "peakDeviceAllocatedBytes": 1704366592,
+  "peakProcessRssBytes": 2727772160,
+  "voice": "Nina",
+  "lang": "en",
+  "warmup": "radius",
+  "records": [
+    {
+      "prompt": "radius",
+      "seconds": 0.15929,
+      "duration": 1.2
+    },
+    {
+      "prompt": "shadow",
+      "seconds": 1.01041,
+      "duration": 7.2
+    },
+    {
+      "prompt": "numbers",
+      "seconds": 0.69654,
+      "duration": 5.52
+    },
+    {
+      "prompt": "equation",
+      "seconds": 0.78571,
+      "duration": 6.24
+    },
+    {
+      "prompt": "acceleration",
+      "seconds": 1.07167,
+      "duration": 8.16
+    },
+    {
+      "prompt": "move",
+      "seconds": 0.72351,
+      "duration": 5.52
+    },
+    {
+      "prompt": "lookout",
+      "seconds": 0.73447,
+      "duration": 5.6
+    }
+  ]
+}

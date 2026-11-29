@@ -3,6 +3,846 @@
   "revision": "624c19c9af5603fa73b83bce14d4aeea96156d18",
   "records": [
     {
+      "engine": "chatterbox",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "5a6af87d487a763577f09b662efa1521c3299f1d471c7f162f410a3d4f6aa92d",
+      "transcript": "radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "83bf925f186d05bb466a339f8ec25a74bfced6efcf605588f3c5746d3e5ba16c",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "ddf926a528d36e40869fc9fe2eeb0c2664dc832a4cecbb6b3cab747df1e6e722",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "654d654a3935bba437ad4eb4cafb856e1853673e3a530c9d3fdb3ee109f133ef",
+      "transcript": "Gradio.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "90e6e6b1b1a34f5adceabd539868e7a9895a4634e4c6267a64e6e634cc43198d",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "91b2979f6a891d78c3e97c900db73cf612aff676fea1fcd02922e1db48ae91c7",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "ff29fe8ce9bca604d503cf6395b9d3f9dd9b3dea9aec50bae15f3f4b96d64bbd",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "170815552b4274fa17ad0e458d7b2babb8232dd4774b25e7be2965bbfdbae62f",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "0b366c97112b56cef98c36bdfaa631fe6a2f8464f06092bd7b5c43e536d7030b",
+      "transcript": "The walk starts at 8.15. The bridge is two five kilometers away.",
+      "wordEdits": 3,
+      "referenceWords": 13
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "60501a5788ed18301dde7a52624c1612d209c7c13394292a0f6bc6ce2698bd53",
+      "transcript": "Die Wanderung beginnt um 8,15. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 2,
+      "referenceWords": 14
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "a96b8def4c9af8f0c98089422cf5153c1148bd7df7f82ae52afd4045f83cf06a",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 kilomètres.",
+      "wordEdits": 4,
+      "referenceWords": 14
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "2c0207aa52f8b128a50afb0e3c5bb9d5f99c53f397a9226561a7750f3adca0e8",
+      "transcript": "La caminata empieza a las 8.11. El puente está a 2.00.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "218fc24c02ba9bddd4c88241ebecd00fc09cad80e7f8d9bb43bf40bf86d31ab4",
+      "transcript": "Solve three points plus two fourteen. What is the value of x?",
+      "wordEdits": 5,
+      "referenceWords": 10
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "6fd6ec188c8ccc1f458c3f12514c4a1b7ff34c1f94261eaf06969d25af5255bb",
+      "transcript": "Löse 3x plus 2,14. Welchen Wert hat x?",
+      "wordEdits": 1,
+      "referenceWords": 8
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "fa21a46844c8da945a0541b9bccb8eb6b7edb86a30477d4d63620eaeb5f58b35",
+      "transcript": "Résouis 3 psmus 2, 14. Quelle est la valeur de x ?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "4f11b808365573a66e87ee0ed626378545318b6d746c931d7dff985b77fd9cea",
+      "transcript": "Resuelve 3, más 2, 14. ¿Cuánto vale X?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "8f0b13892bad62d4bdc54b01b7648605a0c5ebde193bb66ecb60c4d631446b4d",
+      "transcript": "A card accelerates at 2.5 m2 for 4 S. By how much does its speed increase?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "2b4c8bc6b4583a593befab2a447edb449c77130cbdf74710c29039a726ecd0ca",
+      "transcript": "Ein Wagen beschleunigt Vierslang mit 2,5 Meter S2. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "73ca815c5e093cd27f9959bb4ccd6ae978b04060e638b26f07cbed732def86ea",
+      "transcript": "Un chariot accélère à 2,5 mètres s'2 pendant 4 s. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "9a825c7a91b3932b087e6641974c2d646f18c1e9dfff986fc0d0348a7f1088b7",
+      "transcript": "Un carrito acelera a 2.000 kilómetros osos durante cuatro senos. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 5,
+      "referenceWords": 15
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "13153387c32fb326f468f8d38f2705d69ac29db32171ed83085b7986614aed2f",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "a365ee4bcc5f5eecedb4a519007908660bb4a49425c9c5b991c32462b8c067bc",
+      "transcript": "»Guter Zug. Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.«",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "5b76099187fdc8283f0aa4bc6a584bdcae45da78428ddf6bda5667d9e703f576",
+      "transcript": "Bien joué ! Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "ccf3be0861adcbd9b42f4ab2bbce508805a74b0f7f7ead05de8d72805d4eac2f",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "f57e89e70d49f7b7f97fc04994308187dd80fa26157ea05e4eedabcc5b8b34cb",
+      "transcript": "Ush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 2,
+      "referenceWords": 12
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "d2d83470b7aefb851adfc5374e8c61ff1953cc2fd915d60df46905910c6ff0e7",
+      "transcript": "Pst, Reisender, diese Schritte kommen näher. Schnell, zieh den bronzenden Hebel.",
+      "wordEdits": 2,
+      "referenceWords": 11
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "254b81ee362210a0fc284de093a42823d5e48f2c2e968d58a1c360dca16a686a",
+      "transcript": "Chut, voyageur, ses pas se rapprochent. Vite, tire le levier en bronze.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "chatterbox",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "175a257fcd1f493a70703ebfbaca4c1a8b4e421a7eb11a8edfd27f0855ad3f70",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "bf5e8981d3dace5d6f4ed40e3ebb65712748359c699c0955e84969c9de64a7e8",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "e917a3857bb29a3004ce85e688270e9cbfdc1d990d3434448b65937158f10764",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "ed067a324266e6347d449a4545c7ddbeba20bfc69d8919d5994269b0ef30dafd",
+      "transcript": "The walk starts at 8.15, the bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "dea75a6ccaeec65a883e9f3b4b9c5d5d8bbf970d7a28ebe972c53bf2f3487aba",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "84759add1fdc71f581cbe0bc115a43ecc9330001d7e29ed47b668ffdf69b8f6c",
+      "transcript": "A cart accelerates at 2.5 ms.2 for 4s by how much does its speed increase?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "7814764d276dafe6d6e38c785008c41b13746a7f0f14bc23d0e65f496ced1f33",
+      "transcript": "nice move you found a shortcut now look for a path around the blue wall",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Grace",
+      "audioSha256": "5603d09d0d4aafcdb37396fc472fe274efff11eec671756f4ade9f9f8b1dab56",
+      "transcript": "hush traveler those footsteps are getting closer quick pull the bronze lever",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "2a4af627353cc7a9b910e5a0677e5c9328a04741f2e28d12594ef8060350e327",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "845b3cfb851e86a04095337d0db0f6fe360a2bc9432398c4343d77d7b9a78361",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "c48412ff4781022b341560c60c5045bc978ae863a0f3e6c1638b1846dbbe8631",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr, die Brücke ist 2,5 km entfernt.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "520c81414deec44694e659b8f521ff4d4a1be3639770b3df7456a285de51c446",
+      "transcript": "Löse 3x plus 2 gleich 14, welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "b7cd697c477dc6e181dbd6df0bc143beea1fbbe9474d9770ec74d2e9d16199c8",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 ms2, um wieviel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "4fbfd20aa1456dda36e1ba66c34f7f2e1ceda1203a31bcb0fd98b44fcaca3b66",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden, such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Felix",
+      "audioSha256": "74e04f034f8df790c393d70eb0be6c95da31225aa5f03def2576f9c486ebbbbf",
+      "transcript": "PSST Reisender, diese Schritte kommen näher, schnell zieh den bronzenen Hebel.",
+      "wordEdits": 0,
+      "referenceWords": 11
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "1464b6a94b306744d6c9fe3dc96398efb62c4db8875d984f6aa8243eb9b8acd6",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "8d2e77eeb530522d0bf207eba41c1a8b415e91b82474f9adbce512b78bb5532c",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "d5a4edfc991df1547c47ede73bb431ecea85460f1bbd51e06a29d00cf781badf",
+      "transcript": "La randonnée commence à 8 H15. Le pont est à 2,5 km.",
+      "wordEdits": 2,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "d7b11edd85b515f07e5babe180897e37f1d7e3294ecff77f423ed4ec525a94a5",
+      "transcript": "Résous 3x plus 2, 14. Quelle est la valeur de x ?",
+      "wordEdits": 1,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "054303707fd7d8b0630767059cde4cf8c836bfab77871dcf3c2cbe8903523cb4",
+      "transcript": "Un chariot accélère à 2,5 ms puissance 2 pendant 4 s de combien sa vitesse augmente-t-elle.",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "bb0ab371cceb6d960c4ac5d0042f8b2d063f10d5d11b536a773f498b9c4712b1",
+      "transcript": "Bien joué, tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Camille",
+      "audioSha256": "2a97433d5b73d6a8a2936cbc1138f0bddcce0a46ec5f9614c375b24b80950e7d",
+      "transcript": "Chuu voyageur ses pas se rapproche, vite tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "c6dbf3c03800674b1cb7cf2adbda6a7e954ec350c58fd3ef5649f7899639e342",
+      "transcript": "Radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "f34fd206b2bf6c3a8171fe78f7fb6dac8c36a2ddeff45611155389107515d9ec",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "6897ecd2eabe880316a5c78fa03a13bc82173738d29d66ade502523ebfbbf931",
+      "transcript": "La caminata empieza a las 8.15, el puente está a 2.5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "19fefeff28248f089c25a74a00b085374e88bbde010f9fb2ac1bbc41d1a27355",
+      "transcript": "Resuelve 3x más 2 igual 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "d65019d343d38aeea920e6951c1d3f155bdb4b9a9e04e4c75952db08913a3aee",
+      "transcript": "Un carrito acelera a 2,5 M barra S2 durante 4S, ¿cuánto aumenta su velocidad?",
+      "wordEdits": 4,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "8f5e7e582cea058511fab2b2fc999b4beccf98c106c20ae37b25f2e03585e418",
+      "transcript": "Buena jugada, has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-mini",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Carmen",
+      "audioSha256": "06c36ffca2f54db43f55cf4a60c803d7b7c31e0fe14ff707c871080eef585010",
+      "transcript": "silencio viajero esos pasos se acercan rápido tira de la palanca de bronce",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "eeab93c40232051f26d0a1699776eeaa85f22286268b7ee8145964ac476fa97a",
+      "transcript": "RADIUS",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "3afb6bc1f9de924721f98adb4d30e566cbf272f04d0f42857f07bfe21c00a3ff",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "1734af5de1b798bbb52c2c8b7779e00d8820a41fb6ac4963a8ce0d277328be09",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "f520eddb9dac6262a712a46829089803a0cf6e883c169d18415064d2640d3b50",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "254db17d4d29a95bfdd83ccc63da769f06bab96d11bc69030e0ca04eb131bb61",
+      "transcript": "A kart accelerates at 2.5 ms.2 for 4s by how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "a9126875efd48df9e90c57b2cacda8ddc834a856741b2fa3ac9fc7c4e761374b",
+      "transcript": "Nice move, you found a shortcut, now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Max",
+      "audioSha256": "534904dd06401eaca0a2141237218e7d019ed013f56a7514ad00111df31d86fc",
+      "transcript": "Hush Traveler, those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "a6066557c4d1d12e4d3a74145c732a045abd150b3d7c0344860b9b1c724dc93d",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "8b516304c25e1deb4dd63e1eddd17ed54829887fb6d6fb4dfd0e7d4fffcfe583",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "2b1ba44beedfc2b650339a9f0dd78e0c47c5b461ec44f014f07f68d6288c0494",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr, die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "3484642d63b318f3a09bda290481f0a163f8f4efe1993297ec885dd2cbe5bb55",
+      "transcript": "Löse 3x plus 2 gleich 14, welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "c893976e2b3bd7b3a0c46494ab23349127a4f0f77822968b6ade588d81e3844c",
+      "transcript": "Ein Wagen beschleunigt 4 Slang mit 2,5 ms2, um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "71799db5b705ce64cac9aac381e82c561690a60380e2fc5277e7927fc278df97",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden, such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "d3d5d0bd23dd98bf738d72f9b952a91cc62be7f5415137dbe6351adced89f854",
+      "transcript": "»Es ist reisender, diese Schritte kommen näher, schnell zieh den bronzenen Hebel.«",
+      "wordEdits": 2,
+      "referenceWords": 11
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "31b9aa258f259b10a0e89fca879a715c1dea449d3d4fef1768037b78bfa2f6a7",
+      "transcript": "Veillons !",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "c3df2fddf0c7540e3f098cb31818fd715c436e0233903ba78c8fb9be6af22201",
+      "transcript": "Tiens un crayon entre une lampe et le mur que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "1819c8a56896207c75eab017eef569fec59205b9eab529860f3a3d31b64ee617",
+      "transcript": "La randonnée commence à 8h15, le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "d5162f35454d39512d354c3ae314dc6f0e4f9169835563476edee2721b919a16",
+      "transcript": "Euh, résout 3x plus 2, 14, quelle est la valeur de x ?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "6097f56479b601e2ddbc81266cf8fba325a12f10edc603be7c51bb27ba81c1f4",
+      "transcript": "Un chariot accélère à 2,5 ms puissance 2 pendant 4s. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "aadf6048c6e2ebc5087b5c1f0581c678095fe211229248b45242c61849e8940b",
+      "transcript": "Bien joué, tu as trouvé un raccourci, maintenant cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Juliette",
+      "audioSha256": "c400ffed01862ed7da7c2e206c4ad5fa4d292c8c89be358809039a25b2affeaf",
+      "transcript": "Chuu, voyageur, ses pas se rapprochent, vite, tire le levier en bronze.",
+      "wordEdits": 2,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "8121216caf86609e55c2638abfbfcd8e0974a027d4f3f6b7f5786eb4803b2600",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "728ebe3fa25faa01ca0b7aaba29b32c1a58d3ba0679bbeb2a44c9de60964b90f",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "a01fc6d37a6ba70d9a20e313b4b4e8d9271981db16415ffaf64e59190a582b77",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "4fc2e76077bb005d424db4bbaef1e94f855c11252a81e7d5079581ade6e29179",
+      "transcript": "Resuelve 3x más 2 igual 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "150024ccf15fe214138bb6ea3a2d4c8594870c67f198ddc7e78e855ba99846a3",
+      "transcript": "Un carrito acelera a 2,5 ms durante 4 segundos. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 3,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "c9f0fa560b00fecb8e6343f852617668d92b9dfff031721cc34d09dca0254945",
+      "transcript": "Buena jugada, has encontrado un atajo, ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten-nano",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "8598dedf5efe6bd2e4ccda84afab362f2fa92508b62f8f6f23e36757ee3fa391",
+      "transcript": "Silencio, viajero, esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
       "engine": "kitten",
       "prompt": "shadow",
       "lang": "en",
@@ -321,6 +1161,1646 @@
       "transcript": "Radio.",
       "wordEdits": 0,
       "referenceWords": 1
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "2d1a038d1055b6403296b77cacd6c662b8725b68b5636d07cb32b9ba989e78d1",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "512a15ea33b853d6be4c3c8b6c49bd41d21cccf674c47911d47d1f3ec9c19cd8",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "7be114c446b0c1446106c64317e5256d2cc03cba1f3a29b91b5d1fb7d5a3494c",
+      "transcript": "A card accelerates at 2.5 ms2 for 4s by how much does its speed increase.",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "6a12a2c4293894ad30994857f809990bec90a0bbbac8ce3224bc4a6dd32d3c23",
+      "transcript": "A card accelerates at 2.5 ms2 for 4s by how much does its speed increase.",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Edith",
+      "audioSha256": "34ec22bbc99540c8245a2e3f1c03f8a31702401b157ef74a6836a8fe74850408",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Otis",
+      "audioSha256": "cd1e20b54e7b2074763cfe8f8b9e3b46df051d848b1492e9bf49b28fdb992dc0",
+      "transcript": "Hush traveler, those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "203d86c0dfffcedf1a42a91fb43408d3248c37d6a133fad77ead77399cb1c160",
+      "transcript": "Löse 3x plus 2 gleich 14, welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "d79109097cd440085b98d9c4b6f45014ee8b5dd6bd82cb4faa31ab38f2ec3065",
+      "transcript": "Löse 3x plus 2 gleich 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "71ba0e3f86c954482ee658038891c4a89a11ed14943ce10a122f8b8c4fff3ad3",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 MS2, um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "87b6603bd0e92339893197f1fdb541bd28823cbcd0430c8b1524bfb54ec9e57a",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 MS2, um wie viel nimmt seine Geschwindigkeit zu.",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Anna",
+      "audioSha256": "f6aee7306cacf62b2f5f816f2c6123067a1d6ba7c54d3ea9d932fcab3cabd950",
+      "transcript": "PCST Reisender, diese Schritte kommen näher, schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Paul",
+      "audioSha256": "c08652f6aff79489e59bede99ef2fa6fd5d51218b091daa3926105121f19f793",
+      "transcript": "PCST Reisender, diese Schritte kommen näher, schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "e439adf1e5eda07aaa66594041a9e3d762bad3c65d90f4c16a9d1c46f229e6dc",
+      "transcript": "Résout 3x plus 2, 14. Quelle est la valeur de x ?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "3e09f0d43d07435ff41ec4bc817242c4cf691170d8a4e4a7a32ec9846df32a16",
+      "transcript": "Résout 3x plus de 14. Quelle est la valeur de l'x ?",
+      "wordEdits": 4,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "fa0be1cd0eb8be4ea4a7382487fca309a3b42edc6ac6753164a170163c989383",
+      "transcript": "Un chariot accélère à 2,5 ms puissance 2 pendant 4 s, de combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "c1aa6c92bcdd9665db69993246bdc3c862be6856e158bb63722394edadf8a313",
+      "transcript": "Un chariot accélère à 2,5 ms puissance de pendant 4 s, de combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Amelie",
+      "audioSha256": "4c27d2b029a11ae988d3bc7d378cb47288db00cecf2aa9931efd320aec60dafd",
+      "transcript": "Chut, voyageur, ses pas se rapprochent, vite, tire le levier en bronze.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Theo",
+      "audioSha256": "af1316fc079a1b7e308b184304c35acee0ecb8a7e0d16846e89bc934accca7d7",
+      "transcript": "Chuu, voyageur, ses pas se rapproche, vite, tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "93682ed12a9cd7bc33ac986aa355c53353afb3a5b47f0191dd1052b36515ae9f",
+      "transcript": "Resuelve 3x más 2 igual 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "kitten",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "ff675d23948a990a4ed34c07d817bfd8c2deafe2c941947b9ea862cc2a5626dc",
+      "transcript": "Resuelve 3x más 2 igual 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "7adf41a71b2a81e2bf3f046bc8d591682af0d83d19e2f697851bd43484eb9b97",
+      "transcript": "Un carrito acelera a 2,5 M barra S2 durante 4S, ¿cuánto aumenta su velocidad?",
+      "wordEdits": 4,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "cad93bc9158d967939194252af96585ad23fa95e458a2365a039f5e3a335a471",
+      "transcript": "Un carrito acelera 2,5 N barra S2 durante 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 6,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Sofia",
+      "audioSha256": "b005a88835593bff221c9fd698d3b4f52ce1fef426d3ac6a1856a5298f746914",
+      "transcript": "Silencio, viajero, esos pasos se acercan, rápido, tira a la palanca de bronce.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kitten",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Pablo",
+      "audioSha256": "adf4eeb5c34c5590ac91b9bf35f506b427b91e4a9aa42dce41f90b8ff5d38738",
+      "transcript": "Silencio, viajero, esos pasos se acercan, rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "dd39296237a70968b18a3dc83702fa8feab2141af10da05b863f3f3b97e07950",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "827133a2f6fc897b9908890dae7bf5b22f557e26acfa886f4e676cff87f331af",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "f85819a85cc8417e5f1eaba84980dc051a9b8044ab7d2e690ebb0729490168b2",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 km away.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "2348680ed73768d0e26da010db65b16b8e1a3e99cab303d4da86ae1c4628994e",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "29fe769d1a79ffeadf32a3dfb42dd578f54dd14be33ede0cf0ef0f7a4778b4e8",
+      "transcript": "A cart accelerates at 2.5 m slash S2 for 4S. By how much does its speed increase?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "2b699ad093dfa3c11fdd69fe648a7fd7f3e58af5ce7eec8ab068238b77d21264",
+      "transcript": "Nice move, you found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "af_heart",
+      "audioSha256": "d19cc135c559476ec744f528bc0d5ca7a560f592f2d0783f00c4e5555ca78455",
+      "transcript": "Hush, traveler, those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "e4e208bd722712c5eb6b5472c4c18e725b5a4d9e097e7173a713bc3ab0c575f2",
+      "transcript": "Rayon.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "6fc9a8413c92acf8ea94291a719cc799c3ad9592a79fcad8af98f6f34f7acb85",
+      "transcript": "Tiens un crayon entre une lampe et le mur, que devient son ombre quand tu rapproches le crayon de la lampe.",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "d5f48481106de685c75ffae53f5416886c65e64142e4822f1ac519ecd5c02b38",
+      "transcript": "La randonnée commence à 8h15, le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "8419e15e19645ced35352ee3dbf86bfe8979f57191af4074288fe4802a087abf",
+      "transcript": "Résous 3x plus 2, 14, quelle est la valeur de x ?",
+      "wordEdits": 1,
+      "referenceWords": 10
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "11e8c57accafe3e3bb682a2a7b7c80759f0b309c990e62d961014537f504f404",
+      "transcript": "Un chariot accélère à 2,5 ms puissance de pendant 4S, de combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "62500d6b815b121b6ed043d9e5646256fb7c8b2befab5874d34800ddaecab482",
+      "transcript": "Bien joué, tu as trouvé un raccourci, maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "ff_siwis",
+      "audioSha256": "3479538cac2215a3608c85cfb584c954543d11f7ecd4b25bd19f1febdfbf336d",
+      "transcript": "Je suis voyageur, c'est pas se rapproche, vite tire le levier en bronze.",
+      "wordEdits": 5,
+      "referenceWords": 12
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "e511f5df4eabb867dac8bc42f614cc846f600f047957ded553a34926b5159988",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "30bb1980de45127aa870acd1b5ddb6ef1985f843ed782eb9108bb09a361c16db",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared, que le pasa a su sombra cuando acercas el lápiz a la lámpara.",
+      "wordEdits": 1,
+      "referenceWords": 22
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "b7214baa37fdd5e156c21cd02ec1fa66a6d17688de8816b7884c021d0a2aa80e",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "f5adf8a52386b4b4cf106ea5ce161b585cb9995293930b0593c9d3fc534ebc87",
+      "transcript": "Resuelve 3X más 2 igual 14, ¿cuánto vale X?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "842d314b653ba085b572d38ee462d290e9595829ff97caf42fd417c57aeb154d",
+      "transcript": "Un carrito acelera a 2,5 M barra S2 durante 4S, cuanto aumenta su velocidad.",
+      "wordEdits": 5,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "746d3dea77fe14f8a3733167e325aceb0077aa66b172f654939b223ae04d5be8",
+      "transcript": "Buena jugada, has encontrado un atajo, ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "kokoro",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "ef_dora",
+      "audioSha256": "b7c44c58e700ef0ccf58ae1f3c3292ae7d9d9168f129a7377f9db60072846f9c",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "libra",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "b8a7b7e66d41d3a67ed6bb8415f3a3c43fb96580be79f597f7c056de101d108f",
+      "transcript": "Read this.",
+      "wordEdits": 2,
+      "referenceWords": 1
+    },
+    {
+      "engine": "libra",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "f1832c69f6ecd02f92b54577ce23ddddf843f07f0500a4550f0d26347cb06060",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "libra",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "286be70d3833be510f66a69e306bb7ac7f664a42bbfe69b4d6bb490efaf43d3d",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "libra",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "64d03c05a29b44b20650b8c4b6477ce5b3199a6722fb7347d8c9b7b1369d2372",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "libra",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "88446af52078a84fc5deebcfede0d2122431ed7e7ad240e3d9105dae57160004",
+      "transcript": "A cart accelerates at 2.5 meters Persing-Waird for foreside. By how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "libra",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "9efab8e50cca3cfbcb3af20f5f75e37c1c2bd1c6628f77423f91e9b48f4d6759",
+      "transcript": "Nice move! You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "libra",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Nina",
+      "audioSha256": "40635426ef3404503875591f181178d594a1a7d31467db405f93fbcafcc207aa",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "libra",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "8070bf34f9575c65fa01afa19b12ef8dc562ad85e2ca7c4391fb34b565d5ce64",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "libra",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "d6423ff1140a629c8fc2cccd563f78aa322c9c51759c7fd5dcd5479ecd0beef6",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "libra",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "0e29678422ecac10b612e9356b454a77da06ed894504a816f35d06fffe9673d9",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "libra",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "90f806eb38c10a39c65a91f38f2c22176600384a100594f0b0506384fe6dbde1",
+      "transcript": "Löse 3x plus 2, Kelles Pirzin, welchen Wert hat x?",
+      "wordEdits": 3,
+      "referenceWords": 8
+    },
+    {
+      "engine": "libra",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "ed85a95f0936289fb0e9bf64d6b77032bd7e05a5b868d1e7aec309bb3f41a00c",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 m per Zehns. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "libra",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "6f064bb884e6127183c7c108919c93ad961b029ca6d363166509bffa4752306a",
+      "transcript": "Guter Zug! Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "libra",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Nina",
+      "audioSha256": "bd0cf545a9f16c1d6ca340a40924c9bf3555b40a9497c15c61ee2ec118dc5c71",
+      "transcript": "Psst, Reisender. Diese Schritte kommen näher. Schnell, zieh den Bronzinnenhebel.",
+      "wordEdits": 2,
+      "referenceWords": 11
+    },
+    {
+      "engine": "libra",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "1253fbb2e8d816f1ad5a4a33947986842605cd21e49f0bf7e60c8d9f5da51731",
+      "transcript": "Rayon.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "libra",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "d369c91eb2e63cbb8b448e8f18cb74c38198ef0e4d19dd4077a49bdfa845d8e3",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "libra",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "4ea26746205c8c62ce8051dcd975aee0abf681f63f27fd39eb7d542ea37bab6f",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "libra",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "4d2c6dcb891913c8f92259eea23bca98a1a7af623b5fd55c6160ac6c47d9bf8d",
+      "transcript": "Résoud 3 splu 2 éqoile 14. Quelle est la valeur de x ?",
+      "wordEdits": 4,
+      "referenceWords": 10
+    },
+    {
+      "engine": "libra",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "2f45ef81fc6d7be76cd88e8e5494ba291386d8d54b328690fa52c81d4d20e802",
+      "transcript": "Un chariot accélère à 2,5 mètres per 2 pendant 4S. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "libra",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "af8ecda0a761902d83b9583f05faf0f3b5a970c6ab52f96504f668c4acc768ce",
+      "transcript": "Bien joué! Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "libra",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Nina",
+      "audioSha256": "f3b95244e39184e93c64723868957cc5bf60992b2d090a0b1d5de5510de1bd46",
+      "transcript": "Chut, voyageur, c'est pas se rapproche. Vite, tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "libra",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "1b6bc9e8e0705fdc9c1e96674c5302ae19143d770f90059525f244d59daeb06c",
+      "transcript": "Radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "libra",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "33c900179871f0ed37aafb710f8b5b7b2244131d1294154f1b2c25370f8e54c5",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "libra",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "f8c0023143500ee9a7be9dac7a6f28a2a843aeece8a6a04bb8b2bcfb76b5dc00",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "libra",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "2a8c32714eb08223574efa66da5040b1a6526061538035080cce9e125aa8c3ba",
+      "transcript": "Resuelve 3X plus a 14. ¿Cuánto vale X?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "libra",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "5807d517f152704b8fd8226c190134c033f515afbcf818e5f99285d704383c13",
+      "transcript": "Un carrito acelera a 2,5 metros por cicatohadás durante cuatro sesa. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 5,
+      "referenceWords": 15
+    },
+    {
+      "engine": "libra",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "c01e83c28d1023380897fe7f04bc945e22f831a5fd1a50b81f94e0dd92b71d55",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "libra",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Nina",
+      "audioSha256": "ee26b5d7ca0120b4a5bc9119cb646ba392f9734c6ad063f471ef144eca22afd3",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "magpie",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "351e9bb988d65c2053a2892db7b8031563f5a9c789b5e2f9bf9ef831b5d8833e",
+      "transcript": "radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "magpie",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "e0f7175a43e13cb75dd2617e090fd8edfa72aae1a4727cc930e422d448af5ed0",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "magpie",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "3ccf349cf386bb26c39bd63767d65953bf05b828d2436b6459093c2083b31ccd",
+      "transcript": "Voyons.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "magpie",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "f4479413e7522b3b0a08982261e7d228efb84ecae0d8da9b22f7f3c736246cc1",
+      "transcript": "radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "magpie",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "4894ff4e23bc180dca0cb78eff0daae777efd1f7237eac21773f7543f3385595",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "magpie",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "5a3b96544bfbb744b5e010cc19916d9e44ebb96b12e0dbd66ccc7e85e3320076",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "magpie",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "9861c5917fc99017f6e6509f73497f449bb18087a9bf062d298778fbee648b6a",
+      "transcript": "« Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ? »",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "magpie",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "dd776a13f88f6e9f2b6e036807a630d562ce4dc5c32d82e7d46f29091f596434",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "magpie",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "1a8626fb1235312776af7fc330c68aad3bef2d4b04c7b572acdb0dc1349b7757",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "magpie",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "0255022f1e3c9916fd0b45fdcd6d3d51e9915845e595304c486e477b63b98a31",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "magpie",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "9e4ee7a0c7d8e46e48fb816d3c9ed0faf6cf24c35172e5a48fcffbfd17460295",
+      "transcript": "La randonnée commence à 8H15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "magpie",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "645979fcbcbd22e4bf39091637acf5d2f82465bb22727e9c5745c3e51b7f08e6",
+      "transcript": "La caminata empieza a las ocho y cuarto. El puente está a 2,5 kilómetros.",
+      "wordEdits": 4,
+      "referenceWords": 14
+    },
+    {
+      "engine": "magpie",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "1c63e711f3d6b7f9b95e8c502e786005b11e24b81a6c3a209f727dca8eeceec2",
+      "transcript": "Solve 3x plus 2 equals sign 14. What is the value of x?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "magpie",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "a50bd2e030523c536275c00d0cc18e4138f13c5d4e348bed6567047c5d6b618a",
+      "transcript": "Löse 3x2 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "magpie",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "c13913ea65d425ca95d2b01388f30cd49b13e4ad066b71b83aad973e9c067660",
+      "transcript": "Résout XA2 at 14. Quelle est la valeur de X ?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "magpie",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "14ef437e1fe745d4117e067f71724c0ee1fa8434c15839ee952f1b7e00988fb4",
+      "transcript": "Resuelve 3X. 2, 14. ¿Cuánto vale X?",
+      "wordEdits": 0,
+      "referenceWords": 7
+    },
+    {
+      "engine": "magpie",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "1ca5b9265b9e9d29d7fc55991f835042919e863c5523ee37d7273fefdb027b60",
+      "transcript": "A cart accelerates at 2.5 m's for 4s. By how much does its speed increase?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "magpie",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "95dc3914847e3586fd1caf2e2fd2b056491d96c6bd536ea3164bc74124e6001c",
+      "transcript": "Ein Wagen beschleunigt 4 Sekunden lang mit 2,5 Amps. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "magpie",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "8c57c2112889ec6289f02b069f43c9d4b4b68711d01b655934e75888968e4624",
+      "transcript": "Un chariot accélère à 2,5 mètres pendant 4 cesses. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "magpie",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "a7a2f4b03b097120c672920598b65a159cbd389305af2b52dc5698687318e594",
+      "transcript": "Un carrito acelera a 2,5 mes durante 4 segundos. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 3,
+      "referenceWords": 15
+    },
+    {
+      "engine": "magpie",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "34ea0a7ee992b3b47bc0d566c62a55481c25df94f0007ef23958ba7d686c6a39",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "magpie",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "b4424016630920d2aa69f0d2b804850b7c1dc86b7696c3629756bf8141468859",
+      "transcript": "»Guter Zug, du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.«",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "magpie",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "2c11cd8b3a14156ea6b5b1ebd5600b310ae98c115134e3d3bc67fb65d70f6a85",
+      "transcript": "Bien joué. Tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "magpie",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "d10aad6e4c4030a899218adaddf4aa1e8b8effe9e2a2a50d310a4dc4bba1e20c",
+      "transcript": "—¡Buena jugada! Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "magpie",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Aria",
+      "audioSha256": "8f4efcae923f7a4969c7f3a96f0b70111db1407fa9de7469b180e970f976bd3a",
+      "transcript": "Hush, Traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "magpie",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Aria",
+      "audioSha256": "46b133b3602ce023af5cbb42120154d28b371c7d402c33dbc7078778afd51d19",
+      "transcript": "pesti reisender diese schritte kommen näher schnell zieh den bronzenen hebel",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "magpie",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Aria",
+      "audioSha256": "6552d339801dcc65c715f599208b564a4aa57e188dc208e9e1e317fe065d7f7a",
+      "transcript": "chute voyageur ses pas se rapprochent vite tire le levier en bronze",
+      "wordEdits": 2,
+      "referenceWords": 12
+    },
+    {
+      "engine": "magpie",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Aria",
+      "audioSha256": "636cf09e7e4606bec52bba4ead85cc5f0ec6062a2c4c1bf1443d4325f18296d7",
+      "transcript": "silencio viajero esos pasos se acercan rápido tira de la palanca de bronce",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "phonon",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "78ee1b663bdfdd69f0542aa81ddba88cb6f890974f20f453ffd40802b8a2bce5",
+      "transcript": "radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "phonon",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "189c266591da502355505361a72249c2a17b25565acb6e85845a27bf61eaec53",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "phonon",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "9bf0a5c08a04c90ea32d417476a2abb423b2c390d8c6ba40df42d89f8433eee9",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "phonon",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "2c629b833dd791f8a680c843cf0fc5951170527579b7664a352e85d71994a8dc",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "phonon",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "2b9d549cee0030be2404adeceb0d193efadc2518a08afb5f8eab9cd77be8fab5",
+      "transcript": "A cart accelerates at 2.5 metres per second squared for 4 seconds. By how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "phonon",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "aa885573f6e24b7f1d07a765dac12fe2b2d6fbddc6b49c0d96a9ba290773c876",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "phonon",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Default",
+      "audioSha256": "4b63bada133734afcb40e5e53a509a0c21d25ab35f48bcb0a580b7cbb5f5e9fd",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "piper",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "8a6f3e55b5bb0a516f450f8d0243479f2106c4bf39d5f4d53350441f075eb46a",
+      "transcript": "Raidados.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "piper",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "a44fc24445db41fb4b244b83d2117b4a0ebdd6abc460750fb21d543a5abfa686",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "piper",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "0df3f98498ef69bd5b2509a831da15ea2f7679a8b29dae9ed26d50c74ce389bf",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 km away.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "piper",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "00f3a5f33aaf4085540fc1e7d2625e14fe3094af710da2aca1629fc67dea4c5c",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "piper",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "645e978e6e2b67a1d9492d10771cd412c136d673329773ca98a6d9bca88695d5",
+      "transcript": "A cart accelerates at 2.5 m slash S2 for 4S. Why, how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "piper",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "249d3116bffa95a159e66db8a6df757ba869022cc42c5562e72d126dfc184caa",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "piper",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "LJSpeech",
+      "audioSha256": "866bb9cf7680cd7e0c5b5ca39a284c720958b5288e7e1f9c1784b24e99162de4",
+      "transcript": "Ush, traveler, those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 2,
+      "referenceWords": 12
+    },
+    {
+      "engine": "piper",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "f44b7f3c7ffc40e37cbe7235a6134f765b6099ef9b41b361300053c0691a16ce",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "piper",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "4890cc877a4d82144568c2c0ecf609725f948ab1586d4e823c35208c4b16ecc2",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "piper",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "a42128ad7f25ec2fe0d70d3934cdc9cfbacc7ec15b68a6ab664e7982491a7209",
+      "transcript": "Die Wanderung beginnt um 8 Uhr 15 Uhr. Die Brücke ist 2,5 km entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "piper",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "fd829633222ff80279251ba0275b40b2b077da89217badeab7326565fc964651",
+      "transcript": "Löse 3x plus 2 gleich 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "piper",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "e3c4e9c092e8ad27c154e6b4646f0905144ba7d7dd7cfe612116526fe9a87968",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 MS2. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "piper",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "de5a84416eaa2635c904a35346ecec3c029be186afb662a463be1a92706c3b05",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "piper",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Thorsten",
+      "audioSha256": "cb5016db97fabfe198a641f4ccd9d614aa9793a7e63cf9ff378b8ce93c7b8cae",
+      "transcript": "PSST, Reisender. Diese Schritte kommen näher. Schnell zieh den bronzenen Hebel.",
+      "wordEdits": 0,
+      "referenceWords": 11
+    },
+    {
+      "engine": "piper",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "fad5787cb2ef955e0500a4ca8ae5dfe65df9afc514d966e4081c5b235fcec4d9",
+      "transcript": "So, voilà, on va pouvoir faire un autre.",
+      "wordEdits": 8,
+      "referenceWords": 1
+    },
+    {
+      "engine": "piper",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "c687a37973243bc8ff45c9a47f686053df079ccbeaafd3b8eb9746d29a394469",
+      "transcript": "un crayon entre une lampe et le mur que deviens son ombre quand tu rapproches le crayon de la lampe",
+      "wordEdits": 2,
+      "referenceWords": 21
+    },
+    {
+      "engine": "piper",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "2404ced632c76f071c5aef0689417c3d900a1f90268bf1702844bb31ee19a4bc",
+      "transcript": "en données comment à lui le pont est à 2,5 km",
+      "wordEdits": 6,
+      "referenceWords": 14
+    },
+    {
+      "engine": "piper",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "9cba8cb70f91d09eb33b0cd56b750daa082cfab00c518e5fc0820c7444839196",
+      "transcript": "3, 2, 4, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 3, 2, 3, 3, 2, 3, 3, 2, 3, 3, 2, 3, 3, 2",
+      "wordEdits": 111,
+      "referenceWords": 10
+    },
+    {
+      "engine": "piper",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "f85f1f42aebc094cc64d1c0265811f2edb237a97f97688f988f7ecdbc1b5e046",
+      "transcript": "Un chariot l'accélère à 2,5, monsieur sa puissance 2 pendant 4... C'est parti.",
+      "wordEdits": 13,
+      "referenceWords": 18
+    },
+    {
+      "engine": "piper",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "5c4491c4af4c9d117fcc464a4e30488712274daa0174997605826849100a296c",
+      "transcript": "Maintenant cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 7,
+      "referenceWords": 16
+    },
+    {
+      "engine": "piper",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "MLS-1840",
+      "audioSha256": "6dd7ac1694c22cca5220b427a9c18013bc01d1a47c61f4a825065bd69bb3a18c",
+      "transcript": "Ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah",
+      "wordEdits": 223,
+      "referenceWords": 12
+    },
+    {
+      "engine": "piper",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "8bd2b506e5cb8a5c7d2d188c56dfe6a6c133b9fe0324e8c8f0aa04f0577dca5a",
+      "transcript": "De adiós.",
+      "wordEdits": 2,
+      "referenceWords": 1
+    },
+    {
+      "engine": "piper",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "d59685180620d40c1f02724332cbab07a6163024b58910d9e1e2ea9b85118c76",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "piper",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "a70ccbb72f99083f8643346dfaa8c8626d288d2f5607c6da7c91e282ccc62ccb",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2,5 km.",
+      "wordEdits": 0,
+      "referenceWords": 14
+    },
+    {
+      "engine": "piper",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "17c44b8906b99517fb86bb5cb66d323e2b0c2731e301945cae1e561e5c5415f0",
+      "transcript": "Resuelve 3x más 2 igual 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "piper",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "ece83b99feddb4117f149005bb8ae8859800b38c4c7de4b3b20f0ad5ecfcbc2c",
+      "transcript": "Un carrito acelera a 2,5 m barra S2 durante 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 4,
+      "referenceWords": 15
+    },
+    {
+      "engine": "piper",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "529d6e59f03aa44f9d54ffa079d489e488d2e203f05146c339810f1160df19ea",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "piper",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Davefx",
+      "audioSha256": "e6bca132aad5cc464cfd05ab08bba47c6b9ce7207bccb1a4ab5611beac87d014",
+      "transcript": "Silencio viajero. Esos pasos se acercan. ¡Rápido, tira de la palanca de bronce!",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "pocket",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "e9d32526ef5b893a44590153ec6b0c9d5ee071cce740a0070bc6c5acd337b4d7",
+      "transcript": "radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "pocket",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "b2df2681b3a2348c814c4f03a7113cf59ff6cb3834acf510e9db03579ed203bd",
+      "transcript": "Hold a pencil between a lamp and a wall. What happens to a shadow when you move the pencil towards the lamp?",
+      "wordEdits": 2,
+      "referenceWords": 22
+    },
+    {
+      "engine": "pocket",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "5aaf162c6b31d1ef4590e648f27c531cc47eb9d532f1cf92da6e1f9f21e160f3",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "pocket",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "57745e362565934912e013e81a7a909fe55105a8af3521bd10bbac143a3bca32",
+      "transcript": "Solve 3x plus 2, 14. What is the value of x?",
+      "wordEdits": 1,
+      "referenceWords": 10
+    },
+    {
+      "engine": "pocket",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "4d767b75024fdd86f74e03fc2a99c08590788b2eed6693061cd0b9dbed378e73",
+      "transcript": "A cart accelerates at 2.5 M for 4 C. By how much does its speed increase?",
+      "wordEdits": 2,
+      "referenceWords": 18
+    },
+    {
+      "engine": "pocket",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "4161fc4cd8de39bcc94a80e34b1a47df52d0a5384441838487354ff57e80f9ee",
+      "transcript": "Nice move! You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "pocket",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "marius",
+      "audioSha256": "2646c02780db5324b9ba94575a9d3524f449d75d6f95c5790d8802fd8e0ed645",
+      "transcript": "Hush, Traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "pocket",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "26c32e9ed94543604c46da33eb5afb387f0f7576a2eba3b8f4d8bf66d4442430",
+      "transcript": "Adios.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "pocket",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "0db9975e078b1b156922b2df2bb753e94ab4ec2cdf25ce204a674f32159fdca3",
+      "transcript": "Halte einen Stift zwischen einer Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 1,
+      "referenceWords": 23
+    },
+    {
+      "engine": "pocket",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "8a3da81dbc5ad3b5b1acbd9ec73c689cedeaef70b6861c25cae692423023902c",
+      "transcript": "Die Wanderung beginnt umwelt. Reach, Bord, Uhr. Die Brücke ist Jars, Bad Ken entfernt.",
+      "wordEdits": 6,
+      "referenceWords": 14
+    },
+    {
+      "engine": "pocket",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "d683a587108fb2c60efa9ae41fcfe655e01f0fede59985eca9fe16b24a7f4606",
+      "transcript": "Böse Ex-Words. Scheiß. Welchen Wert hat Keks?",
+      "wordEdits": 5,
+      "referenceWords": 8
+    },
+    {
+      "engine": "pocket",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "7662b2ce06d0012fa0b1df45e77f4bcd9bc7bc9cb31111068708d18007554f91",
+      "transcript": "Ein Wagen beschleunigt den Slang mit Gas, macht Metzmetz-Nähten. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 7,
+      "referenceWords": 18
+    },
+    {
+      "engine": "pocket",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "aa567d3ad6b27a187c42e049bd10118862456b1b9dbe052f2a3bfba4b9ae58a2",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "pocket",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "marius",
+      "audioSha256": "ddf1a80d87668baf72f1860ba2d75bfc3eb9b90732006dbc9a83bc96254e85fc",
+      "transcript": "Stresender, diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 2,
+      "referenceWords": 11
+    },
+    {
+      "engine": "pocket",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "12b6dc22874795c38810141df847b6e099e40e581a63bb619f9e4651d667d7c5",
+      "transcript": "Réal.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "pocket",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "8c2785663366c54d37500651cb30f1b9c208e2d75e1c8d055e98473cb56d2fb3",
+      "transcript": "Tiens un crayon entre une lampe et le mur, que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "pocket",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "9454c4656175b3475ffcc1fd7978488561dcf2648689f67a2fd53e7dd96316aa",
+      "transcript": "La randonnée commence à s'assurer à acheter route. Le pont est à un grand kilomètre.",
+      "wordEdits": 8,
+      "referenceWords": 14
+    },
+    {
+      "engine": "pocket",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "7b0c078a7d2f8b615ab8380314cb3c40d5a5000f0973a94e3b62fa3d2b94c114",
+      "transcript": "Désu, Bex plus plus hydrant. Quelle est la valeur de X ?",
+      "wordEdits": 5,
+      "referenceWords": 10
+    },
+    {
+      "engine": "pocket",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "b28ab4fdbe8eeda7847318e0fb8139f6005212cd28eaa8e14afa07ab0a95c4a8",
+      "transcript": "Un chariot accélère à... Où est-il reste pendant... De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "pocket",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "10d19e51937a6f0bd4b0e48976c2ac8467b45eab004a47c40c4cb978f308fe97",
+      "transcript": "Bien joué, tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "pocket",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "marius",
+      "audioSha256": "fecfa8919c6ddf04dcb48cc9ee33cd6f5fa7652c8c350792fa2386bf51150642",
+      "transcript": "« Shit, voyageur, c'est pas ce rapproche. Vite, tire le levier en bronze. »",
+      "wordEdits": 5,
+      "referenceWords": 12
+    },
+    {
+      "engine": "pocket",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "bad185321d3b42df43033f1a9219a6d0dfff3156af708acbb69fb927a7a0813d",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "pocket",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "57348f1b6cc89e8e484c567f541c8a3e033e051c423958e9ac0867916cadd6ee",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "pocket",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "8bde6301f5f04dbc45eab7d774e85fd35de58f4f716e11a3a202b0ba8ea8a87e",
+      "transcript": "La caminata empieza a las restos. —Prepárate. El puente estaba vacía. —Renckman.",
+      "wordEdits": 7,
+      "referenceWords": 14
+    },
+    {
+      "engine": "pocket",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "68df74d0de787ed58845c2aa0449635318286da83eab9d5634077ad1e7fc2ede",
+      "transcript": "Resuelve tex, solte base parida, sino trem bemo. ¿Cuánto vale exces?",
+      "wordEdits": 8,
+      "referenceWords": 7
+    },
+    {
+      "engine": "pocket",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "ee10fc4fe79931e45a810683af150804369229c6d09d50fcb30cf71235e7caf8",
+      "transcript": "Un carrito acelera a babacia. Branden mostró durante beso. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 6,
+      "referenceWords": 15
+    },
+    {
+      "engine": "pocket",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "1bf44188822a1eedf656961d2ea10510a6c03e2bd0998466c7b5118da7e4bf04",
+      "transcript": "Buena jugada, has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "pocket",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "marius",
+      "audioSha256": "396ab4b8bd764db61b11dc403dffcb9228d21642030d09cf50cf8e07e0034acb",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
     },
     {
       "engine": "qwen",
@@ -961,6 +3441,1326 @@
       "transcript": "Radio",
       "wordEdits": 0,
       "referenceWords": 1
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "6194d00bf0ef7197262205d89e9ef9dfd8dcaf1c563f32348f3555b21374ed59",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "8b255533893fe094a4e0c106b366e3bebbc27e94ac1e50ce0c397f0e2d8fbfff",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "98b320fc97bfe07349a941969328c59a5ed60463e38f0b159c6b45fa582fd5e8",
+      "transcript": "Solve 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "edbfa5d810795a73c2805cff2d0dcde5245d4a9d9333de254d4b4621600c4cf9",
+      "transcript": "Solve a 3x plus 2 equals 14. What is the value of x?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "35883b362298ca9e4d677e049c1fc733f38f90e941aeef002c1ef98a7797d756",
+      "transcript": "Löse 3x plus 2, Welt hat f14. Welchen Wert hat x?",
+      "wordEdits": 4,
+      "referenceWords": 8
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "e0bc86b280a681d8925cc44ff20bcd660555d8588ea16630ca164e288602e553",
+      "transcript": "Löse 3x plus 2. Ich 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "3febfa93298c62beaa9305abd69d7f1d15ec8fa01aa97bed91e89048258a4e3e",
+      "transcript": "Löse 3x plus 2 gleich 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "a9c9a39b9bf1b2b9db7bbd09d7c97aeb1a39c6fe66ae522d30fa09e28f1a413f",
+      "transcript": "Löse 3x plus 2 Eiklis 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "ba342a93c77fe8ef74306df4cfdda3713bf6e4410c1455a784be63c04b6fbfb7",
+      "transcript": "Résous 3x plus 2 égale 14. Quelle est la valeur de x ?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "61f2eac43ba366e34ac412d63da3f0e8346322943154a4b3fb8ba39ff4ea68e5",
+      "transcript": "Résous 3x plus 2 égale 14. Quelle est la valeur de x ?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "53ca5fcc5e3da155cfb1c59115bd12bd338d5726f4e41d405eed3c79b0215736",
+      "transcript": "Résous 3x plus 2 égale 14. Quelle est la valeur de x ?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "dabaa40d1eccba5f92477a993b4c02b1553d8bd43dfc5019fd3b832817c43ff5",
+      "transcript": "Résous 3x plus 2 égale 14. Quelle est la valeur de x ?",
+      "wordEdits": 2,
+      "referenceWords": 10
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "0c87c637b9815d68575ef19b959a02864dd0d929f56a09d573864f83ea0df007",
+      "transcript": "Resuelve 3x plus 2, igla 14. ¿Cuánto vale x?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "68d07ce5455861c87122a7c495014618798e41beaf2af3509dbcfc324174df43",
+      "transcript": "Resuelve 3X Blas 2 y GLA 14. ¿Cuánto vale X?",
+      "wordEdits": 3,
+      "referenceWords": 7
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "75c1cfa9503275e757b0ac94314f21123232ed529e59c60dade68e40327e0c6f",
+      "transcript": "Resuelve 3x plus 2 igual a 14. ¿Cuánto vale x?",
+      "wordEdits": 3,
+      "referenceWords": 7
+    },
+    {
+      "engine": "qwen",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "1fda6f8f336fa2185b5282bbad5fdd4694f48e03409a107210c3d52ca5fc778b",
+      "transcript": "Resuelve 3X plus 2 Eagle 14. ¿Cuánto vale X?",
+      "wordEdits": 2,
+      "referenceWords": 7
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "85b4cbbc97ad5c9f953f2ffc1d628ce2c45e7fdeed639d565579e39241ee0bbf",
+      "transcript": "A cart accelerates at 2.5 meters per second squared for 4 seconds. By how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "ba7e2cf4bc4bb3d060204faf91501c2c4bd426fb95eb092c3701f01561581914",
+      "transcript": "A cart accelerates at 2.5 meters per second squared for 4 seconds. By how much does its speed increase?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "c0af736bf58abf33b5201c0cd483d2706f7252f05857eed31d3e01c6481cf45f",
+      "transcript": "A cart accelerates at 2.5 meters per second squared for four seconds. By how much does its speed increase?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "ce806cf2dbd871c6c6324e62d778067bb863446dd8168c24e4d8856170846b70",
+      "transcript": "A card accelerates at 2.5 meters per second squared for 4 seconds. By how much does its speed increase?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "679d6104858216b6640a044b7ae77c9d53463557f71c282121ff13f69b63246b",
+      "transcript": "Ein Wagen beschleunigt 4S lang mit 2,5 m zu AS². Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "19957684be7a69e2f28c2086e394a1feca94655b38a52a4f1e933345cc1114d4",
+      "transcript": "Ein Wagen beschleunigt 4s lang mit 2,5 m per square Quadrat. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "a1319335f7ecb89913a83461c95599b48816555f9b05180aee1216cfd766e938",
+      "transcript": "Ein Wagen beschleunigt 4s lang mit 2,5 m per 6². Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "7978f8125bab511a765b855951e89069aff4b138d83edbf2b987ae1e170316b0",
+      "transcript": "Ein Wagen beschleunigt 4s lang mit 2,5 m per x². Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "d062c8d1cc756da740fa964b68056c6f4b64c39f5d349f6927d2f3b5430aa99a",
+      "transcript": "Un chariot accélère à 2,5 m² pendant 4 s. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 2,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "9d6ce7b948d2380d0988aa373f6a98346d0fae4a99252492689b30e28515e09c",
+      "transcript": "Un chariot accélère à 2,5 mètres seconde carré pendant 4S. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "e1755a2d6a074f0711492157915c7df4850a85cfa426b172e10b63d72b59ccca",
+      "transcript": "Un chariot accélère à 2,5 mètres 50,50 k kre pendant 4,5 k kre. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 8,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "8b8ef8650ecc2d7fe658d0561caa6b960d0fd9a005afd2a609dc058fc745fe4f",
+      "transcript": "Un chariot accélère à 2,5 mètres heure seconde carré pendant 4S. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "efc786986be87d3299649d477b3495e2535d7ce75f40ee3a77fdb16e584eb828",
+      "transcript": "Un carrito acelera a 2,5 mvc. durante 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 4,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "43b7d2d8c2f584c799ba7978d36fdcbd49ddf86b690000fc65f6ad5aaf4ca7e4",
+      "transcript": "Un carrito acelera a 2,5 metros S-ences Durando 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 5,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "ae34e4008e2b013280165140ff133570234897f8c12e764118e4f525634c3684",
+      "transcript": "Un carrito acelera a 2,5 metros per ciento durante 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 5,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "7880421ef00a96908e056edcc0c552072123e40c81201f00da29abfc705cc02f",
+      "transcript": "Un carrito acelera a 2,5 metros persigador durante 4S. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 4,
+      "referenceWords": 15
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Mira",
+      "audioSha256": "40d84ab1172b3281c84687df6c9a197c1079fc3c348a848fabe3f9d4a23f8b8a",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Jules",
+      "audioSha256": "2a63ca4ca616e111dff868e10d13e851f3fe0c779170c69a5742610bf99d7e9d",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Robin",
+      "audioSha256": "b4193a3b53f97d9e66cc4842371010c0771e1b626a38b2108c07d79de2cc2009",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Pip",
+      "audioSha256": "3da6bc3264d4b5a7ee5d3b77eb3d41596373e7b219a1c738f97dc847df4dee6a",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Mira",
+      "audioSha256": "2e1eaf259c086618735c44c56d90103579789d9dbfcd5ce88e4dc0d38cbb149e",
+      "transcript": "Psst, Reisender! Diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 0,
+      "referenceWords": 11
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Jules",
+      "audioSha256": "99671a573e45dc98f753f285f15cc6025282c9c09b290e259afd89808a21bd0d",
+      "transcript": "Psst, Reisender! Diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel!",
+      "wordEdits": 0,
+      "referenceWords": 11
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Robin",
+      "audioSha256": "8c67bbe03dc4e2dcc509ef64a26f80981dd0c0d0b0d1518c53dcd258abf65b3a",
+      "transcript": "Psst, Reisender! Diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 0,
+      "referenceWords": 11
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Pip",
+      "audioSha256": "4904a18e03b467460e06279827f9f0d26588f4836f8e9538683e3cb5ace29977",
+      "transcript": "Pst, Reisender, diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Mira",
+      "audioSha256": "0a0230a2a85b4fdd3227b1f2cf93504d0b15b0ef277281765fa70fdcffb63cb9",
+      "transcript": "Chut, voyageur. Ses pas se rapprochent. Vite, tire le levier en bronze.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Jules",
+      "audioSha256": "5cb362d5800feffacb237de53450f0cdd709a0e85c4ce39f9b3e533e440870e2",
+      "transcript": "« Chut, voyageur ! Ces pas se rapprochent. Vite, tire le levier en bronze ! »",
+      "wordEdits": 0,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Robin",
+      "audioSha256": "c604d052e34336dce16984e3a921af5dc23f298feabf55f6251dcab1dd986d5a",
+      "transcript": "Chut, voyageur, ses pas se rapprochent. Vite, tire le levier en bronze.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Pip",
+      "audioSha256": "2cd64d03df4fecb3bd5dc280996a2f9c2fb9e36541b9ee4121b5caf8f346d98e",
+      "transcript": "Chut ! Voyageur, Cepa se rapproche. Vite, tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Mira",
+      "audioSha256": "0e8c709ea5d1f02b5b7c34b3b95b8b317bb1af683c64d2bc9d441e97b5ed054a",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Jules",
+      "audioSha256": "23ea7346bfb1f72af402a6ec3494ba5404491cbd31b47349de9617b2b43453c4",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Robin",
+      "audioSha256": "7fae1971d6155613c652166c49097821c7ceeaa151be49291f86b824a94a833e",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "qwen",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Pip",
+      "audioSha256": "105a45564437a426b9e23936de3c36e27a110074dd2ff36df935cc8340fd1659",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "scylla",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "4ec208a426cbeb8b9ca2d2af919e870038de6e67b1e64bcccff79247ae128302",
+      "transcript": "radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "scylla",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "5a1223ec1f8966c7a000782e294113cbf09c2b5512b28048fe49b543d4ce5617",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "scylla",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "ca7d05993402a106b49237069eef26ace81b6a0c2eb0890d3e4f8a6607608edc",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "scylla",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "a6be09264376bfdfe5ad8d3732b6bd5bd516fcb093100f9aabae8a83fe8802e4",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "scylla",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "85b262a8345c0a7d413447e8374a41d7282c99281fa1270345ecd79c19e0609a",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "scylla",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "2964254f17b6f05d39f75f0c40dd634e372c6c350bc67ae65464a2a3e0237be1",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "scylla",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "57b2a6d76deedb2799b97767176a3d77a14909e9862a1b2736b12d07203fbc31",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "scylla",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "1f478fcaefa19362f0bc85f26c8a0d45fea8c418bfba5772de931fbf3d9b9d23",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "scylla",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "736644404baf3450101295fce1c5a77917d4010c04b36dbaed9bc98dff286db7",
+      "transcript": "The walk starts at 8.15. The bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "scylla",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "c085b43f81550fd7dd91afb67aeb3a05e83c600ec8875d0c48055719f6f2c806",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "scylla",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "42d90b734bc41a6c3aa69b3c03dedbf3af54a1e8152e87613cef273a7304ee34",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "scylla",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "5a1a515d0b9396faaa963735a0da353a68f264970f135599ae4bc59de4534ee6",
+      "transcript": "La caminata empieza a las 8.15. El puente está 2.5 kilómetros.",
+      "wordEdits": 2,
+      "referenceWords": 14
+    },
+    {
+      "engine": "scylla",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "301ff9d614b1148b876c1f18e7aa9c11096ea98d3533b1025528eb1821de4718",
+      "transcript": "Solve 3 times plus us 2 equals 14. What is the value of x?",
+      "wordEdits": 5,
+      "referenceWords": 10
+    },
+    {
+      "engine": "scylla",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "072434d1ed28dfd92389586abdf6d25e31943388f3d4cda30370a7f56a4e4792",
+      "transcript": "Löse 3 X ist 2 gleich 14. Welchen Wert hat X?",
+      "wordEdits": 4,
+      "referenceWords": 8
+    },
+    {
+      "engine": "scylla",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "9b03fb8e5c29b1511aeda6de86b87ead726f5af7069482bc1b7bec9359199080",
+      "transcript": "Résous 3 I car 2 égale 14. Quelle est la valeur de x ?",
+      "wordEdits": 4,
+      "referenceWords": 10
+    },
+    {
+      "engine": "scylla",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "4da3ce7ff7a488c443ef1a8d44513630b15d109efd4702249533407322c2a344",
+      "transcript": "Resuelve 3x oso de 2 igual 14. ¿Cuánto vale X?",
+      "wordEdits": 3,
+      "referenceWords": 7
+    },
+    {
+      "engine": "scylla",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "7dc83d8fd07a128fece7d3d871523b348d9217480a9e22040c1790d8a9cc1073",
+      "transcript": "A cart accelerates at 2.5 meters s for 4s. By how much does its speed increase?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "scylla",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "7803922b9548bd335c9e17a3cd432479e7463bdccf8a7122cfe2266530fb4f95",
+      "transcript": "Ein Wagen beschleunigt vier Sekunden lang mit 2,5 Meter SU. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "scylla",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "007ee648dd47b42809ca5cefff51911c45865335f07ef80ce6016e8cacf1192c",
+      "transcript": "Un chariot accélère à 2,5 mètres pendant 4 secondes. De combien sa vitesse augmente TL ?",
+      "wordEdits": 5,
+      "referenceWords": 18
+    },
+    {
+      "engine": "scylla",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "cef3fded9aa944958c0baacb0575f88b30e39cf22132c44c506bcfd70451221a",
+      "transcript": "Un carrito acelera a 2,5 metros cc durante 4 segundos. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 3,
+      "referenceWords": 15
+    },
+    {
+      "engine": "scylla",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "b22038c9259eeef607d0e8552e5cefb7500608eb26a92f4658c962bb855c72fd",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "scylla",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "ecdb7454db1f7eabb5899c1e10835bae4ab960edf04dd63e44a0b0028cb84863",
+      "transcript": "Guter Zug. Du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "scylla",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "23d1fcec0dc088feb15719e84d26a991b4837fb6ada9ca5b0cd6b1775276696e",
+      "transcript": "Bien joué, tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "scylla",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "9d5a544f171be9942e0423ccbac1a2ab8c22040f87a597309c9271a4860b815d",
+      "transcript": "Buena jugada, has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "scylla",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Ink",
+      "audioSha256": "f89c5e0a855e1be9ef6cc6b196fddfe7e6c9fd7791b1a4f37d757ad3fa5a48cc",
+      "transcript": "Hush, traveller. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 0,
+      "referenceWords": 12
+    },
+    {
+      "engine": "scylla",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Ink",
+      "audioSha256": "7cc0a7e09e98017ef67be2d2131ff8fbed8fedd1920b3ba822e27d6406fb0dd0",
+      "transcript": "PSSD, Reisender. Diese Schritte kommen näher. Schnell zieh den bronzenen Hebel.",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "scylla",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Ink",
+      "audioSha256": "8391b7a2c2cdd1b94d0793716937c6586e586a4a1b852efee6b140221b30c920",
+      "transcript": "Chuu, voyageur. Ses pas se rapprochent. Vite, tire le levier en bronze.",
+      "wordEdits": 2,
+      "referenceWords": 12
+    },
+    {
+      "engine": "scylla",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Ink",
+      "audioSha256": "b507e067dbe0de876481facb853ca3ec9314b36cd604d4fcc555dce5746fb345",
+      "transcript": "Silencio, viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "e119ed1cd802989d28ae1f550e5a807c2000e1c9fcefbce9ec8290d571ab9ad4",
+      "transcript": "radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "bab287c2e20e4077b3711308ec988a903d611c84f2b31165a19aa0875d8c0e40",
+      "transcript": "Radius.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "acd25be181090c61fb5f42a42dec8a5362c9b055f62642411d977e7f86795dfd",
+      "transcript": "Réumg.",
+      "wordEdits": 1,
+      "referenceWords": 1
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "f6234eadc359bd89b84048d2b942dcf16090db42c6ff6c290aa7c2e6e38a7700",
+      "transcript": "Radio.",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "a8f66e09bbadf3382d00561a8b026d4cdd2a65d497e5d7677b6b34a40c0a208f",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "c30de8fa777eb930023f63ac865746c6195e82e21aceb01dc3f07c97db1e371e",
+      "transcript": "Halte einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 0,
+      "referenceWords": 23
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "fb9c15d4f0a25c83a60d6cf99fb9c4859ce433ba43cf820ac75d962c1e3190a3",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre quand tu rapproches le crayon de la lampe ?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "0df6e4b3d9d53251d290b17c75250d4a4c1f3f91b4490aa640594fce8f9641c6",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "0cfca1fdfe6343fd9d2b4e024fe45e04173e4b6957044cf06d51c0cbb827415e",
+      "transcript": "the walk starts at 8 15 the bridge is 2.5 kilometers away",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "9e4036d8251fc59179d7adab55f5d36bc46011e5b4c96416bc2f4ae937e5a243",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "de9cc8ae2aa0e7139705466007a83879c2c8cb8e64928704029c5e7af23a3e8d",
+      "transcript": "La randonnée commence à 8h15. Le pont est à 2,5 km.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "bb8dbad5655cd461c357af03c5fc951d9e6ab745ce56ee2fb5a4c23714d88d80",
+      "transcript": "La caminata empieza a las 8.15. El puente está a 2.5 kilómetros.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "c53dbaf6c7ed91a441afdb2121a260d082e935432213b3d732e072708499289b",
+      "transcript": "Solve 3x plus 2 equals serf-teen. What is the value of x?",
+      "wordEdits": 4,
+      "referenceWords": 10
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "27564b69de14bff2405a9ff8950d92cb419e5fced2507b2568c964da4bc510d0",
+      "transcript": "Löse 3x plus 2 equals 0.10 für G-Misleit x.",
+      "wordEdits": 7,
+      "referenceWords": 8
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "729f84e95fa06727ea907eff5bbb6fd694f3a241230bc37a95bbbdb18b82bf58",
+      "transcript": "Résous 3x plus 2, equal carte. Quelle est la valeur de x ?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "f729524f7dcc2980b658baef3c74f825b2dc6af4d4d2f5f6ad98f5e0d59f6428",
+      "transcript": "¿Resuelve tres X plus 2 y 4 y 3 o? ¿Cuánto vale X?",
+      "wordEdits": 8,
+      "referenceWords": 7
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "89e24e51c53764a5363d112f678738c78e3bfd622fe1b8fc3e8ed03c3ce4b29d",
+      "transcript": "A cart accelerates at 2.5 meters and skin them for 4 seconds. I... how much does its speed increase?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "bc7c34972c5b834816bbdef3773199426011d6f9e3b163fa3d3877f9610417ff",
+      "transcript": "Ein Wagen beschleunigt 4 Sagen lang mit 2,5 Maper ins Espoonel. Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 4,
+      "referenceWords": 18
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "5b3b4e5768cf6392a6bbd7b230f07dcae18ea938281a49759a028d0570c2b9c7",
+      "transcript": "Un chariot accélère à 2,5 mais pour la dépanne en 4 sels. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "bd565186751c0690d0463ee9d459073c1632570e4100e616d6b0c6071f0daf8c",
+      "transcript": "Un carrito acelera a 2 en po' menos menliste en el que durante 4 seto. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 8,
+      "referenceWords": 15
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "d0d937f1e0403bc0269a3346d91b292f78454c0e5ae193b06fb7ca5607e6e0f8",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "45115e4d339a934190f1149294cda6a58f91b1ce036a7e49e13fb1a6b61feca8",
+      "transcript": "Guter Zug, du hast deine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 1,
+      "referenceWords": 16
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "9830a3a11ea31ca3882bc2013cb6339b86a53b57dec42f304dc9ebf30d853b43",
+      "transcript": "Bien joué ! Tu as trouvé un raccourci. Maintenant cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "024561854a34182472ed5ca7e9b17a114ffeeaf5a1b4b079c8108f44178b6a34",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Linden",
+      "audioSha256": "1654881827e303bec95884bad0359892f0e0286ab9889ea21572c63989566dea",
+      "transcript": "Hush, traveler. Those footsteps are getting closer. Quick, pull the bronze lever.",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Linden",
+      "audioSha256": "cdc156a5c47a990ded33c60c6f0e57ab5ef3f36500b06b318e17884cd220ed1d",
+      "transcript": "Pest, Reisender, diese Schritte kommen näher. Schnell, zieh den bronzenen Hebel.",
+      "wordEdits": 1,
+      "referenceWords": 11
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Linden",
+      "audioSha256": "57ff4830548eeb86a9a238917ea4642190878635c0c6ea7db49ab18daea2c9e2",
+      "transcript": "Tu es voyageur, ses pas se rapprochent, vite tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "voxcpm",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Linden",
+      "audioSha256": "8f56d60a8dd0f8b67f7b612b0f5c17b43c1afb78680eecaf787d410b794fa759",
+      "transcript": "Silencio viajero. Esos pasos se acercan. Rápido, tira de la palanca de bronce.",
+      "wordEdits": 0,
+      "referenceWords": 13
+    },
+    {
+      "engine": "zonos",
+      "prompt": "radius",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "3d76dfec90f48c1ea357639443711e1aeb886e7f6b68e17ea177cca898a6405c",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "zonos",
+      "prompt": "radius",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "3d76dfec90f48c1ea357639443711e1aeb886e7f6b68e17ea177cca898a6405c",
+      "transcript": "Radius",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "zonos",
+      "prompt": "radius",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "6663f85f463f956b5ca73ebdb05690bf2794d1d1a44e0594e3657badc011747b",
+      "transcript": "Rayon",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "zonos",
+      "prompt": "radius",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "c5484d044c67ffcf4a232e2dd7c2535b5858e555c8c388a131956e8ce4509498",
+      "transcript": "Radio",
+      "wordEdits": 0,
+      "referenceWords": 1
+    },
+    {
+      "engine": "zonos",
+      "prompt": "shadow",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "fe378d9b02ebb7b4712216537143fb7fd87f2dfbc87959c1cda0cc49e397716f",
+      "transcript": "Hold a pencil between a lamp and the wall. What happens to its shadow when you move the pencil towards the lamp?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "zonos",
+      "prompt": "shadow",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "6316c61c307065b67041396ed65660715b0b791d61e854618580a67906eb5b99",
+      "transcript": "Halt einen Stift zwischen eine Lampe und die Wand. Was passiert mit seinem Schatten, wenn du den Stift näher an die Lampe hältst?",
+      "wordEdits": 1,
+      "referenceWords": 23
+    },
+    {
+      "engine": "zonos",
+      "prompt": "shadow",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "55d538cbd2c89d9abf56804c3c53ef1fe4d31fe331d9fc16b3cd16775d3259fc",
+      "transcript": "Tiens un crayon entre une lampe et le mur. Que devient son ombre, quand tu rapproches le crayon de la lampe?",
+      "wordEdits": 0,
+      "referenceWords": 21
+    },
+    {
+      "engine": "zonos",
+      "prompt": "shadow",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "68566263f9b013c975aea763ffc5910a55643f7140b4e2d8e9a2e885cb5115f0",
+      "transcript": "Sujeta un lápiz entre una lámpara y la pared. ¿Qué le pasa a su sombra cuando acercas el lápiz a la lámpara?",
+      "wordEdits": 0,
+      "referenceWords": 22
+    },
+    {
+      "engine": "zonos",
+      "prompt": "numbers",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "7bee52b9f1dc35969fd9b2f28f58cf664f39d141a252fcee4a045eab0f69fae5",
+      "transcript": "The walk starts at 8.15, the bridge is 2.5 kilometers away.",
+      "wordEdits": 1,
+      "referenceWords": 13
+    },
+    {
+      "engine": "zonos",
+      "prompt": "numbers",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "16611f26e9d829523b100dd5bdd8eff671766cfaa47cbf932bd0469d8da25f80",
+      "transcript": "Die Wanderung beginnt um 8.15 Uhr. Die Brücke ist 2,5 Kilometer entfernt.",
+      "wordEdits": 1,
+      "referenceWords": 14
+    },
+    {
+      "engine": "zonos",
+      "prompt": "numbers",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "fb439bb4c08afb489dd74f879edc20e1a9da971e68b62d8345c10c34e8c6d718",
+      "transcript": "Sous-titrage ST' 501",
+      "wordEdits": 14,
+      "referenceWords": 14
+    },
+    {
+      "engine": "zonos",
+      "prompt": "numbers",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "17a6855c5659fcb2c80d7dfe717a129fc5836b21e5fdd1191999fc6d51bc4d20",
+      "transcript": "La caminata empieza a las 8 y cuarto. El puente está a 2,5 kilómetros.",
+      "wordEdits": 3,
+      "referenceWords": 14
+    },
+    {
+      "engine": "zonos",
+      "prompt": "equation",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "55472188fe22c675b21e2d92ff53fb620afbe6e5a9888c9ac756526fec75c015",
+      "transcript": "Solve 3x plus 2 equal sine 14. What is the value of x?",
+      "wordEdits": 3,
+      "referenceWords": 10
+    },
+    {
+      "engine": "zonos",
+      "prompt": "equation",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "12ff8f8ff666af4e8819529b348e26c716cc14f023f7c16b6c1cc708249df288",
+      "transcript": "Löse 3x2 IQs 14. Welchen Wert hat x?",
+      "wordEdits": 2,
+      "referenceWords": 8
+    },
+    {
+      "engine": "zonos",
+      "prompt": "equation",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "3f4e9aec2ca830d39a13ae3402c20f98201a9e2a4fcd61a30e71c7a8271c2483",
+      "transcript": "Résous 3x, 2, ICO 14. Quelle est la valeur de x ?",
+      "wordEdits": 1,
+      "referenceWords": 10
+    },
+    {
+      "engine": "zonos",
+      "prompt": "equation",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "2a357a7ea407857bbfaf03f9cb0245b0e42c98f3ca9257d34b9df9b406c14d87",
+      "transcript": "Resuelve tres X. Dos Y cos catorce. ¿Cuánto vale X?",
+      "wordEdits": 6,
+      "referenceWords": 7
+    },
+    {
+      "engine": "zonos",
+      "prompt": "acceleration",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "c6da29189fb81307746fc3079a90b88ce1487357d137e1865a293e174a0534af",
+      "transcript": "A car accelerates at 2.5 ms squared 4s, by how much does its speed increase?",
+      "wordEdits": 6,
+      "referenceWords": 18
+    },
+    {
+      "engine": "zonos",
+      "prompt": "acceleration",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "302f33536c28b59ee599e7c8b5dde8add2c4c18f659bd91d6ea2fda38f001d90",
+      "transcript": "Ein Wagen beschleunigt 4 Sekunden lang mit 2,5 mFlash s². Um wie viel nimmt seine Geschwindigkeit zu?",
+      "wordEdits": 2,
+      "referenceWords": 18
+    },
+    {
+      "engine": "zonos",
+      "prompt": "acceleration",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "8b1679f974453decd295f36db01701268d9c8705871b5cd7f3879cdac1404c34",
+      "transcript": "Un chariot accélère à 2,5 ms² pendant 4 cesses. De combien sa vitesse augmente-t-elle ?",
+      "wordEdits": 3,
+      "referenceWords": 18
+    },
+    {
+      "engine": "zonos",
+      "prompt": "acceleration",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "70c0ecf04e6a9d9bb9fac07ae4eba9f50e2e234accd49411642f02f63fbc146b",
+      "transcript": "Un carrito acelera a 2,5 mmWg durante 4 segundos. ¿Cuánto aumenta su velocidad?",
+      "wordEdits": 3,
+      "referenceWords": 15
+    },
+    {
+      "engine": "zonos",
+      "prompt": "move",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "783334ef65ef93efb78809a48e73d25a035074ed9113b34959f1f5b3e5ec8819",
+      "transcript": "Nice move. You found a shortcut. Now look for a path around the blue wall.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "zonos",
+      "prompt": "move",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "d6a19de7988e382f4229efc0f1fb79a0139490ca81065f5a0129663e7398b33a",
+      "transcript": "Guter Zug, du hast eine Abkürzung gefunden. Such jetzt einen Weg um die blaue Mauer herum.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "zonos",
+      "prompt": "move",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "2a6f676bd1c0b2f42cb56c375f54dcb62a4a482ee2f49cd4c970f23dbe64d0e6",
+      "transcript": "Bien joué, tu as trouvé un raccourci. Maintenant, cherche un chemin pour contourner le mur bleu.",
+      "wordEdits": 0,
+      "referenceWords": 16
+    },
+    {
+      "engine": "zonos",
+      "prompt": "move",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "1e14efb04250acd27d14e27541afe3ecc5f1ea73164e7f4b294ece340c6c142e",
+      "transcript": "Buena jugada. Has encontrado un atajo. Ahora busca un camino que rodee el muro azul.",
+      "wordEdits": 0,
+      "referenceWords": 15
+    },
+    {
+      "engine": "zonos",
+      "prompt": "lookout",
+      "lang": "en",
+      "voice": "Unconditioned",
+      "audioSha256": "82f4779b26b00fbb2a5facf929fa4cbf3d5217be7b06ce6c00fe0c1364831474",
+      "transcript": "Hush traveler those footsteps are getting closer quick pull the bronze lever",
+      "wordEdits": 1,
+      "referenceWords": 12
+    },
+    {
+      "engine": "zonos",
+      "prompt": "lookout",
+      "lang": "de",
+      "voice": "Unconditioned",
+      "audioSha256": "bb66a96aafd11bfbc0969c2e56c40ec05cde6f1c2e5852774e378a4c56f6a0aa",
+      "transcript": "Vielen Dank.",
+      "wordEdits": 11,
+      "referenceWords": 11
+    },
+    {
+      "engine": "zonos",
+      "prompt": "lookout",
+      "lang": "fr",
+      "voice": "Unconditioned",
+      "audioSha256": "a1bff694917ce4cf0118115d70c9ddcdd15ed6ebb64aac3f6b51c30773c16fcd",
+      "transcript": "Chat, voyageur, ses pas se rapproche, vite, tire le levier en bronze.",
+      "wordEdits": 3,
+      "referenceWords": 12
+    },
+    {
+      "engine": "zonos",
+      "prompt": "lookout",
+      "lang": "es",
+      "voice": "Unconditioned",
+      "audioSha256": "56242111c02b6d550f2c90f965bd295e5d762f329f231b0e0010edae15dbc396",
+      "transcript": "Silencio, viajero, esos pasos se acercan Rápido, tira de la palanca de bronce",
+      "wordEdits": 0,
+      "referenceWords": 13
     }
   ]
 }

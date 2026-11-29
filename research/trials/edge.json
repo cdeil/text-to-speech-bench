@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-29",
+  "host": {
+    "chip": "Apple M5 Pro",
+    "memoryBytes": 25769803776,
+    "os": "macOS 27.2.1 arm64",
+    "python": "3.12.14",
+    "ffmpeg": "9.1"
+  },
+  "measurement": {
+    "hardware": "CPU, no accelerator requested",
+    "time": "single warmed raw text to complete native PCM for each published first take; excludes transfer, runtime import, FFmpeg loudness matching, resampling and MP3 encoding",
+    "firstChunk": "first PCM handed to Python; Pocket by model frame, Piper by whole sentence; null for full-buffer calls",
+    "assets": "bytes of distinct checkpoint, locale preset, tokenizer, configuration and bundled G2P files selected by the script; excludes software and separately packaged phonemizers. Per-locale totals include shared assets once per standalone locale.",
+    "peakRss": "maximum process resident set size from getrusage(RUSAGE_SELF) on macOS for sequential locale run; includes interpreter, loaded weights, frontend and Python libraries; excludes FFmpeg child",
+    "firstTakes": "Pico retained 32 earlier first takes. RSS and startup observations are from the 24-clip expansion. Other families were rendered in a single per-family process.",
+    "medianRtf": "median of per-clip synthesis seconds / waveform seconds. Lower is faster. Aggregate RTF is the ratio of the sums.",
+    "cold": "local assets already downloaded; no empty-OS-cache download or device boot timing"
+  },
+  "trials": [
+    {
+      "engine": "kitten",
+      "version": "Kitten TTS 2 Pico int8, kittenml 0.9.8",
+      "revision": "a5632deac7d92f6178db814d933eba746a97f2dc",
+      "locales": ["en", "de", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["Edith", "Otis"],
+        "de": ["Anna", "Paul"],
+        "fr": ["Amelie", "Theo"],
+        "es": ["Sofia", "Pablo"]
+      },
+      "clips": 56,
+      "assetBytes": 46627076,
+      "assetBytesByLocale": {
+        "en": 16496654,
+        "de": 10065085,
+        "fr": 10065095,
+        "es": 10065093
+      },
+      "modelBytesByLocale": {
+        "en": 7953526,
+        "de": 7953526,
+        "fr": 7953526,
+        "es": 7953526
+      },
+      "peakRssBytes": 507183104,
+      "medianRtf": 0.031905,
+      "rangeRtf": [0.024678, 0.078929],
+      "aggregateRtf": 0.032946,
+      "medianFirstChunkSeconds": null,
+      "medianCompleteSeconds": 0.161769,
+      "totalAudioSeconds": 272.175,
+      "totalSynthesisSeconds": 8.967148,
+      "loadSecondsByLocale": {
+        "en": 24.626201,
+        "de": 1.332112,
+        "fr": 0.948177,
+        "es": 0.635203
+      },
+      "loadScope": "first raw-text warm-up call after constructor, including lazy graph/frontend setup",
+      "backend": "ONNX Runtime 1.32.0 CPUExecutionProvider, two intra-op threads",
+      "license": "Apache-2.0 code, weights, voice packs and bundled G2P",
+      "source": "https://huggingface.co/KittenML/kitten-tts-2-pico/tree/a5632deac7d92f6178db814d933eba746a97f2dc"
+    },
+    {
+      "engine": "kitten-nano",
+      "version": "Kitten TTS 2 Nano int8, kittenml 0.9.8",
+      "revision": "0843ae614780b04e4260c91b601e374c4b81250d",
+      "locales": ["en", "de", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["Max"],
+        "de": ["Anna"],
+        "fr": ["Juliette"],
+        "es": ["Pablo"]
+      },
+      "clips": 28,
+      "assetBytes": 86885380,
+      "assetBytesByLocale": {
+        "en": 29043621,
+        "de": 19477158,
+        "fr": 18954698,
+        "es": 19477166
+      },
+      "modelBytesByLocale": {
+        "en": 17364795,
+        "de": 17364795,
+        "fr": 17364795,
+        "es": 17364795
+      },
+      "peakRssBytes": 879493120,
+      "medianRtf": 0.075048,
+      "rangeRtf": [0.052549, 0.135627],
+      "aggregateRtf": 0.076357,
+      "medianFirstChunkSeconds": null,
+      "medianCompleteSeconds": 0.411461,
+      "totalAudioSeconds": 147.725,
+      "totalSynthesisSeconds": 11.279794,
+      "loadSecondsByLocale": {
+        "en": 11.930916,
+        "de": 2.143469,
+        "fr": 1.008221,
+        "es": 0.89669
+      },
+      "loadScope": "first raw-text warm-up call after constructor, including lazy graph/frontend setup",
+      "backend": "ONNX Runtime 1.32.0 CPUExecutionProvider, two intra-op threads",
+      "license": "Apache-2.0 code, weights, voice packs and bundled G2P",
+      "source": "https://huggingface.co/KittenML/kitten-tts-2-nano/tree/0843ae614780b04e4260c91b601e374c4b81250d"
+    },
+    {
+      "engine": "kitten-mini",
+      "version": "Kitten TTS 2 Mini int8, kittenml 0.9.8",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "locales": ["en", "de", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["Grace"],
+        "de": ["Felix"],
+        "fr": ["Camille"],
+        "es": ["Carmen"]
+      },
+      "clips": 28,
+      "assetBytes": 112674560,
+      "assetBytesByLocale": {
+        "en": 94910072,
+        "de": 89523479,
+        "fr": 86911079,
+        "es": 89523485
+      },
+      "modelBytesByLocale": {
+        "en": 82711386,
+        "de": 82711386,
+        "fr": 82711386,
+        "es": 82711386
+      },
+      "peakRssBytes": 607567872,
+      "medianRtf": 0.654824,
+      "rangeRtf": [0.448747, 1.325313],
+      "aggregateRtf": 0.687141,
+      "medianFirstChunkSeconds": null,
+      "medianCompleteSeconds": 3.494492,
+      "totalAudioSeconds": 136.325,
+      "totalSynthesisSeconds": 93.674463,
+      "loadSecondsByLocale": {
+        "en": 9.477649,
+        "de": 1.493316,
+        "fr": 3.442828,
+        "es": 3.295317
+      },
+      "loadScope": "first raw-text warm-up call after constructor, including lazy graph/frontend setup",
+      "backend": "ONNX Runtime 1.32.0 CPUExecutionProvider, two intra-op threads",
+      "license": "Apache-2.0 code, weights, voice packs and bundled G2P",
+      "source": "https://huggingface.co/KittenML/kitten-tts-2-mini/tree/8e89ae2a718ee4bb893c67d67657e520e6112faf"
+    },
+    {
+      "engine": "pocket",
+      "version": "Pocket TTS 4.0.1, public preset-only weights",
+      "revision": "a7056f505a4a8ca72d8b5fb1440071d6f1a35739",
+      "locales": ["en", "de", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["marius"],
+        "de": ["marius"],
+        "fr": ["marius"],
+        "es": ["marius"]
+      },
+      "clips": 28,
+      "assetBytes": 902077391,
+      "assetBytesByLocale": {
+        "en": 225518368,
+        "de": 225519314,
+        "fr": 225519751,
+        "es": 225519958
+      },
+      "modelBytesByLocale": {
+        "en": 219029196,
+        "de": 219029196,
+        "fr": 219029196,
+        "es": 219029196
+      },
+      "peakRssBytes": 893698048,
+      "medianRtf": 0.201861,
+      "rangeRtf": [0.110206, 0.468961],
+      "aggregateRtf": 0.207233,
+      "medianFirstChunkSeconds": 0.07692,
+      "medianCompleteSeconds": 0.918509,
+      "totalAudioSeconds": 144.08,
+      "totalSynthesisSeconds": 29.858167,
+      "loadSecondsByLocale": {
+        "en": 2.353419,
+        "de": 3.031797,
+        "fr": 1.284965,
+        "es": 2.348766
+      },
+      "loadScope": "create model session and load voice from cached assets before warm-up",
+      "backend": "PyTorch 2.15.0 CPU, two intra-op threads",
+      "license": "MIT code; CC-BY-4.0 weights and published usage terms; CC0 Marius voice donation",
+      "source": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/tree/a7056f505a4a8ca72d8b5fb1440071d6f1a35739"
+    },
+    {
+      "engine": "kokoro",
+      "version": "Kokoro v1.0 int8, kokoro-onnx 0.6.1",
+      "revision": "model-files-v1.0",
+      "locales": ["en", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["af_heart"],
+        "fr": ["ff_siwis"],
+        "es": ["ef_dora"]
+      },
+      "clips": 21,
+      "assetBytes": 120575669,
+      "assetBytesByLocale": {
+        "en": 120575669,
+        "fr": 120575669,
+        "es": 120575669
+      },
+      "modelBytesByLocale": {
+        "en": 92361271,
+        "fr": 92361271,
+        "es": 92361271
+      },
+      "peakRssBytes": 457490432,
+      "medianRtf": 0.251099,
+      "rangeRtf": [0.191315, 0.639158],
+      "aggregateRtf": 0.265835,
+      "medianFirstChunkSeconds": null,
+      "medianCompleteSeconds": 1.185815,
+      "totalAudioSeconds": 91.2853,
+      "totalSynthesisSeconds": 24.266852,
+      "loadSecondsByLocale": {
+        "en": 0.351881,
+        "fr": 0.696825,
+        "es": 0.460423
+      },
+      "loadScope": "create model session and load voice from cached assets before warm-up",
+      "backend": "ONNX Runtime 1.32.0 CPUExecutionProvider, two intra-op threads",
+      "license": "MIT wrapper; Apache-2.0 model and presets; training corpus credits include CC-BY-3.0 / CC-BY-4.0",
+      "source": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0"
+    },
+    {
+      "engine": "piper",
+      "version": "Piper 1.8.0, medium voices",
+      "revision": "7d1912925c997866f80a3948d2122926c87a6058",
+      "locales": ["en", "de", "fr", "es"],
+      "voicesByLocale": {
+        "en": ["LJSpeech"],
+        "de": ["Thorsten"],
+        "fr": ["MLS-1840"],
+        "es": ["Davefx"]
+      },
+      "clips": 28,
+      "assetBytes": 266733735,
+      "assetBytesByLocale": {
+        "en": 63536351,
+        "de": 63228439,
+        "fr": 76740786,
+        "es": 63228159
+      },
+      "modelBytesByLocale": {
+        "en": 63531379,
+        "de": 63221984,
+        "fr": 76733750,
+        "es": 63221984
+      },
+      "peakRssBytes": 343277568,
+      "medianRtf": 0.047383,
+      "rangeRtf": [0.040788, 0.085371],
+      "aggregateRtf": 0.0503,
+      "medianFirstChunkSeconds": 0.119688,
+      "medianCompleteSeconds": 0.251765,
+      "totalAudioSeconds": 145.5195,
+      "totalSynthesisSeconds": 7.319637,
+      "loadSecondsByLocale": {
+        "en": 0.454169,
+        "de": 0.270151,
+        "fr": 0.231053,
+        "es": 0.273656
+      },
+      "loadScope": "create model session and load voice from cached assets before warm-up",
+      "backend": "ONNX Runtime 1.32.0 CPUExecutionProvider, two intra-op threads",
+      "license": "GPL-3.0-or-later engine; voice-specific rights from trainers and corpora; selected datasets public domain / CC0 / CC-BY-4.0",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/7d1912925c997866f80a3948d2122926c87a6058"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "engine": "phonon",
+    "prompt": "radius",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-radius.mp3",
+    "textHash": "b8259e2ad0746f0f3d2b1921db018d31d7f6b7e60950a8462b1e7c41cac44332",
+    "duration": 1.44,
+    "seconds": 0.07195,
+    "sha256": "78ee1b663bdfdd69f0542aa81ddba88cb6f890974f20f453ffd40802b8a2bce5"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "shadow",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-shadow.mp3",
+    "textHash": "d604e953ed44219d7b718c27147541780a941ba774ac4c0d3ded618497653de1",
+    "duration": 6.16,
+    "seconds": 0.27521,
+    "sha256": "189c266591da502355505361a72249c2a17b25565acb6e85845a27bf61eaec53"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "numbers",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-numbers.mp3",
+    "textHash": "794c102b3c1892ff7e1c80cc592fdea7e46105657933f9ceaa0898ac4ac90009",
+    "duration": 5.2,
+    "seconds": 0.35199,
+    "sha256": "9bf0a5c08a04c90ea32d417476a2abb423b2c390d8c6ba40df42d89f8433eee9"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "equation",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-equation.mp3",
+    "textHash": "36385e9728eb775a7c4a6e63cf4d0e7d9145df9f8ccd71c75eafa5bcfd46de18",
+    "duration": 5.2,
+    "seconds": 0.1909,
+    "sha256": "2c629b833dd791f8a680c843cf0fc5951170527579b7664a352e85d71994a8dc"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "acceleration",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-acceleration.mp3",
+    "textHash": "37faa2c5ecb3761b16c5f895864aa398e63bb85f1ef1d6cdff803dda7829309a",
+    "duration": 7.28,
+    "seconds": 0.27023,
+    "sha256": "2b9d549cee0030be2404adeceb0d193efadc2518a08afb5f8eab9cd77be8fab5"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "move",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-move.mp3",
+    "textHash": "60a2e16627429b66b248732c4e3e58f5c02ede9c46f2dcfaff5c2017b71690f1",
+    "duration": 5.12,
+    "seconds": 0.2414,
+    "sha256": "aa885573f6e24b7f1d07a765dac12fe2b2d6fbddc6b49c0d96a9ba290773c876"
+  },
+  {
+    "engine": "phonon",
+    "prompt": "lookout",
+    "lang": "en",
+    "voice": "Default",
+    "file": "audio/phonon-en-default-lookout.mp3",
+    "textHash": "991f66b4d4b60b6f14fc78757c75e64e2018b49e99ba1d9a1e1706f006397ff4",
+    "duration": 5.68,
+    "seconds": 0.22621,
+    "sha256": "4b63bada133734afcb40e5e53a509a0c21d25ab35f48bcb0a580b7cbb5f5e9fd"
+  }
+]

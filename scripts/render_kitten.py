@@ -15,195 +15,153 @@ Each time is a single warm raw-text-to-PCM call, including the stock frontend.
 It excludes model transfer, the unmeasured warm-up, gain matching and encoding.
 """
 
-import hashlib
-import json
-import math
-import os
-import subprocess
+import argparse
 from pathlib import Path
 from time import perf_counter
 
-import numpy as np
+from edge_audio import (
+    HUB,
+    SITE,
+    existing_samples,
+    finish_metrics,
+    key,
+    publish_sample,
+    read_json,
+    sha256,
+    write_json,
+)
 from huggingface_hub import snapshot_download
 from kittenml.kittentts2_tiny.model import KittenTTS2Tiny
 
-ROOT = Path(__file__).resolve().parents[1]
-SITE = ROOT / "site"
-MODEL = "KittenML/kitten-tts-2-pico"
-REVISION = "a5632deac7d92f6178db814d933eba746a97f2dc"
-VOICES = {
-    "en": ("Edith", "Otis"),
-    "de": ("Anna", "Paul"),
-    "fr": ("Amelie", "Theo"),
-    "es": ("Sofia", "Pablo"),
+REVISIONS = {
+    "nano": "0843ae614780b04e4260c91b601e374c4b81250d",
+    "pico": "a5632deac7d92f6178db814d933eba746a97f2dc",
+    "mini": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
 }
-RATE = 24_000
+PRESETS = {
+    "nano": {"en": ("Max",), "de": ("Anna",), "fr": ("Juliette",), "es": ("Pablo",)},
+    "pico": {
+        "en": ("Edith", "Otis"),
+        "de": ("Anna", "Paul"),
+        "fr": ("Amelie", "Theo"),
+        "es": ("Sofia", "Pablo"),
+    },
+    "mini": {"en": ("Grace",), "de": ("Felix",), "fr": ("Camille",), "es": ("Carmen",)},
+}
 
 
-def sha256(data):
-    return hashlib.sha256(data).hexdigest()
-
-
-class BenchPico(KittenTTS2Tiny):
-    """Capture the exact inputs handed to ONNX by the pinned provider frontend."""
+class BenchKitten(KittenTTS2Tiny):
+    """Capture the stock frontend's inputs for the Pico browser comparison."""
 
     def _run(self, lang, tokens, style, speed):
         self.chunks.append((tokens, style, speed))
         return super()._run(lang, tokens, style, speed)
 
 
-def encode(waveform, output):
-    """Apply EBU loudness matching and encode at a shared MP3 delivery format."""
-    if not len(waveform) or not np.isfinite(waveform).all() or not np.any(waveform):
-        raise ValueError(f"Empty, silent or non-finite waveform for {output}")
-    pcm = np.asarray(waveform, dtype="<f4").tobytes()
-    ffmpeg = [
-        "ffmpeg",
-        "-hide_banner",
-        "-nostdin",
-        "-y",
-        "-f",
-        "f32le",
-        "-ar",
-        str(RATE),
-        "-ac",
-        "1",
-        "-i",
-        "pipe:0",
-    ]
-    target = "loudnorm=I=-16:LRA=7:TP=-1.5"
-    result = subprocess.run(
-        [*ffmpeg, "-af", target + ":print_format=json", "-f", "null", "-"],
-        input=pcm,
-        capture_output=True,
-        check=True,
-    )
-    report = result.stderr.decode()
-    measured, _ = json.JSONDecoder().raw_decode(report[report.rindex("{") :])
-    if math.isfinite(float(measured["input_i"])):
-        volume_filter = (
-            f"{target}:measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
-            f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
-            f":offset={measured['target_offset']}:linear=true"
-        )
-    else:
-        # Shorter than the integrated measurement window: match the true-peak ceiling.
-        volume_filter = f"volume={-1.5 - float(measured['input_tp']):.2f}dB"
-    subprocess.run(
-        [
-            *ffmpeg,
-            "-loglevel",
-            "error",
-            "-af",
-            volume_filter,
-            "-ar",
-            str(RATE),
-            "-ac",
-            "1",
-            "-c:a",
-            "libmp3lame",
-            "-b:a",
-            "48k",
-            "-map_metadata",
-            "-1",
-            str(output),
-        ],
-        input=pcm,
-        check=True,
-    )
-
-
-def write_json(path, value, *, compact=False):
-    data = json.dumps(
-        value,
-        ensure_ascii=False,
-        allow_nan=False,
-        indent=None if compact else 2,
-        separators=(",", ":") if compact else None,
-    )
-    path.write_text(data + "\n", encoding="utf-8")
-
-
 def main():
-    corpus = json.loads((SITE / "data/corpus.json").read_text(encoding="utf-8"))
-    data_root = Path(
-        os.getenv("TTS_BENCH_DATA", Path.home() / "data/text-to-speech-bench")
-    )
-    files = ["config.json", "vocab.json", "g2p/*"]
-    for lang in VOICES:
-        files.extend([f"kitten_tts_2_pico_{lang}.onnx", f"voices_{lang}.npz"])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--family", choices=PRESETS, default="pico")
+    family = parser.parse_args().family
+    engine = "kitten" if family == "pico" else f"kitten-{family}"
+    repo = f"KittenML/kitten-tts-2-{family}"
+    revision = REVISIONS[family]
+    voices = PRESETS[family]
+    prompts = read_json(SITE / "data/corpus.json")
+    files = [
+        "config.json",
+        "vocab.json",
+        "g2p/*",
+        *(f"voices_{lang}.npz" for lang in voices),
+    ]
+    if family != "mini":
+        files.extend(f"kitten_tts_2_{family}_{lang}.onnx" for lang in voices)
+    else:
+        files.append("kitten_tts_2_mini.onnx")
     model_dir = Path(
-        snapshot_download(
-            MODEL,
-            revision=REVISION,
-            allow_patterns=files,
-            cache_dir=data_root / "models/hf/hub",
-        )
+        snapshot_download(repo, revision=revision, allow_patterns=files, cache_dir=HUB)
     )
-    model = BenchPico(str(model_dir), backend="cpu", threads=2)
-    models, records, recordings = {}, [], []
-    (SITE / "audio").mkdir(exist_ok=True)
-    for lang, voices in VOICES.items():
+    assets = [p for pattern in files for p in model_dir.glob(pattern) if p.is_file()]
+    assets.extend(p for p in (model_dir / "g2p").rglob("*") if p.is_file())
+    model = BenchKitten(str(model_dir), backend="cpu", threads=2)
+    records = existing_samples(engine)
+    old = {key(r): r for r in records}
+    inputs_path = SITE / "data/kitten-inputs.json"
+    inputs = (
+        read_json(inputs_path, {"records": []})["records"] if family == "pico" else []
+    )
+    input_keys = {key(r): r["textHash"] for r in inputs}
+    models, loads, count = {}, {}, 0
+    for lang, presets in voices.items():
         graph = model_dir / model.config["languages"][lang]["model_file"]
         models[lang] = {
-            "url": f"https://huggingface.co/{MODEL}/resolve/{REVISION}/{graph.name}",
+            "url": f"https://huggingface.co/{repo}/resolve/{revision}/{graph.name}",
             "sha256": sha256(graph.read_bytes()),
             "bytes": graph.stat().st_size,
         }
-        model.chunks = []
-        model.generate(corpus[0]["text"][lang], voice=voices[0], language=lang)
-        for prompt in corpus:
+        for prompt in prompts:
             text = prompt["text"][lang]
-            text_hash = sha256(text.encode("utf-8"))
-            for voice in voices:
+            text_hash = sha256(text.encode())
+            for voice in presets:
+                k = (prompt["id"], lang, voice)
+                prior = old.get(k)
+                if prior:
+                    if prior["textHash"] != text_hash:
+                        raise ValueError(
+                            f"Text differs from first take: {prior['file']}"
+                        )
+                    if family != "pico" or input_keys.get(k) == text_hash:
+                        continue
+                if lang not in loads:
+                    start = perf_counter()
+                    model.chunks = []
+                    model.generate(
+                        prompts[0]["text"][lang], voice=presets[0], language=lang
+                    )
+                    loads[lang] = round(perf_counter() - start, 6)
                 model.chunks = []
                 start = perf_counter()
-                audio = model.generate(text, voice=voice, language=lang)
+                waveform = model.generate(text, voice=voice, language=lang)
                 seconds = perf_counter() - start
-                file = f"audio/kitten-{lang}-{voice.lower()}-{prompt['id']}.mp3"
-                encode(audio, SITE / file)
-                identity = {
-                    "prompt": prompt["id"],
-                    "lang": lang,
-                    "voice": voice,
-                    "textHash": text_hash,
-                }
-                recordings.append(
-                    {
-                        "engine": "kitten",
-                        **identity,
-                        "file": file,
-                        "duration": len(audio) / RATE,
-                        "seconds": round(seconds, 6),
-                        "sha256": sha256((SITE / file).read_bytes()),
-                    }
-                )
-                records.append(
-                    {
-                        **identity,
-                        "chunks": [
-                            {
-                                "ids": tokens,
-                                "style": style.reshape(-1).tolist(),
-                                "speed": speed,
-                            }
-                            for tokens, style, speed in model.chunks
-                        ],
-                    }
-                )
-                print(file, flush=True)
-    write_json(
-        SITE / "data/kitten-inputs.json",
-        {
-            "model": MODEL,
-            "revision": REVISION,
-            "rate": RATE,
-            "models": models,
-            "records": records,
-        },
-        compact=True,
-    )
-    write_json(SITE / "data/kitten.json", recordings)
+                if family == "pico":
+                    inputs = [r for r in inputs if key(r) != k]
+                    inputs.append(
+                        {
+                            "prompt": k[0],
+                            "lang": lang,
+                            "voice": voice,
+                            "textHash": text_hash,
+                            "chunks": [
+                                {
+                                    "ids": ids,
+                                    "style": style.reshape(-1).tolist(),
+                                    "speed": speed,
+                                }
+                                for ids, style, speed in model.chunks
+                            ],
+                        }
+                    )
+                if not prior:
+                    records.append(
+                        publish_sample(
+                            engine, prompt, lang, voice, waveform, 24000, seconds
+                        )
+                    )
+                    write_json(SITE / "data" / f"{engine}.json", records)
+                    count += 1
+    if family == "pico":
+        write_json(
+            inputs_path,
+            {
+                "model": repo,
+                "revision": revision,
+                "rate": 24000,
+                "models": models,
+                "records": inputs,
+            },
+            compact=True,
+        )
+    if count:
+        finish_metrics(engine, assets, loads, count)
 
 
 if __name__ == "__main__":

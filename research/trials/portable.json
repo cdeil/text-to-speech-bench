@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "host": "Apple M5 Pro, 24 GB unified memory, macOS 27.2.1",
+  "method": "Peak process RSS from getrusage and sum of selected downloaded files. No minimum-memory claim. Mac timing includes concurrent workloads.",
+  "trials": [
+    {
+      "engine": "libra",
+      "peakRssBytes": 1165803520,
+      "assetBytes": 999382207,
+      "model": "Ekam/Libra-TTS",
+      "revision": "a29b9e64155bffd08966f180502ca412cb358c92",
+      "backend": "MLX, Nina, seed 17"
+    },
+    {
+      "engine": "phonon",
+      "peakRssBytes": 366198784,
+      "assetBytes": 65420555,
+      "model": "gradium/phonon-31m-en",
+      "revision": "8f7a37c94a4c58b04c8287300c53f11d2e208eae",
+      "backend": "ptts 0.8.0 CPU q8, default voice"
+    },
+    {
+      "engine": "qwen",
+      "peakRssBytes": 4734631936,
+      "peakDeviceAllocatedBytes": 8645519389,
+      "assetBytes": 9064407731,
+      "checkpointBytes": {
+        "Base": 4544212739,
+        "VoiceDesign": 4520194992
+      },
+      "backend": "MLX BF16 1.7B. Sequential designer and base checkpoints, 48 additional clips. Shared workstation."
+    }
+  ]
+}
